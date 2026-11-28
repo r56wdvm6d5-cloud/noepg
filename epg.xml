@@ -179,7 +179,7 @@
     <desc>Hosts Jeff Glor, Dana Jacobson and Michelle Miller provide original reporting, breaking news, and profiles of leading figures in culture and the arts from the Times Square studio on the Saturday edition of the CBS morning news family.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261128083000 -0500" stop="20261128123000 -0500" channel="NBC.US">
+  <programme start="20261128083000 -0500" stop="20261128120000 -0500" channel="NBC.US">
     <title>Macy's Thanksgiving Day Parade</title>
     <desc>Macy's Thanksgiving Day Parade is an annual parade presented by the U.S.-based department store chain Macy's. Locations: Central Park to Macy's Herald Square, New York City, New York, USA.</desc>
     <category>TV Show</category>
@@ -2007,6 +2007,11 @@
   <programme start="20261202210000 -0500" stop="20261202222000 -0500" channel="ITV1.GB">
     <title>I'm a Celebrity, Get Me Out of Here!</title>
     <desc>I'm a Celebrity, Get Me Out of Here! is the country's top survival reality TV show, where celebrities must live without any comforts and compete against each other in order to be crowned winner.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261202210000 -0500" stop="20261202220000 -0500" channel="Quest.GB">
+    <title>Celebrity Yorkshire Auction House</title>
+    <desc>Auctioneer Angus Ashworth and his team help famous faces clear their homes of clutter, hoping to discover hidden gems to be auctioned off for serious profits.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261202220000 -0500" stop="20261202230000 -0500" channel="Channel 4.GB">
