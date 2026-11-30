@@ -140,6 +140,11 @@
     <display-name>ABC</display-name>
     <country>AU</country>
   </channel>
+  <programme start="20261130050000 -0500" stop="20261130060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261130060000 -0500" stop="20261130090000 -0500" channel="MS NOW.US">
     <title>Morning Joe</title>
     <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
@@ -275,6 +280,11 @@
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261130183000 -0500" stop="20261130190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261130190000 -0500" stop="20261130200000 -0500" channel="MS NOW.US">
     <title>The Weeknight</title>
     <desc>One-on-one conversations with politicians and newsmakers, and the breaking issues of the day.</desc>
@@ -355,6 +365,11 @@
     <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261130220000 -0500" stop="20261130230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261130230000 -0500" stop="20261201000000 -0500" channel="MS NOW.US">
     <title>The 11th Hour with Ali Velshi</title>
     <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
@@ -398,6 +413,11 @@
   <programme start="20261130020000 -0500" stop="20261130030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261201050000 -0500" stop="20261201060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261201060000 -0500" stop="20261201090000 -0500" channel="MS NOW.US">
@@ -520,6 +540,11 @@
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261201183000 -0500" stop="20261201190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261201190000 -0500" stop="20261201193000 -0500" channel="ESPN.US">
     <title>College Football Playoff: Top 25</title>
     <desc>The College Football Playoff: Top 25 is a weekly sports talk show that began in October 2014 because the BCS (Bowl Championship Selection committee) no longer existed. A new committee was then formed to decide the best Top 25 NCAA football teams in the Nation. Based on a very complicated system of points the Top 4 teams at the end of the regular college football season would be required to play each other in a playoff to determine the best team in the Nation which would be the last team standing. This show beginning every October will announce the Top 25 teams each week and then the College Football analysts and experts will discuss that week's poll results.</desc>
@@ -565,6 +590,11 @@
     <desc>The secret and illegal world of moonshining stretches all across Appalachia raking in a pretty penny for those who choose to shine. Moonshiners will go to unprecedented extremes in their efforts to hide their still sites and cloak their distribution networks, some can hide in plain sight. With new styles of shine being tested and sold there is a king's ransom waiting for those bold enough to grab it. But those who enforce the law are wise to shiner deceptions and more determined than ever to catch them red handed and in the act of making Moonshine. The day of reckoning may be around the corner, but don't sell the Moonshiners short. Each has a keen understanding of how to stay one step ahead of the law in their region, and in this ongoing cat and mouse game you never know who will end up in the trap.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261201200000 -0500" stop="20261201210000 -0500" channel="MS NOW.US">
+    <title>All In with Chris Hayes</title>
+    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261201210000 -0500" stop="20261201220000 -0500" channel="ABC.US">
     <title>CMA Country Christmas</title>
     <desc>Some of the biggest names in music will come together to celebrate the holidays on CMA Country Christmas a two-hour special that airs annually on ABC TV. This special is a celebration of the season featuring some of the top stars in music performing holiday songs and getting into the Christmas spirit.</desc>
@@ -608,6 +638,11 @@
   <programme start="20261201220000 -0500" stop="20261201230000 -0500" channel="CBS.US">
     <title>NCIS: Origins</title>
     <desc>In NCIS: Origins, young Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261201220000 -0500" stop="20261201230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261201220100 -0500" stop="20261201223200 -0500" channel="A&amp;E.US">
@@ -668,6 +703,11 @@
   <programme start="20261201020000 -0500" stop="20261201030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261202050000 -0500" stop="20261202060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261202060000 -0500" stop="20261202090000 -0500" channel="MS NOW.US">
@@ -790,6 +830,11 @@
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261202183000 -0500" stop="20261202190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261202190000 -0500" stop="20261202200000 -0500" channel="MS NOW.US">
     <title>The Weeknight</title>
     <desc>One-on-one conversations with politicians and newsmakers, and the breaking issues of the day.</desc>
@@ -823,6 +868,11 @@
   <programme start="20261202200000 -0500" stop="20261202210000 -0500" channel="Bravo.US">
     <title>The Real Housewives of Salt Lake City</title>
     <desc>The Real Housewives of Salt Lake City takes viewers into an undiscovered world that is about so much more than religion, although the Mormon church is undeniably engrained in the culture. In the majestic mountains of Utah is a hidden social circle made up of successful women who have created their own paradise filled with luxury homes, shopping sprees and multi-million-dollar businesses and brands. With Hollywood's exclusive Sundance Film Festival in their backyards, these Type-A power-brokers are accustomed to rubbing elbows with A-listers and what party list you are on means everything. They have mastered running wildly successful enterprises by day and enjoy après ski at the finest resorts by night, all the while raising extraordinary and unconventional families. Here perfection is not an aspiration, it's a mandate. They hold themselves and each other to an extremely high standard and never hold back when things go sideways, but lord knows they are always there for each other when they need it most.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261202200000 -0500" stop="20261202210000 -0500" channel="MS NOW.US">
+    <title>All In with Chris Hayes</title>
+    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261202203100 -0500" stop="20261202210200 -0500" channel="ABC.US">
@@ -880,6 +930,11 @@
     <desc>Watch What Happens Live is an interactive series hosted by Bravo programming executive Andy Cohen, Bravo's Senior Vice President of Original Programming and Development, is best known to viewers as the host of the network's often explosive Watch What Happens reunion specials. Watch What Happens originally debuted as a live online show on www.bravotv.com. Watch What Happens welcomes guests from some of the cable network's most popular series, as well as other entertainment stars, to chat about pop culture and celebrities in the news!</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261202220000 -0500" stop="20261202230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261202220300 -0500" stop="20261202230500 -0500" channel="History.US">
     <title>Mountain Men</title>
     <desc>Have you ever wondered what it would be like to live your life off the grid? Have you wished you could shed the complications of modern society and live in the wilderness, using only the things nature has provided? Meet Eustace Conway, Tom Oar and Marty Meierotto of the new History series Mountain Men, three men who have devoted their lives to survival in its simplest form. But how simple is it really for the Mountain Men?From the rugged Blue Ridge Mountains of North Carolina to the seven-month-long winters on the Yaak River in Montana to the frigid northern range of Alaska, the country is full of some very unforgiving terrain. Watch as these men face off against mudslides, falling trees, ravaging weather and even hungry animals, to make sure they obtain the food and supplies they will need to make it through the brutal winter months ahead.</desc>
@@ -933,6 +988,11 @@
   <programme start="20261202020000 -0500" stop="20261202030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261203050000 -0500" stop="20261203060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261203060000 -0500" stop="20261203090000 -0500" channel="MS NOW.US">
@@ -1050,6 +1110,11 @@
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261203183000 -0500" stop="20261203190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261203190000 -0500" stop="20261203200000 -0500" channel="MS NOW.US">
     <title>The Weeknight</title>
     <desc>One-on-one conversations with politicians and newsmakers, and the breaking issues of the day.</desc>
@@ -1073,6 +1138,11 @@
   <programme start="20261203200000 -0500" stop="20261203210000 -0500" channel="Bravo.US">
     <title>Southern Charm</title>
     <desc>Southern Charm goes behind the walls of Charleston, South Carolina's most aristocratic families to reveal a world of exclusivity, money and scandal that goes back generations. The fast-paced, drama-filled docu-series follows six Charleston singles — Craig Conover, Cameran Eubanks, Jenna King, Thomas Ravenel, Shepard "Shep" Rose, and Whitney Sudler Smith — struggling with the constraints of this tight-knit, posh society. The cast, some descendants of Vice Presidents and four-term Senators, and others from "new money," is comprised of Southern bachelors who suffer from "Peter Pan Syndrome" by refusing to settle down; and the women in their lives who challenge them to grow up. Viewers will see them launch political careers, build businesses, break hearts, and chase true love -- all while struggling to preserve their family names. Because in Charleston, you're only as good as your last garden party and one social screw-up can taint generations to come.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261203200000 -0500" stop="20261203210000 -0500" channel="MS NOW.US">
+    <title>All In with Chris Hayes</title>
+    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261203203000 -0500" stop="20261203210000 -0500" channel="CBS.US">
@@ -1140,6 +1210,11 @@
     <desc>Shaquille "Shaq" O'Neal is larger than life and one of the most recognizable figures on the planet. So, can you actually hide him? In the ESPN Original "Can You Hide… Shaq?," a new competition format produced by Fulwell Entertainment and O'Neal's Jersey Legends, a division of Authentic Studios, actress and comedian Nicole Byer hosts eight contestants as they take on the ultimate game of hide-and-seek. Their mission is to disguise, distract, deceive, and hide Shaq in plain sight across Dallas, Texas, for a shot at the grand prize.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261203220000 -0500" stop="20261203230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261203230000 -0500" stop="20261204000000 -0500" channel="PBS.US">
     <title>Amanpour &amp; Co.</title>
     <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
@@ -1173,6 +1248,11 @@
   <programme start="20261203020000 -0500" stop="20261203030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261204050000 -0500" stop="20261204060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261204060000 -0500" stop="20261204090000 -0500" channel="MS NOW.US">
@@ -1285,6 +1365,11 @@
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261204183000 -0500" stop="20261204190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261204190000 -0500" stop="20261204220000 -0500" channel="ESPN.US">
     <title>Sun Belt Conference Football Championship</title>
     <desc>The Sun Belt Conference Football Championship is an annual college football game that determines the season champion of the Sun Belt Conference (SBC). The game is played between the SBC regular-season divisional champions from the East and West divisions. First contested in 2018, the game is typically played on the first Saturday of December. In 1987, the National Collegiate Athletic Association (NCAA) approved a proposal made by two Division II conferences that allowed any conference with 12 football members to split into divisions and stage a championship game between the divisional winners, with that game not counting against NCAA limits on regular-season contests. However, the rule would not see its first use until 1992, when the Southeastern Conference, which had added Arkansas and South Carolina the previous year, launched its title game. In early 2016, NCAA legislation was passed that largely deregulated FBS conference championship games, allowing a conference with fewer than 12 teams to stage a championship game that featured either (1) the top two teams at the end of a full round-robin conference schedule, or (2) the winners of each of two divisions, with each team playing a full round-robin schedule within its division.[1] Several months later, the Sun Belt Conference announced that they would be introducing a football championship game starting in the 2018 season.</desc>
@@ -1313,6 +1398,11 @@
   <programme start="20261204200000 -0500" stop="20261204210800 -0500" channel="Discovery.US">
     <title>Gold Rush</title>
     <desc>Gold Rush follows six men who, in the face of an economic meltdown, risk everything - their families, their dignity, and in some cases, their lives - to strike it rich mining for gold in the wilds of Alaska. Inspired by his father Jack, Todd Hoffman of Sandy, Oregon, leads a group of greenhorn miners to forge a new frontier and save their families from dire straits. While leasing a gold claim in Alaska, Todd and his company of newbies face the grandeur of Alaska as well as its hardships, including an impending winter that will halt operations and the opportunity to strike gold. In an effort to keep the operation running, the team takes fate into their own hands with a make or break venture that will change their lives forever.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="MS NOW.US">
+    <title>All In with Chris Hayes</title>
+    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261204203000 -0500" stop="20261204210000 -0500" channel="PBS.US">
@@ -1358,6 +1448,11 @@
   <programme start="20261204220000 -0500" stop="20261204223000 -0500" channel="HBO.US">
     <title>It's Florida, Man</title>
     <desc>This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilarious and outrageous series sheds light on the viral, wacky and weird. Covering diverse topics - from mermaids to witches, extreme fantasies and feral bunnies with equal parts humor and heart, IT'S FLORIDA, MAN is a love letter to the beaches, backwaters, and especially the people of a misunderstood yet magical state.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261204220000 -0500" stop="20261204230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261204220300 -0500" stop="20261204230500 -0500" channel="History.US">
@@ -2208,6 +2303,11 @@
   <programme start="20261205222000 -0500" stop="20261205223400 -0500" channel="ITV1.GB">
     <title>Sorry, I Didn't Know</title>
     <desc>Sorry, I Didn't Know sees two teams of 3 battle it out over four rounds, unveiling interesting Black history facts along the way.The show is a riotous showcase of some of the hottest comedians from diverse backgrounds as they have their knowledge tested of untold stories and unsung heroes.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261206093000 -0500" stop="20261206113000 -0500" channel="ITV1.GB">
+    <title>Love Your Weekend with Alan Titchmarsh</title>
+    <desc>Set in the heart of Hampshire, Alan Titchmarsh celebrates all that is great about the British countryside, art, crafts, manufacturing and produce. Alan chats to celebrity guests as well as wildlife, craft and sustainability experts who will share their top tips on how to make the most of our outside spaces no matter how big or small.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261206173000 -0500" stop="20261206200000 -0500" channel="Channel 4.GB">
