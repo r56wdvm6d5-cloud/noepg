@@ -8,68 +8,56 @@
     <display-name>ABC</display-name>
     <country>US</country>
   </channel>
-  <channel id="MS NOW.US">
-    <display-name>MS NOW</display-name>
+  <channel id="Discovery.US">
+    <display-name>Discovery</display-name>
     <country>US</country>
   </channel>
-  <channel id="NBC.US">
-    <display-name>NBC</display-name>
+  <channel id="MS NOW.US">
+    <display-name>MS NOW</display-name>
     <country>US</country>
   </channel>
   <channel id="CBS.US">
     <display-name>CBS</display-name>
     <country>US</country>
   </channel>
-  <channel id="NFL Network.US">
-    <display-name>NFL Network</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="Fox News Channel.US">
-    <display-name>Fox News Channel</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="Syndication.US">
-    <display-name>Syndication</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="ESPN.US">
-    <display-name>ESPN</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="Newsmax.US">
-    <display-name>Newsmax</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="PBS.US">
-    <display-name>PBS</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="STARZ.US">
-    <display-name>STARZ</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="Discovery.US">
-    <display-name>Discovery</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="FOX.US">
-    <display-name>FOX</display-name>
+  <channel id="NBC.US">
+    <display-name>NBC</display-name>
     <country>US</country>
   </channel>
   <channel id="History.US">
     <display-name>History</display-name>
     <country>US</country>
   </channel>
-  <channel id="HBO.US">
-    <display-name>HBO</display-name>
+  <channel id="ESPN.US">
+    <display-name>ESPN</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="PBS.US">
+    <display-name>PBS</display-name>
     <country>US</country>
   </channel>
   <channel id="A&amp;E.US">
     <display-name>A&amp;E</display-name>
     <country>US</country>
   </channel>
+  <channel id="FOX.US">
+    <display-name>FOX</display-name>
+    <country>US</country>
+  </channel>
   <channel id="Bravo.US">
     <display-name>Bravo</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="HBO.US">
+    <display-name>HBO</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="NFL Network.US">
+    <display-name>NFL Network</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="Syndication.US">
+    <display-name>Syndication</display-name>
     <country>US</country>
   </channel>
   <channel id="Comedy Central.US">
@@ -84,28 +72,32 @@
     <display-name>National Geographic</display-name>
     <country>US</country>
   </channel>
-  <channel id="BBC Two.GB">
-    <display-name>BBC Two</display-name>
+  <channel id="STARZ.US">
+    <display-name>STARZ</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="Channel 4.GB">
+    <display-name>Channel 4</display-name>
+    <country>GB</country>
+  </channel>
+  <channel id="BBC One.GB">
+    <display-name>BBC One</display-name>
     <country>GB</country>
   </channel>
   <channel id="5.GB">
     <display-name>5</display-name>
     <country>GB</country>
   </channel>
-  <channel id="Channel 4.GB">
-    <display-name>Channel 4</display-name>
+  <channel id="BBC Alba.GB">
+    <display-name>BBC Alba</display-name>
     <country>GB</country>
   </channel>
   <channel id="ITV1.GB">
     <display-name>ITV1</display-name>
     <country>GB</country>
   </channel>
-  <channel id="BBC Alba.GB">
-    <display-name>BBC Alba</display-name>
-    <country>GB</country>
-  </channel>
-  <channel id="BBC One.GB">
-    <display-name>BBC One</display-name>
+  <channel id="BBC Two.GB">
+    <display-name>BBC Two</display-name>
     <country>GB</country>
   </channel>
   <channel id="Comedy Central.GB">
@@ -128,300 +120,14 @@
     <display-name>Discovery</display-name>
     <country>GB</country>
   </channel>
+  <channel id="Global.CA">
+    <display-name>Global</display-name>
+    <country>CA</country>
+  </channel>
   <channel id="ABC.AU">
     <display-name>ABC</display-name>
     <country>AU</country>
   </channel>
-  <programme start="20261203000000 -0500" stop="20261203020000 -0500" channel="CNN.US">
-    <title>The Story Is with Elex Michaelson</title>
-    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261203020000 -0500" stop="20261203030000 -0500" channel="ABC.US">
-    <title>ABC World News Now</title>
-    <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204050000 -0500" stop="20261204060000 -0500" channel="MS NOW.US">
-    <title>Way Too Early</title>
-    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204060000 -0500" stop="20261204090000 -0500" channel="MS NOW.US">
-    <title>Morning Joe</title>
-    <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204070000 -0500" stop="20261204090000 -0500" channel="ABC.US">
-    <title>Good Morning America</title>
-    <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204070000 -0500" stop="20261204090000 -0500" channel="NBC.US">
-    <title>Today</title>
-    <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204070000 -0500" stop="20261204090000 -0500" channel="CBS.US">
-    <title>CBS Mornings</title>
-    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204080000 -0500" stop="20261204100000 -0500" channel="NFL Network.US">
-    <title>Good Morning Football</title>
-    <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204090000 -0500" stop="20261204110000 -0500" channel="Fox News Channel.US">
-    <title>America's Newsroom</title>
-    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204090000 -0500" stop="20261204100000 -0500" channel="Syndication.US">
-    <title>The 700 Club</title>
-    <desc>The 700 Club is a talk show featuring guests, news and spiritual stories from a Christian perspective. News stories are often related to Bible passages. Fundamentalist preacher and one-time presidential candidate Pat Robertson hosts this long-running religious show.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204090000 -0500" stop="20261204100000 -0500" channel="NBC.US">
-    <title>Today 3rd Hour</title>
-    <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204090000 -0500" stop="20261204110000 -0500" channel="MS NOW.US">
-    <title>Money, Power, Politics with Stephanie Ruhle</title>
-    <desc>Money, Power, Politics with Stephanie Ruhle, utilizing her extensive Wall Street background to analyze the high-stakes intersection of money, power, and politics, Stephanie Ruhle delivers original reporting and hard-hitting interviews on the stories that directly affect Americans' lives. The program focuses on business and political news, featuring the "Nightcap" roundtable segment from her previous show, The 11th Hour</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204100000 -0500" stop="20261204120000 -0500" channel="ESPN.US">
-    <title>First Take</title>
-    <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204100000 -0500" stop="20261204110000 -0500" channel="NBC.US">
-    <title>TODAY with Jenna &amp; Sheinelle</title>
-    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204110000 -0500" stop="20261204120000 -0500" channel="ABC.US">
-    <title>The View</title>
-    <desc>The View is a live, one-hour daily talk show from ABC co-hosted by Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, and Meghan McCain. It is the original forum in which real women discuss everyday issues, share their opinions and engage in colorful conversations.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204110000 -0500" stop="20261204120000 -0500" channel="MS NOW.US">
-    <title>State of Play with Peter Alexander</title>
-    <desc>State of Play focuses on authoritative and original reporting, thoughtful conversations, and in-depth analysis of the biggest political and national stories shaping the day,</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204110000 -0500" stop="20261204120000 -0500" channel="CBS.US">
-    <title>The Price is Right</title>
-    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204120000 -0500" stop="20261204140000 -0500" channel="MS NOW.US">
-    <title>On the Line with Alicia Menendez</title>
-    <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204130000 -0500" stop="20261204150000 -0500" channel="Fox News Channel.US">
-    <title>America Reports</title>
-    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204130000 -0500" stop="20261204140000 -0500" channel="ABC.US">
-    <title>GMA3</title>
-    <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204133000 -0500" stop="20261204140000 -0500" channel="CBS.US">
-    <title>The Bold and the Beautiful</title>
-    <desc>They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204140000 -0500" stop="20261204160000 -0500" channel="Newsmax.US">
-    <title>American Agenda</title>
-    <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204140000 -0500" stop="20261204150000 -0500" channel="CBS.US">
-    <title>Beyond the Gates</title>
-    <desc>Beyond the Gates is set in a leafy Maryland suburb just outside of Washington D.C., and in one the most affluent African American counties in the United States. Here you'll find a posh gated community with winding tree-lined streets and luxurious mansions to call home. At the center of this community are the Duprees, a powerful and prestigious multi-generational family that is the very definition of Black royalty. But behind these pristine walls and lush, manicured gardens are juicy secrets and scandals waiting to be uncovered. And those that live outside these gates are watching closely. These are the places where our characters live, love, work and play. Those who have "made it" and those who haven't are all trying to navigate life … and some with more grace than others.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204140000 -0500" stop="20261204160000 -0500" channel="MS NOW.US">
-    <title>The Moment with Katy Tur</title>
-    <desc>The Moment with Katy Tur is designed to move beyond the immediate headlines to provide deeper context and understanding of the political and national stories shaping the day.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204140000 -0500" stop="20261204150000 -0500" channel="ABC.US">
-    <title>General Hospital</title>
-    <desc>General Hospital, which celebrated its golden anniversary on April 1, 2013, continues its tradition of passion, intrigue and adventure that takes place in the fictional town of Port Charles in upstate New York. The glamour and excitement of those who have come to find their destinies in this familiar seaport town intertwine with the lives, loves and fortunes of beloved, well-known faces. As always, love, danger and mind blowing plot twists continue to abound on General Hospital with contemporary storylines and unforgettable characters.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204160000 -0500" stop="20261204170000 -0500" channel="CNN.US">
-    <title>The Arena with Kasie Hunt</title>
-    <desc>Kasie Hunt brings key players into the arena for sharp analysis and panel discussion on the latest news in politics and culture.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204160000 -0500" stop="20261204170000 -0500" channel="ESPN.US">
-    <title>NFL Live</title>
-    <desc>NFL Live is a National Football League studio show, currently airing Monday through Friday at 7:00 p.m ET on ESPN2. Formerly known as NFL 2Night, the program is one of the only NFL-related studio programs to air during the week along with NFL Insiders. As such, NFL Live is not a highlight show, as Sunday and Monday game highlights are handled by the various other NFL studio shows, including NFL Primetime during the season. Unlike shows for other sports, NFL Live even runs throughout the entire off season.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204160000 -0500" stop="20261204180000 -0500" channel="MS NOW.US">
-    <title>Deadline: White House</title>
-    <desc>Hosted by Nicolle Wallace, this program provides in-depth reporting and dynamic discussions on the political stories driving the news cycle. Nicolle Wallace brings viewers the latest political developments of the day, in addition to interviews with leading newsmakers and influential politicians. Drawing on her years of experience as communications chief for President George W. Bush and senior advisor for the McCain-Palin campaign, Wallace provides political insight and clarity on where key decision-makers stand on complex issues.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204180000 -0500" stop="20261204190000 -0500" channel="MS NOW.US">
-    <title>The Beat with Ari Melber</title>
-    <desc>The Beat with Ari Melber delivers the biggest political and news stories of the day, with interviews and original reporting from around the nation. An Emmy-winning journalist, attorney and former Senate staffer, Melber cuts through the spin and the noise to tell you what's really happening. Real news, every night.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204183000 -0500" stop="20261204190000 -0500" channel="NBC.US">
-    <title>NBC Nightly News</title>
-    <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204183000 -0500" stop="20261204190000 -0500" channel="CBS.US">
-    <title>CBS Evening News</title>
-    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204183000 -0500" stop="20261204190000 -0500" channel="ABC.US">
-    <title>ABC World News Tonight with David Muir</title>
-    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204190000 -0500" stop="20261204220000 -0500" channel="ESPN.US">
-    <title>Sun Belt Conference Football Championship</title>
-    <desc>The Sun Belt Conference Football Championship is an annual college football game that determines the season champion of the Sun Belt Conference (SBC). The game is played between the SBC regular-season divisional champions from the East and West divisions. First contested in 2018, the game is typically played on the first Saturday of December. In 1987, the National Collegiate Athletic Association (NCAA) approved a proposal made by two Division II conferences that allowed any conference with 12 football members to split into divisions and stage a championship game between the divisional winners, with that game not counting against NCAA limits on regular-season contests. However, the rule would not see its first use until 1992, when the Southeastern Conference, which had added Arkansas and South Carolina the previous year, launched its title game. In early 2016, NCAA legislation was passed that largely deregulated FBS conference championship games, allowing a conference with fewer than 12 teams to stage a championship game that featured either (1) the top two teams at the end of a full round-robin conference schedule, or (2) the winners of each of two divisions, with each team playing a full round-robin schedule within its division.[1] Several months later, the Sun Belt Conference announced that they would be introducing a football championship game starting in the 2018 season.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204190000 -0500" stop="20261204200000 -0500" channel="MS NOW.US">
-    <title>The Weeknight</title>
-    <desc>One-on-one conversations with politicians and newsmakers, and the breaking issues of the day.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204233000 -0500" channel="ABC.US">
-    <title>Big 12 Championship Game</title>
-    <desc>The Big 12 Championship Game is a college football game held by the Big 12 Conference. The game was played each year since the conference's formation in 1996 until 2010 and returned during the 2017 season. From 1996 to 2010 the championship game pitted the Big 12 North Division champion against the South Division champion in a game held after the regular season was completed. From 2017 onward, the game features the two teams with the best conference records</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204203000 -0500" channel="PBS.US">
-    <title>Washington Week with The Atlantic</title>
-    <desc>On Washington Week (formerly Washington Week with Gwen Ifill) guest journalists weigh in on issues of the week in this venerable roundtable, the first program ever fed by PBS (previously it had aired on WETA-TV in Washington, D.C., and other East Coast public stations). Though its format is panel discussion, there have been occasional one-on-one interviews, a notable example being host Paul Duke's 1994 White House visit with President Bill Clinton. The series won a DuPont-Columbia University Award in 1974.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="STARZ.US">
-    <title>P-Valley</title>
-    <desc>P-Valley is a scripted one-hour drama that takes an unflinching and unapologetic look at the lives of pole dancers working down in the Dirty Delta. Set in an infamous Mississippi "shake junt" called The Pynk, P-Valley is an intimate window to the unexplored southern strip club world, where the desires of pro-ballers and politicians collide with the dreams of five brave women. For these women, the line between performance and reality becomes blurred, as the drama of their outside lives threaten their onstage personas. On the quest for money, power, and respect, each woman must make a choice. For some it's a step down, for others a step up, as The Pynk stage constantly shape-shifts between a platform for freedom and a gilded cage.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204210800 -0500" channel="Discovery.US">
-    <title>Gold Rush</title>
-    <desc>Gold Rush follows six men who, in the face of an economic meltdown, risk everything - their families, their dignity, and in some cases, their lives - to strike it rich mining for gold in the wilds of Alaska. Inspired by his father Jack, Todd Hoffman of Sandy, Oregon, leads a group of greenhorn miners to forge a new frontier and save their families from dire straits. While leasing a gold claim in Alaska, Todd and his company of newbies face the grandeur of Alaska as well as its hardships, including an impending winter that will halt operations and the opportunity to strike gold. In an effort to keep the operation running, the team takes fate into their own hands with a make or break venture that will change their lives forever.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="MS NOW.US">
-    <title>All In with Chris Hayes</title>
-    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="CNN.US">
-    <title>Anderson Cooper 360°</title>
-    <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204233000 -0500" channel="CBS.US">
-    <title>Pacific-12 Football Championship Game</title>
-    <desc>The Pacific-12 Football Championship Game is a college football game currently held by the Pacific-12 Conference (Pac-12) each year to determine the conference's season champion. The inaugural game was held December 2, 2011, at 8:00 pm ET/5:00 pm PT. The game pits the champion of the Pac-12 North (California, Oregon, Oregon State, Stanford, Washington, Washington State) against the champion of the Pac-12 South (Arizona, Arizona State, Colorado, UCLA, USC, and Utah). As of 2014, the game is played at Levi's Stadium in Santa Clara, California. Prior to that the game was played at the home stadium of the division winner with the better conference record, with Autzen Stadium, Stanford Stadium, and Sun Devil Stadium each hosting one of the three games.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204203000 -0500" stop="20261204210000 -0500" channel="PBS.US">
-    <title>Firing Line with Margaret Hoover</title>
-    <desc>Firing Line with Margaret Hoover maintains the character of the original, providing a platform that is diligent in its commitment to civility and the rigorous exchange of opinion. Interviews and debates will highlight leading lights from the left and right, complemented by archival footage from the original Firing Line to remind viewers of longstanding conservative and liberal arguments, where they've been disproved or reinforced over time.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204210000 -0500" stop="20261205003000 -0500" channel="FOX.US">
-    <title>Mountain West Football Championship</title>
-    <desc>Mountain West Football Championship from 1999 to 2012, the champion of the Mountain West was determined by regular season record. Beginning in 2013, following the expansion to twelve members and the division of the conference into Mountain and West Divisions, the conference championship game was held between the two division winners. The Mountain West is one of four conferences to have its championship game at a campus site, along with the American Athletic Conference, Conference USA, and the Sun Belt Conference. The most recent 2022 championship game was the last to feature division winners. On May 20, 2022, the MW announced that it would eliminate its football divisions effective with the 2023 season, instead sending the top two teams in the conference standings to the title game. Two days earlier, the NCAA Division I Council had approved a rule change that gave all FBS conferences full freedom to determine the participants in their football championship games.The inaugural MW Championship Game was played on December 7, 2013, at Fresno State's Bulldog Stadium.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204210000 -0500" stop="20261204220000 -0500" channel="STARZ.US">
-    <title>P-Valley</title>
-    <desc>P-Valley is a scripted one-hour drama that takes an unflinching and unapologetic look at the lives of pole dancers working down in the Dirty Delta. Set in an infamous Mississippi "shake junt" called The Pynk, P-Valley is an intimate window to the unexplored southern strip club world, where the desires of pro-ballers and politicians collide with the dreams of five brave women. For these women, the line between performance and reality becomes blurred, as the drama of their outside lives threaten their onstage personas. On the quest for money, power, and respect, each woman must make a choice. For some it's a step down, for others a step up, as The Pynk stage constantly shape-shifts between a platform for freedom and a gilded cage.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204210000 -0500" stop="20261204220300 -0500" channel="History.US">
-    <title>The UnBelievable with Dan Aykroyd</title>
-    <desc>Did you know that a brown bear became a war hero for the Allies during WWII? Or that a flying lawnmower once killed a spectator at a football game? What about the story of the 19th century doctor who ate vomit to understand how yellow fever is transmitted?If you haven't, then brace yourself for The UnBelievable with Dan Aykroyd.Each hour-long episode will open up our cabinet of curiosities to reveal the strangest-but-true stories in human history, brought to life through dynamic recreation, compelling graphics, and arresting archival. These seemingly tall tales all actually happened, and our cast of experts dives into the historical record to tell you how and why.It's a bizarro barrage of people, places and events that prove just how weird our world can be.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204210000 -0500" stop="20261204220000 -0500" channel="MS NOW.US">
-    <title>The Briefing with Jen Psaki</title>
-    <desc>Based in Washington, D.C., The Briefing with Jen Psaki will pull from Psaki's decades-long experiences on campaign buses, in the Oval Office, at the State Department, and in the briefing room to dissect the most important stories of the day. Every day the show will aim to help viewers better understand the happenings in Washington and around the country, how it impacts their communities, and what leaders are doing to stand up for the people they represent.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204210000 -0500" stop="20261204220000 -0500" channel="CNN.US">
-    <title>The Source with Kaitlan Collins</title>
-    <desc>The Source with Kaitlan Collins - Kaitlan Collins chases the facts, asks the tough questions, and connects with her sources in primetime.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204210800 -0500" stop="20261204220900 -0500" channel="Discovery.US">
-    <title>Rocky Mountain Wreckers</title>
-    <desc>When winter slams into the highways of the American Rockies, heavy recovery specialists from four companies race into action, working to clear wrecks and open roads. Whether it's a raging fire or toxic spill, crews roll up ready to battle the wreckage. They've got the equipment and the skills. But with more than a million people depending on the route that crosses these three states every day, the one thing they don't have, is time.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204211500 -0500" stop="20261204214500 -0500" channel="NBC.US">
-    <title>Happy's Place</title>
-    <desc>Happy's Place follows Bobbie who inherits her father's restaurant and is less than thrilled to discover that she has a new business partner in the half-sister she never knew she had.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204214500 -0500" stop="20261204221600 -0500" channel="NBC.US">
-    <title>Newlyweds</title>
-    <desc>A later-in-life love story about a free-spirited woman and a buttoned-up professor who marry impetuously after a whirlwind courtship.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204220000 -0500" stop="20261204223000 -0500" channel="HBO.US">
-    <title>It's Florida, Man</title>
-    <desc>This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilarious and outrageous series sheds light on the viral, wacky and weird. Covering diverse topics - from mermaids to witches, extreme fantasies and feral bunnies with equal parts humor and heart, IT'S FLORIDA, MAN is a love letter to the beaches, backwaters, and especially the people of a misunderstood yet magical state.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204220000 -0500" stop="20261204230000 -0500" channel="MS NOW.US">
-    <title>The Last Word with Lawrence O'Donnell</title>
-    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204220000 -0500" stop="20261204230000 -0500" channel="CNN.US">
-    <title>CNN NewsNight with Abby Phillip</title>
-    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204220300 -0500" stop="20261204230500 -0500" channel="History.US">
-    <title>Mysteries from Above</title>
-    <desc>Investigate significant historic and contemporary sites from the revealing vantage points of drone, satellite, and aerial photography. Each episode contains four distinct stories, and each story begins with a view from above, allowing for a unique perspective from which to understand the site below, dramatically changing the way we see ourselves and the world around us.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204230000 -0500" stop="20261205000000 -0500" channel="PBS.US">
-    <title>Amanpour &amp; Co.</title>
-    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204230000 -0500" stop="20261205000000 -0500" channel="MS NOW.US">
-    <title>The 11th Hour with Ali Velshi</title>
-    <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204230000 -0500" stop="20261205000000 -0500" channel="CNN.US">
-    <title>Laura Coates Live</title>
-    <desc>In Laura Coates Live, Laura goes inside the story with a relentless pursuit of the facts. She is CNN's chief legal analyst, playing a central role in the network's extensive legal programming.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204000000 -0500" stop="20261204020000 -0500" channel="CNN.US">
-    <title>The Story Is with Elex Michaelson</title>
-    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
-    <category>TV Show</category>
-  </programme>
   <programme start="20261204000000 -0500" stop="20261204020000 -0500" channel="CNN.US">
     <title>The Story Is with Elex Michaelson</title>
     <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
@@ -715,6 +421,11 @@
   <programme start="20261206190000 -0500" stop="20261206200000 -0500" channel="ABC.US">
     <title>America's Funniest Home Videos</title>
     <desc>ABC's longest-running primetime entertainment show, America's Funniest Home Videos, returns for season 36 this fall with the same mission -- giving families something genuinely funny to enjoy together on Sunday nights."AFV," the longest-running primetime entertainment show in ABC history, returns for season 36 with the same mission - to provide viewers with hysterical moments that fly by at a dizzying pace.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261206193000 -0500" stop="20261206203000 -0500" channel="CBS.US">
+    <title>60 Minutes</title>
+    <desc>60 Minutes has been on the air since 1968, beginning on a Tuesday, but spending most of its time on Sundays, where it remains today. This popular news magazine provides both hard hitting investigations, interviews and features, along with people in the news and current events. 60 Minutes has set unprecedented records in the Nielsen's ratings with a number 1 rating, five times, making it among the most successful TV programs in all of television history. This series has won more Emmy awards than any other news program and in 2003, Don Hewitt, the creator (back in 1968), was awarded the Lifetime Achievement Emmy, along with the 60 Minute correspondents. Added to the 11 Peabody awards, this phenomenally long-lived series has collected 78 awards up to the 2005 season and remains among the viewers top choice for news magazine features.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261206200000 -0500" stop="20261206203000 -0500" channel="FOX.US">
@@ -1207,6 +918,11 @@
     <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261208200000 -0500" stop="20261208210000 -0500" channel="CNN.US">
+    <title>Anderson Cooper 360°</title>
+    <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261208210000 -0500" stop="20261208220000 -0500" channel="CBS.US">
     <title>NCIS: New York</title>
     <desc>Legendary NCIS Agent Sam Hanna returns to his hometown of New York City to their field office, partnering with a roguish agent and helping lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world.</desc>
@@ -1237,6 +953,11 @@
     <desc>Watch What Happens Live is an interactive series hosted by Bravo programming executive Andy Cohen, Bravo's Senior Vice President of Original Programming and Development, is best known to viewers as the host of the network's often explosive Watch What Happens reunion specials. Watch What Happens originally debuted as a live online show on www.bravotv.com. Watch What Happens welcomes guests from some of the cable network's most popular series, as well as other entertainment stars, to chat about pop culture and celebrities in the news!</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261208210000 -0500" stop="20261208220000 -0500" channel="CNN.US">
+    <title>The Source with Kaitlan Collins</title>
+    <desc>The Source with Kaitlan Collins - Kaitlan Collins chases the facts, asks the tough questions, and connects with her sources in primetime.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261208210100 -0500" stop="20261208220200 -0500" channel="Discovery.US">
     <title>Men vs. Food</title>
     <desc>Each week, former NFL pros and friends Ryan Fitzpatrick and Vince Wilfork will touch down in a new NFL city in search of unforgettable flavors, hidden gems and larger-than-life food challenges. After 17 seasons, nine teams and a career built on fierce competition, longtime NFL quarterback and football analyst Ryan Fitzpatrick is taking his competitive streak to a new arena. For two-time Super Bowl champion and All-Pro defensive powerhouse Vince Wilfork, tackling massive meals is second nature to him, helping fuel a dominant career in football. Bringing their competitive edge to the plate, these foodie friends will team up with hometown legends to uncover each city's signature dishes and beloved local institutions before squaring off against one another in a colossal game-day food showdown unlike anything they've done before.</desc>
@@ -1255,6 +976,11 @@
   <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="MS NOW.US">
     <title>The Last Word with Lawrence O'Donnell</title>
     <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261208230000 -0500" channel="CNN.US">
+    <title>CNN NewsNight with Abby Phillip</title>
+    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261208220100 -0500" stop="20261208223200 -0500" channel="A&amp;E.US">
@@ -1282,9 +1008,24 @@
     <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261208230000 -0500" stop="20261209000000 -0500" channel="CNN.US">
+    <title>Laura Coates Live</title>
+    <desc>In Laura Coates Live, Laura goes inside the story with a relentless pursuit of the facts. She is CNN's chief legal analyst, playing a central role in the network's extensive legal programming.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261208233500 -0500" stop="20261209003500 -0500" channel="ABC.US">
     <title>Jimmy Kimmel Live</title>
     <desc>Jimmy Kimmel Live features a diverse lineup of guests that include celebrities, athletes, musical acts, comedians and human-interest subjects, along with comedy bits and a house band.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261208000000 -0500" stop="20261208020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261208000000 -0500" stop="20261208020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261208003500 -0500" stop="20261208013500 -0500" channel="NBC.US">
@@ -1462,6 +1203,11 @@
     <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261209200000 -0500" stop="20261209210000 -0500" channel="CNN.US">
+    <title>Anderson Cooper 360°</title>
+    <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261209203000 -0500" stop="20261209210000 -0500" channel="ABC.US">
     <title>Abbott Elementary</title>
     <desc>In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don't love the school district's less-than-stellar attitude toward educating children.</desc>
@@ -1502,6 +1248,11 @@
     <desc>Based in Washington, D.C., The Briefing with Jen Psaki will pull from Psaki's decades-long experiences on campaign buses, in the Oval Office, at the State Department, and in the briefing room to dissect the most important stories of the day. Every day the show will aim to help viewers better understand the happenings in Washington and around the country, how it impacts their communities, and what leaders are doing to stand up for the people they represent.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261209210000 -0500" stop="20261209220000 -0500" channel="CNN.US">
+    <title>The Source with Kaitlan Collins</title>
+    <desc>The Source with Kaitlan Collins - Kaitlan Collins chases the facts, asks the tough questions, and connects with her sources in primetime.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261209213000 -0500" stop="20261209230000 -0500" channel="CBS.US">
     <title>The Amazing Race</title>
     <desc>From athletes and actors to tattoo artists, social workers and musicians - a diverse mix of teams will need to utilize their street smarts and savvy know-how to compete in the race of their lifetime.</desc>
@@ -1532,6 +1283,11 @@
     <desc>Watch What Happens Live is an interactive series hosted by Bravo programming executive Andy Cohen, Bravo's Senior Vice President of Original Programming and Development, is best known to viewers as the host of the network's often explosive Watch What Happens reunion specials. Watch What Happens originally debuted as a live online show on www.bravotv.com. Watch What Happens welcomes guests from some of the cable network's most popular series, as well as other entertainment stars, to chat about pop culture and celebrities in the news!</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261209220000 -0500" stop="20261209230000 -0500" channel="CNN.US">
+    <title>CNN NewsNight with Abby Phillip</title>
+    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261209220300 -0500" stop="20261209230500 -0500" channel="History.US">
     <title>Mountain Men</title>
     <desc>Have you ever wondered what it would be like to live your life off the grid? Have you wished you could shed the complications of modern society and live in the wilderness, using only the things nature has provided? Meet Eustace Conway, Tom Oar and Marty Meierotto of the new History series Mountain Men, three men who have devoted their lives to survival in its simplest form. But how simple is it really for the Mountain Men?From the rugged Blue Ridge Mountains of North Carolina to the seven-month-long winters on the Yaak River in Montana to the frigid northern range of Alaska, the country is full of some very unforgiving terrain. Watch as these men face off against mudslides, falling trees, ravaging weather and even hungry animals, to make sure they obtain the food and supplies they will need to make it through the brutal winter months ahead.</desc>
@@ -1557,9 +1313,24 @@
     <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261209230000 -0500" stop="20261210000000 -0500" channel="CNN.US">
+    <title>Laura Coates Live</title>
+    <desc>In Laura Coates Live, Laura goes inside the story with a relentless pursuit of the facts. She is CNN's chief legal analyst, playing a central role in the network's extensive legal programming.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261209233500 -0500" stop="20261210003500 -0500" channel="ABC.US">
     <title>Jimmy Kimmel Live</title>
     <desc>Jimmy Kimmel Live features a diverse lineup of guests that include celebrities, athletes, musical acts, comedians and human-interest subjects, along with comedy bits and a house band.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261209000000 -0500" stop="20261209020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261209000000 -0500" stop="20261209020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261210050000 -0500" stop="20261210060000 -0500" channel="MS NOW.US">
@@ -1727,6 +1498,11 @@
     <desc>Hard-hitting pro-wrestling action from the stars of ROH.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261210200000 -0500" stop="20261210210000 -0500" channel="CNN.US">
+    <title>Anderson Cooper 360°</title>
+    <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261210203000 -0500" stop="20261210210000 -0500" channel="CBS.US">
     <title>Eternally Yours</title>
     <desc>After 500 years, vampire couple Charles and Liz are stuck in a rut, until the arrival of their daughter's human boyfriend.</desc>
@@ -1767,6 +1543,11 @@
     <desc>Watch What Happens Live is an interactive series hosted by Bravo programming executive Andy Cohen, Bravo's Senior Vice President of Original Programming and Development, is best known to viewers as the host of the network's often explosive Watch What Happens reunion specials. Watch What Happens originally debuted as a live online show on www.bravotv.com. Watch What Happens welcomes guests from some of the cable network's most popular series, as well as other entertainment stars, to chat about pop culture and celebrities in the news!</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261210210000 -0500" stop="20261210220000 -0500" channel="CNN.US">
+    <title>The Source with Kaitlan Collins</title>
+    <desc>The Source with Kaitlan Collins - Kaitlan Collins chases the facts, asks the tough questions, and connects with her sources in primetime.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261210213000 -0500" stop="20261210220000 -0500" channel="CBS.US">
     <title>Ghosts</title>
     <desc>Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it's also inhabited by spirits of previous residents -- whom only Samantha can see and hear. Ghosts spins the funny, heartfelt story about a newfound dream that reveals connection and self-discovery aren't just for the living.</desc>
@@ -1792,6 +1573,11 @@
     <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261210220000 -0500" stop="20261210230000 -0500" channel="CNN.US">
+    <title>CNN NewsNight with Abby Phillip</title>
+    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261210230000 -0500" stop="20261210233500 -0500" channel="Comedy Central.US">
     <title>The Daily Show</title>
     <desc>Hosted by a rotating cast of comedy greats, The Daily Show remains the go-to source for provocative satire, insightful interviews and an award-winning team of correspondents and contributors.</desc>
@@ -1802,99 +1588,264 @@
     <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261210230000 -0500" stop="20261211000000 -0500" channel="CNN.US">
+    <title>Laura Coates Live</title>
+    <desc>In Laura Coates Live, Laura goes inside the story with a relentless pursuit of the facts. She is CNN's chief legal analyst, playing a central role in the network's extensive legal programming.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261210233500 -0500" stop="20261211003500 -0500" channel="ABC.US">
     <title>Jimmy Kimmel Live</title>
     <desc>Jimmy Kimmel Live features a diverse lineup of guests that include celebrities, athletes, musical acts, comedians and human-interest subjects, along with comedy bits and a house band.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261203003500 -0500" stop="20261203023500 -0500" channel="BBC Two.GB">
-    <title>Snooker UK Championship Highlights</title>
-    <desc>Hazer Irvine presents highlights of the days snooker action.</desc>
+  <programme start="20261210000000 -0500" stop="20261210020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204124500 -0500" stop="20261204125000 -0500" channel="5.GB">
-    <title>5 News at Lunchtime</title>
-    <desc>The latest national and international news, sport and weather.</desc>
+  <programme start="20261210000000 -0500" stop="20261210020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204141000 -0500" stop="20261204150000 -0500" channel="Channel 4.GB">
-    <title>Countdown</title>
-    <desc>The show in which two contestants engage in a battle of wits, competing against the clock in games of lexical dexterity and numerical agility.</desc>
+  <programme start="20261211050000 -0500" stop="20261211060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204160000 -0500" stop="20261204170000 -0500" channel="ITV1.GB">
-    <title>Deal or No Deal</title>
-    <desc>The iconic TV series Deal or No Deal is back but in a brand-new setting with brand-new prize boxes and a new batch of contestants hoping to win a whopping cash prize but who will have what it takes to beat our brand new Banker?</desc>
+  <programme start="20261211060000 -0500" stop="20261211090000 -0500" channel="MS NOW.US">
+    <title>Morning Joe</title>
+    <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204170000 -0500" stop="20261204180000 -0500" channel="5.GB">
-    <title>5 News at 5</title>
-    <desc>National and international news.</desc>
+  <programme start="20261211070000 -0500" stop="20261211090000 -0500" channel="ABC.US">
+    <title>Good Morning America</title>
+    <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204180000 -0500" stop="20261204183000 -0500" channel="BBC Two.GB">
-    <title>House of Games</title>
-    <desc>Four famous faces go toe-to-toe in testing their general knowledge skills. Who'll end the week triumphant and grab the exclusive, money-can't-buy prizes?</desc>
+  <programme start="20261211070000 -0500" stop="20261211090000 -0500" channel="NBC.US">
+    <title>Today</title>
+    <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204183000 -0500" stop="20261204190000 -0500" channel="BBC Two.GB">
-    <title>Strictly Come Dancing - It Takes Two</title>
-    <desc>All the backstage gossip from Strictly Come Dancing, with the secrets, slips and stories from the practice rooms.</desc>
+  <programme start="20261211070000 -0500" stop="20261211090000 -0500" channel="CBS.US">
+    <title>CBS Mornings</title>
+    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204185500 -0500" stop="20261204190000 -0500" channel="5.GB">
-    <title>5 News at 18.55</title>
-    <desc>National and international news.</desc>
+  <programme start="20261211080000 -0500" stop="20261211100000 -0500" channel="NFL Network.US">
+    <title>Good Morning Football</title>
+    <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204193000 -0500" stop="20261204200000 -0500" channel="BBC Two.GB">
-    <title>Naturewatch</title>
-    <desc>Naturewatch is a weekly celebration of British wildlife.Bringing together the stories that make us curious, the behaviours that make us wonder and the unexpected discoveries about the wildlife we think we know. It's a lively, entertaining deep dive into the natural world on our doorstep.Broadcasting weekly from a studio pod nestled in the British countryside near Bristol, Chris Packham will be joined by Kyle Thomas and Megan McCubbin – three curious minds, a wealth of expertise and one shared obsession with the natural world.</desc>
+  <programme start="20261211090000 -0500" stop="20261211100000 -0500" channel="Syndication.US">
+    <title>The 700 Club</title>
+    <desc>The 700 Club is a talk show featuring guests, news and spiritual stories from a Christian perspective. News stories are often related to Bible passages. Fundamentalist preacher and one-time presidential candidate Pat Robertson hosts this long-running religious show.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204193000 -0500" stop="20261204200000 -0500" channel="Channel 4.GB">
-    <title>Unreported World</title>
-    <desc>Unreported World is a foreign affairs programme produced by Quicksilver Media Productions and broadcast by Channel 4 in the United Kingdom. Over the course of its twenty-six series, reporters have travelled to dangerous locations all over the world in an attempt to uncover stories usually ignored by the world media.</desc>
+  <programme start="20261211090000 -0500" stop="20261211110000 -0500" channel="MS NOW.US">
+    <title>Money, Power, Politics with Stephanie Ruhle</title>
+    <desc>Money, Power, Politics with Stephanie Ruhle, utilizing her extensive Wall Street background to analyze the high-stakes intersection of money, power, and politics, Stephanie Ruhle delivers original reporting and hard-hitting interviews on the stories that directly affect Americans' lives. The program focuses on business and political news, featuring the "Nightcap" roundtable segment from her previous show, The 11th Hour</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204195500 -0500" stop="20261204200000 -0500" channel="5.GB">
-    <title>5 News at 19:55</title>
-    <desc>National and international news</desc>
+  <programme start="20261211090000 -0500" stop="20261211100000 -0500" channel="NBC.US">
+    <title>Today 3rd Hour</title>
+    <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204200000 -0500" stop="20261204203000 -0500" channel="BBC Alba.GB">
-    <title>An Là</title>
-    <desc>National, international and local news from the BBC Alba team.</desc>
+  <programme start="20261211100000 -0500" stop="20261211120000 -0500" channel="ESPN.US">
+    <title>First Take</title>
+    <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="5.GB">
-    <title>Inside the Bomb Squad: Zero Hour</title>
-    <desc>In this gripping documentary series, we're on the frontline with some of the most elite units of the British Army and Royal Navy; the bomb disposal squads who face over 2,500 bomb emergencies each year. These men and women put their lives on the line every day of the week to keep us safe.With emotional testimony from survivors of major wars and terror attacks, coupled with dramatic footage of war zones and inner-city massacres, we also meet the military personnel who served across the world risking everything to keep others safe.Packed with high-octane drama, explosions, and life-or-death moments that will leave viewers breathless, you'll be glad these real-life heroes are out there protecting us 24/7.</desc>
+  <programme start="20261211100000 -0500" stop="20261211110000 -0500" channel="NBC.US">
+    <title>TODAY with Jenna &amp; Sheinelle</title>
+    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204210000 -0500" stop="20261204220000 -0500" channel="Channel 4.GB">
-    <title>Gogglebox</title>
-    <desc>Gogglebox is a British observational documentary television show which has aired on Channel 4 since 2013. The show focuses on families, friends and couples from around the country in their living rooms watching the last week's of British television.</desc>
+  <programme start="20261211110000 -0500" stop="20261211120000 -0500" channel="MS NOW.US">
+    <title>State of Play with Peter Alexander</title>
+    <desc>State of Play focuses on authoritative and original reporting, thoughtful conversations, and in-depth analysis of the biggest political and national stories shaping the day,</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204210000 -0500" stop="20261204213000 -0500" channel="BBC One.GB">
-    <title>Have I Got News for You</title>
-    <desc>Based on the week's news, Have I Got News for You is fronted by guest hosts and features two regular team captains, Paul Merton and Ian Hislop. Each week the show invites two guests to cast a jaundiced eye over the week's news, resulting in a fast flow of anarchic, spontaneous and hugely entertaining wit and humour. Guests typically represent the world of politics, comedy, show-business and journalism, and are often themselves particularly newsworthy participants. The final touches of Have I Got News for You are put together only hours before recording, allowing guests to comment on the late-breaking news stories of the day.</desc>
+  <programme start="20261211110000 -0500" stop="20261211120000 -0500" channel="CBS.US">
+    <title>The Price is Right</title>
+    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204210000 -0500" stop="20261204223500 -0500" channel="ITV1.GB">
-    <title>I'm a Celebrity, Get Me Out of Here!</title>
-    <desc>I'm a Celebrity, Get Me Out of Here! is the country's top survival reality TV show, where celebrities must live without any comforts and compete against each other in order to be crowned winner.</desc>
+  <programme start="20261211110000 -0500" stop="20261211120000 -0500" channel="ABC.US">
+    <title>The View</title>
+    <desc>The View is a live, one-hour daily talk show from ABC co-hosted by Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, and Meghan McCain. It is the original forum in which real women discuss everyday issues, share their opinions and engage in colorful conversations.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204220000 -0500" stop="20261204230500 -0500" channel="Channel 4.GB">
-    <title>The Last Leg</title>
-    <desc>Adam Hills and co-hosts Josh Widdicombe and Alex Brooker provide some offbeat commentary on the significant moments of the past seven days.</desc>
+  <programme start="20261211120000 -0500" stop="20261211140000 -0500" channel="MS NOW.US">
+    <title>On the Line with Alicia Menendez</title>
+    <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204224000 -0500" stop="20261204233000 -0500" channel="BBC One.GB">
-    <title>The Graham Norton Show</title>
-    <desc>Chat show featuring celebrities, music and fabulous weirdness from the British public.</desc>
+  <programme start="20261211130000 -0500" stop="20261211140000 -0500" channel="ABC.US">
+    <title>GMA3</title>
+    <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211133000 -0500" stop="20261211140000 -0500" channel="CBS.US">
+    <title>The Bold and the Beautiful</title>
+    <desc>They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211140000 -0500" stop="20261211150000 -0500" channel="CBS.US">
+    <title>Beyond the Gates</title>
+    <desc>Beyond the Gates is set in a leafy Maryland suburb just outside of Washington D.C., and in one the most affluent African American counties in the United States. Here you'll find a posh gated community with winding tree-lined streets and luxurious mansions to call home. At the center of this community are the Duprees, a powerful and prestigious multi-generational family that is the very definition of Black royalty. But behind these pristine walls and lush, manicured gardens are juicy secrets and scandals waiting to be uncovered. And those that live outside these gates are watching closely. These are the places where our characters live, love, work and play. Those who have "made it" and those who haven't are all trying to navigate life … and some with more grace than others.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211140000 -0500" stop="20261211160000 -0500" channel="MS NOW.US">
+    <title>The Moment with Katy Tur</title>
+    <desc>The Moment with Katy Tur is designed to move beyond the immediate headlines to provide deeper context and understanding of the political and national stories shaping the day.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211140000 -0500" stop="20261211150000 -0500" channel="ABC.US">
+    <title>General Hospital</title>
+    <desc>General Hospital, which celebrated its golden anniversary on April 1, 2013, continues its tradition of passion, intrigue and adventure that takes place in the fictional town of Port Charles in upstate New York. The glamour and excitement of those who have come to find their destinies in this familiar seaport town intertwine with the lives, loves and fortunes of beloved, well-known faces. As always, love, danger and mind blowing plot twists continue to abound on General Hospital with contemporary storylines and unforgettable characters.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211160000 -0500" stop="20261211170000 -0500" channel="CNN.US">
+    <title>The Arena with Kasie Hunt</title>
+    <desc>Kasie Hunt brings key players into the arena for sharp analysis and panel discussion on the latest news in politics and culture.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211160000 -0500" stop="20261211180000 -0500" channel="MS NOW.US">
+    <title>Deadline: White House</title>
+    <desc>Hosted by Nicolle Wallace, this program provides in-depth reporting and dynamic discussions on the political stories driving the news cycle. Nicolle Wallace brings viewers the latest political developments of the day, in addition to interviews with leading newsmakers and influential politicians. Drawing on her years of experience as communications chief for President George W. Bush and senior advisor for the McCain-Palin campaign, Wallace provides political insight and clarity on where key decision-makers stand on complex issues.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211180000 -0500" stop="20261211190000 -0500" channel="MS NOW.US">
+    <title>The Beat with Ari Melber</title>
+    <desc>The Beat with Ari Melber delivers the biggest political and news stories of the day, with interviews and original reporting from around the nation. An Emmy-winning journalist, attorney and former Senate staffer, Melber cuts through the spin and the noise to tell you what's really happening. Real news, every night.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211183000 -0500" stop="20261211190000 -0500" channel="NBC.US">
+    <title>NBC Nightly News</title>
+    <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211183000 -0500" stop="20261211190000 -0500" channel="CBS.US">
+    <title>CBS Evening News</title>
+    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211190000 -0500" stop="20261211210000 -0500" channel="ESPN.US">
+    <title>College Football Awards</title>
+    <desc>The College Football Awards began with the inaugural presentation on 7 December 1991. In this annual event winners of several major NCAA college football awards are announced. There is a total of 11 awards that are present each year during this live telecast: Maxwell Award (most outstanding player), Chuck Bednarik Award (defensive player of the year), Biletnikoff Award (most outstanding wide receiver), Lou Groza Collegiate Place-Kicker Award (most outstanding placekicker), Ray Guy Award (most outstanding punter), Davey O'Brien National Quarterback Award (best quarterback), Outland Trophy (most outstanding interior lineman), Jim Thorpe Award (most outstanding defensive back), and Doak Walker Award (most outstanding running back), the John Mackey Award (most outstanding tight end) and the Rimington Award (most outstanding center).</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211190000 -0500" stop="20261211200000 -0500" channel="MS NOW.US">
+    <title>The Weeknight</title>
+    <desc>One-on-one conversations with politicians and newsmakers, and the breaking issues of the day.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211203000 -0500" channel="PBS.US">
+    <title>Washington Week with The Atlantic</title>
+    <desc>On Washington Week (formerly Washington Week with Gwen Ifill) guest journalists weigh in on issues of the week in this venerable roundtable, the first program ever fed by PBS (previously it had aired on WETA-TV in Washington, D.C., and other East Coast public stations). Though its format is panel discussion, there have been occasional one-on-one interviews, a notable example being host Paul Duke's 1994 White House visit with President Bill Clinton. The series won a DuPont-Columbia University Award in 1974.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211210000 -0500" channel="CBS.US">
+    <title>Sheriff Country</title>
+    <desc>Sheriff Country focuses on straight-shooting sheriff Mickey Fox, the stepsister of Cal Fire's division chief Sharon Leone, who investigates criminal activity as she patrols the streets of small-town Edgewater while contending with her ex-con father, Wes, who is an off-the-grid marijuana grower, and a mysterious incident involving her wayward daughter.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211210800 -0500" channel="Discovery.US">
+    <title>Gold Rush</title>
+    <desc>Gold Rush follows six men who, in the face of an economic meltdown, risk everything - their families, their dignity, and in some cases, their lives - to strike it rich mining for gold in the wilds of Alaska. Inspired by his father Jack, Todd Hoffman of Sandy, Oregon, leads a group of greenhorn miners to forge a new frontier and save their families from dire straits. While leasing a gold claim in Alaska, Todd and his company of newbies face the grandeur of Alaska as well as its hardships, including an impending winter that will halt operations and the opportunity to strike gold. In an effort to keep the operation running, the team takes fate into their own hands with a make or break venture that will change their lives forever.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211210000 -0500" channel="MS NOW.US">
+    <title>All In with Chris Hayes</title>
+    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211210000 -0500" channel="STARZ.US">
+    <title>P-Valley</title>
+    <desc>P-Valley is a scripted one-hour drama that takes an unflinching and unapologetic look at the lives of pole dancers working down in the Dirty Delta. Set in an infamous Mississippi "shake junt" called The Pynk, P-Valley is an intimate window to the unexplored southern strip club world, where the desires of pro-ballers and politicians collide with the dreams of five brave women. For these women, the line between performance and reality becomes blurred, as the drama of their outside lives threaten their onstage personas. On the quest for money, power, and respect, each woman must make a choice. For some it's a step down, for others a step up, as The Pynk stage constantly shape-shifts between a platform for freedom and a gilded cage.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211210000 -0500" channel="CNN.US">
+    <title>Anderson Cooper 360°</title>
+    <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211203000 -0500" stop="20261211210000 -0500" channel="PBS.US">
+    <title>Firing Line with Margaret Hoover</title>
+    <desc>Firing Line with Margaret Hoover maintains the character of the original, providing a platform that is diligent in its commitment to civility and the rigorous exchange of opinion. Interviews and debates will highlight leading lights from the left and right, complemented by archival footage from the original Firing Line to remind viewers of longstanding conservative and liberal arguments, where they've been disproved or reinforced over time.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210000 -0500" stop="20261211220000 -0500" channel="CBS.US">
+    <title>Fire Country</title>
+    <desc>In Fire Country, seeking redemption and a shortened prison sentence, young convict Bode Donovan joins a firefighting program that returns him to his small Northern California hometown, where he and other inmates work alongside elite firefighters to extinguish massive blazes across the region.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210000 -0500" stop="20261211220300 -0500" channel="History.US">
+    <title>The UnBelievable with Dan Aykroyd</title>
+    <desc>Did you know that a brown bear became a war hero for the Allies during WWII? Or that a flying lawnmower once killed a spectator at a football game? What about the story of the 19th century doctor who ate vomit to understand how yellow fever is transmitted?If you haven't, then brace yourself for The UnBelievable with Dan Aykroyd.Each hour-long episode will open up our cabinet of curiosities to reveal the strangest-but-true stories in human history, brought to life through dynamic recreation, compelling graphics, and arresting archival. These seemingly tall tales all actually happened, and our cast of experts dives into the historical record to tell you how and why.It's a bizarro barrage of people, places and events that prove just how weird our world can be.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210000 -0500" stop="20261211230000 -0500" channel="ABC.US">
+    <title>20/20</title>
+    <desc>20/20 continues to combine hard-hitting investigative reports, newsmaker interviews and compelling human interest and feature stories.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210000 -0500" stop="20261211220000 -0500" channel="MS NOW.US">
+    <title>The Briefing with Jen Psaki</title>
+    <desc>Based in Washington, D.C., The Briefing with Jen Psaki will pull from Psaki's decades-long experiences on campaign buses, in the Oval Office, at the State Department, and in the briefing room to dissect the most important stories of the day. Every day the show will aim to help viewers better understand the happenings in Washington and around the country, how it impacts their communities, and what leaders are doing to stand up for the people they represent.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210000 -0500" stop="20261211220000 -0500" channel="CNN.US">
+    <title>The Source with Kaitlan Collins</title>
+    <desc>The Source with Kaitlan Collins - Kaitlan Collins chases the facts, asks the tough questions, and connects with her sources in primetime.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210800 -0500" stop="20261211220900 -0500" channel="Discovery.US">
+    <title>Rocky Mountain Wreckers</title>
+    <desc>When winter slams into the highways of the American Rockies, heavy recovery specialists from four companies race into action, working to clear wrecks and open roads. Whether it's a raging fire or toxic spill, crews roll up ready to battle the wreckage. They've got the equipment and the skills. But with more than a million people depending on the route that crosses these three states every day, the one thing they don't have, is time.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211220000 -0500" stop="20261211230000 -0500" channel="CBS.US">
+    <title>Boston Blue</title>
+    <desc>In Boston Blue, NYPD Detective Danny Reagan takes a position with Boston PD. Once in Boston, he is paired with Detective Lena Silver, the eldest daughter of a prominent law enforcement family.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211220000 -0500" stop="20261211223000 -0500" channel="HBO.US">
+    <title>It's Florida, Man</title>
+    <desc>This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilarious and outrageous series sheds light on the viral, wacky and weird. Covering diverse topics - from mermaids to witches, extreme fantasies and feral bunnies with equal parts humor and heart, IT'S FLORIDA, MAN is a love letter to the beaches, backwaters, and especially the people of a misunderstood yet magical state.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211220000 -0500" stop="20261211230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211220000 -0500" stop="20261211230000 -0500" channel="CNN.US">
+    <title>CNN NewsNight with Abby Phillip</title>
+    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211220300 -0500" stop="20261211230500 -0500" channel="History.US">
+    <title>Mysteries from Above</title>
+    <desc>Investigate significant historic and contemporary sites from the revealing vantage points of drone, satellite, and aerial photography. Each episode contains four distinct stories, and each story begins with a view from above, allowing for a unique perspective from which to understand the site below, dramatically changing the way we see ourselves and the world around us.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211230000 -0500" stop="20261212000000 -0500" channel="MS NOW.US">
+    <title>The 11th Hour with Ali Velshi</title>
+    <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211230000 -0500" stop="20261212000000 -0500" channel="CNN.US">
+    <title>Laura Coates Live</title>
+    <desc>In Laura Coates Live, Laura goes inside the story with a relentless pursuit of the facts. She is CNN's chief legal analyst, playing a central role in the network's extensive legal programming.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211000000 -0500" stop="20261211020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261205180000 -0500" stop="20261205193000 -0500" channel="Channel 4.GB">
@@ -2302,19 +2253,69 @@
     <desc>Dispatches is the British TV current affairs documentary series on Channel 4, first transmitted in 1987. The programme covers issues about British society, politics, health,religion, international current affairs and the environment, and often features a mole inside organisations under journalistic investigation.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204060000 -0500" stop="20261204090000 -0500" channel="ABC.AU">
-    <title>ABC News Breakfast</title>
-    <desc>Be the first to know what's happened overnight. Michael Rowland and Lisa Millar, Paul Kennedy, Georgie Tunny and Nate Byrne bring you breaking news, interviews and all the information you need to get you through the day.</desc>
+  <programme start="20261211124500 -0500" stop="20261211125000 -0500" channel="5.GB">
+    <title>5 News at Lunchtime</title>
+    <desc>The latest national and international news, sport and weather.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204120000 -0500" stop="20261204130000 -0500" channel="ABC.AU">
-    <title>ABC News at Noon</title>
-    <desc>Ros Childs presents the latest from ABC News, following today's top stories and coverage of events as they unfold. Plus comprehensive analysis and original reporting from ABC reporters around Australia and the world.</desc>
+  <programme start="20261211141000 -0500" stop="20261211150000 -0500" channel="Channel 4.GB">
+    <title>Countdown</title>
+    <desc>The show in which two contestants engage in a battle of wits, competing against the clock in games of lexical dexterity and numerical agility.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261204230000 -0500" stop="20261204233000 -0500" channel="ABC.AU">
-    <title>ABC Late News</title>
-    <desc>More news, more often. Wherever you are stay in touch with ABC News. We've got more reporters in more places, connecting communities and covering the stories and issues that matter to you. Presented by Jade Barker.</desc>
+  <programme start="20261211170000 -0500" stop="20261211180000 -0500" channel="5.GB">
+    <title>5 News at 5</title>
+    <desc>National and international news.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211183000 -0500" stop="20261211190000 -0500" channel="BBC Two.GB">
+    <title>Strictly Come Dancing - It Takes Two</title>
+    <desc>All the backstage gossip from Strictly Come Dancing, with the secrets, slips and stories from the practice rooms.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211185500 -0500" stop="20261211190000 -0500" channel="5.GB">
+    <title>5 News at 18.55</title>
+    <desc>National and international news.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211195500 -0500" stop="20261211200000 -0500" channel="5.GB">
+    <title>5 News at 19:55</title>
+    <desc>National and international news</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211210000 -0500" channel="5.GB">
+    <title>Inside the Bomb Squad: Zero Hour</title>
+    <desc>In this gripping documentary series, we're on the frontline with some of the most elite units of the British Army and Royal Navy; the bomb disposal squads who face over 2,500 bomb emergencies each year. These men and women put their lives on the line every day of the week to keep us safe.With emotional testimony from survivors of major wars and terror attacks, coupled with dramatic footage of war zones and inner-city massacres, we also meet the military personnel who served across the world risking everything to keep others safe.Packed with high-octane drama, explosions, and life-or-death moments that will leave viewers breathless, you'll be glad these real-life heroes are out there protecting us 24/7.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211200000 -0500" stop="20261211210000 -0500" channel="BBC Two.GB">
+    <title>Gardeners' World Winter Specials</title>
+    <desc>Monty and the team celebrate the joy that the gardening year brings.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210000 -0500" stop="20261211220000 -0500" channel="Channel 4.GB">
+    <title>Gogglebox</title>
+    <desc>Gogglebox is a British observational documentary television show which has aired on Channel 4 since 2013. The show focuses on families, friends and couples from around the country in their living rooms watching the last week's of British television.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211210000 -0500" stop="20261211213000 -0500" channel="BBC One.GB">
+    <title>Have I Got News for You</title>
+    <desc>Based on the week's news, Have I Got News for You is fronted by guest hosts and features two regular team captains, Paul Merton and Ian Hislop. Each week the show invites two guests to cast a jaundiced eye over the week's news, resulting in a fast flow of anarchic, spontaneous and hugely entertaining wit and humour. Guests typically represent the world of politics, comedy, show-business and journalism, and are often themselves particularly newsworthy participants. The final touches of Have I Got News for You are put together only hours before recording, allowing guests to comment on the late-breaking news stories of the day.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211220000 -0500" stop="20261211230500 -0500" channel="Channel 4.GB">
+    <title>The Last Leg</title>
+    <desc>Adam Hills and co-hosts Josh Widdicombe and Alex Brooker provide some offbeat commentary on the significant moments of the past seven days.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211224000 -0500" stop="20261211233000 -0500" channel="BBC One.GB">
+    <title>The Graham Norton Show</title>
+    <desc>Chat show featuring celebrities, music and fabulous weirdness from the British public.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211220000 -0500" stop="20261211230000 -0500" channel="Global.CA">
+    <title>Crime Beat</title>
+    <desc>Crime Beat is a true crime series that takes viewers deep into some of Canada's most infamous criminal cases. Hosted by Antony Robart and based on the highly successful podcast by Nancy Hixt, Crime Beat showcases some of the best investigative crime reporting from the Global News reporters who covered the stories in real time. Using extensive archives, intimate family interviews, each week Crime Beat reveals new details that go beyond the news headlines: giving a voice to victims and their families, unraveling how each case was solved through the eyes of the detectives and forensic specialists, and exploring lasting impacts on the community and justice system.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261206090000 -0500" stop="20261206100000 -0500" channel="ABC.AU">
