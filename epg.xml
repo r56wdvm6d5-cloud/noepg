@@ -1,43 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="TVMaze EPG Generator" generator-info-url="https://www.tvmaze.com/api">
-  <channel id="CNN.US">
-    <display-name>CNN</display-name>
+  <channel id="MS NOW.US">
+    <display-name>MS NOW</display-name>
     <country>US</country>
   </channel>
   <channel id="ABC.US">
     <display-name>ABC</display-name>
     <country>US</country>
   </channel>
-  <channel id="Discovery.US">
-    <display-name>Discovery</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="MS NOW.US">
-    <display-name>MS NOW</display-name>
+  <channel id="NBC.US">
+    <display-name>NBC</display-name>
     <country>US</country>
   </channel>
   <channel id="CBS.US">
     <display-name>CBS</display-name>
     <country>US</country>
   </channel>
-  <channel id="NBC.US">
-    <display-name>NBC</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="History.US">
-    <display-name>History</display-name>
+  <channel id="CNN.US">
+    <display-name>CNN</display-name>
     <country>US</country>
   </channel>
   <channel id="ESPN.US">
     <display-name>ESPN</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="PBS.US">
-    <display-name>PBS</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="A&amp;E.US">
-    <display-name>A&amp;E</display-name>
     <country>US</country>
   </channel>
   <channel id="FOX.US">
@@ -46,6 +30,14 @@
   </channel>
   <channel id="Bravo.US">
     <display-name>Bravo</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="History.US">
+    <display-name>History</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="A&amp;E.US">
+    <display-name>A&amp;E</display-name>
     <country>US</country>
   </channel>
   <channel id="HBO.US">
@@ -68,20 +60,32 @@
     <display-name>The CW</display-name>
     <country>US</country>
   </channel>
+  <channel id="Discovery.US">
+    <display-name>Discovery</display-name>
+    <country>US</country>
+  </channel>
   <channel id="National Geographic.US">
     <display-name>National Geographic</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="PBS.US">
+    <display-name>PBS</display-name>
     <country>US</country>
   </channel>
   <channel id="STARZ.US">
     <display-name>STARZ</display-name>
     <country>US</country>
   </channel>
-  <channel id="Channel 4.GB">
-    <display-name>Channel 4</display-name>
+  <channel id="ITV1.GB">
+    <display-name>ITV1</display-name>
     <country>GB</country>
   </channel>
   <channel id="BBC One.GB">
     <display-name>BBC One</display-name>
+    <country>GB</country>
+  </channel>
+  <channel id="Channel 4.GB">
+    <display-name>Channel 4</display-name>
     <country>GB</country>
   </channel>
   <channel id="5.GB">
@@ -90,10 +94,6 @@
   </channel>
   <channel id="BBC Alba.GB">
     <display-name>BBC Alba</display-name>
-    <country>GB</country>
-  </channel>
-  <channel id="ITV1.GB">
-    <display-name>ITV1</display-name>
     <country>GB</country>
   </channel>
   <channel id="BBC Two.GB">
@@ -128,186 +128,6 @@
     <display-name>ABC</display-name>
     <country>AU</country>
   </channel>
-  <programme start="20261204000000 -0500" stop="20261204020000 -0500" channel="CNN.US">
-    <title>The Story Is with Elex Michaelson</title>
-    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261204020000 -0500" stop="20261204030000 -0500" channel="ABC.US">
-    <title>ABC World News Now</title>
-    <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205053000 -0500" stop="20261205060000 -0500" channel="Discovery.US">
-    <title>Live to Farm</title>
-    <desc>It takes a family to raise a farm! This new reality series provides a glimpse into the life and living of America's farm families. They work hard and play even harder.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205070000 -0500" stop="20261205100000 -0500" channel="MS NOW.US">
-    <title>The Weekend</title>
-    <desc>Fresh analysis of the week's biggest events and a rotating crew of major D.C. newsmakers.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205070000 -0500" stop="20261205080000 -0500" channel="ABC.US">
-    <title>Good Morning America: Weekend Edition</title>
-    <desc>GMA Weekend expanded to seven days a week in September 2004, providing up-to-the-minute news, weather and topical features from the familiar set of the weekday program located at the crossroads of the world, Times Square. The show's increased focus on lifestyle, leisure and family-oriented topics are suited for the relaxed pace of the weekend, attracting engaged and loyal GMA viewers as they start their days.Co-anchors Dan Harris and Paula Faris bring great energy and vitality to the morning show. In his 11 years at ABC News, Dan has traveled the globe, reporting from Haiti, Pakistan, Afghanistan, Iraq, Ground Zero, South Korea, Israel and the West Bank. His interests range from international affairs and politics to technology and indie music. Former anchor of ABC's World News Now and America This Morning, Paula delivered unforgettable and colorful accounts from the World Cup. Her popular Real Money reports have shown American families how to save thousands of dollars. As the audience on the weekend continues to grow, GMA is now the #1 morning newscast on Saturdays and regularly beats NBC's Today on Sunday mornings.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205070000 -0500" stop="20261205090000 -0500" channel="CBS.US">
-    <title>CBS Saturday Morning</title>
-    <desc>Hosts Jeff Glor, Dana Jacobson and Michelle Miller provide original reporting, breaking news, and profiles of leading figures in culture and the arts from the Times Square studio on the Saturday edition of the CBS morning news family.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205070000 -0500" stop="20261205090000 -0500" channel="NBC.US">
-    <title>Saturday Today</title>
-    <desc>Interviews, stories and reviews intended to inform, entertain, inspire and set the day's agenda.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205090000 -0500" stop="20261205100000 -0500" channel="CNN.US">
-    <title>Smerconish</title>
-    <desc>After serving as an MSNBC contributor and guest-host on the network for four years, TV and radio personality Michael Smerconish believed he was ready to head a show of his own. CNN agreed, and thus was born Smerconish, an hour long Saturday morning program that takes after its host's independent views. Using a topical, conversational format, he aims for the TV show to be an extension of his weekday radio broadcast, with free-flowing topics and the ability to discuss issues that strike a chord with the audience. Along the same lines, he thinks it's important to present the content in an engaging manner, free of my-way-or-the-highway ideology. Smerconish, who has a law degree from the University of Pennsylvania, is also a New York Times' best-selling author.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205090000 -0500" stop="20261205093000 -0500" channel="History.US">
-    <title>The Green Way Outdoors</title>
-    <desc>Kyle Green travels the world with his best friends hunting for wild game and dynamic conservation stories. Join Kyle on his extreme hunting and fishing adventures as he breaks the shackles of the modern world and gains a deeper understanding of where our food comes from. Learn about the conservation of exciting species like Buffalo, Moose, and Alligator—but also learn about the damaging effects of non-native invasive species like Asian Carp, Snakehead, and Pythons. Just know, every species Kyle targets will be prepared in his studio kitchen with a tasty recipe!</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205090000 -0500" stop="20261205120000 -0500" channel="ESPN.US">
-    <title>College GameDay</title>
-    <desc>College GameDay is an ESPN entertainment show previewing college football games. It first aired in 1987 with Tim Brando as host and Lee Corso and Beano Cook as commentators, giving an overview of college football games, but the show underwent a radical transformation beginning in 1993, and began incorporating live broadcasts. The official name of the show is College GameDay built by The Home Depot. There is a separate radio broadcast, ESPN Radio College GameDay, on ESPN Radio. Today, the only original cast member remaining is Lee Corso. Rece Davis serves as host and Kirk Herbstreit is Corso's counterpart. Starting in 2008, Desmond Howardhas been added to the cast in the show's introduction. Craig James served as an analyst from 1990 to 1995. Erin Andrews joined the GameDay crew as a co-host and contributor in 2010, replaced in 2012 by Samantha Ponder. On September 5, 2015, Rece Davis (also host of the college basketball version of GameDay), replaced Chris Fowler as host of the college football version, which itself started its 29th season on that day.The show is known for its prediction segment that appears on each broadcast. Typically there are three predictors: Corso, Herbstreit, and an invited guest, usually a celebrity, prominent athlete, or radio personality associated with the host university or school for that week. The end of the show always concludes with a catch phrase and prediction from Corso, who subsequently dons the mascot's headgear of the school he predicts to win the game, usually to the ire or excitement of local fans. Beginning with the 2013 season, GameDay airs for three hours on ESPN. Previously, beginning in 2010, the first hour of the show was broadcast on ESPNU at 9am ET, with the 2 remaining hours of the show on ESPN from 10am-noon ET.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205093000 -0500" stop="20261205100000 -0500" channel="History.US">
-    <title>The Green Way Outdoors</title>
-    <desc>Kyle Green travels the world with his best friends hunting for wild game and dynamic conservation stories. Join Kyle on his extreme hunting and fishing adventures as he breaks the shackles of the modern world and gains a deeper understanding of where our food comes from. Learn about the conservation of exciting species like Buffalo, Moose, and Alligator—but also learn about the damaging effects of non-native invasive species like Asian Carp, Snakehead, and Pythons. Just know, every species Kyle targets will be prepared in his studio kitchen with a tasty recipe!</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205100000 -0500" stop="20261205130000 -0500" channel="MS NOW.US">
-    <title>Connect with Jacob Soboroff</title>
-    <desc>Connect with Jacob Soboroff will be the network's first Los Angeles-based program. Built around the connection Soboroff has forged with the MS NOW audience for more than a decade, Connect will bring viewers closer to the stories shaping the country. Connect will also bring Soboroff's storied reporting from the ground in Los Angeles and beyond to help connect the dots between what's happening in local communities throughout the country and larger national conversations driving politics, culture, and daily life.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205110000 -0500" stop="20261205113000 -0500" channel="PBS.US">
-    <title>Milk Street Television</title>
-    <desc>The world of home cooking is undergoing a revolution with new tastes, flavors, techniques and influences. Christopher Kimball's Milk Street Television wants to change how Americans cook by bringing home a fresher, bolder, simpler way of preparing food. Chris and his test cooks search the world over looking for the best recipes, and finding home cooks who can teach better ways to prepare a meal at home. Chris also shares tips and techniques designed to make home cooking easier, like how to make foolproof egg whites and how to season a carbon steel pan. Back in the kitchen, Chris transforms what the Milk Street Television crew has learned into practical, simple recipes for home cooks everywhere.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205110000 -0500" stop="20261205120000 -0500" channel="CNN.US">
-    <title>The Amanpour Hour</title>
-    <desc>Christiane Amanpour, CNN's chief international anchor, brings valuable insight to the biggest global and domestic news stories of the week.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205110000 -0500" stop="20261205113000 -0500" channel="A&amp;E.US">
-    <title>Lakefront Luxury</title>
-    <desc>Lakefront Luxury is the ultimate escape from the hustle and bustle of the daily grind with stunning views, gorgeous waterfronts, and serene sunsets. With unlimited budgets and endless wish-lists, each episode takes you on a tour of three opulent properties, along with potential buyers, as they weigh their options and ultimately decide which home is the one for them.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205113000 -0500" stop="20261205120000 -0500" channel="A&amp;E.US">
-    <title>Lakefront Luxury</title>
-    <desc>Lakefront Luxury is the ultimate escape from the hustle and bustle of the daily grind with stunning views, gorgeous waterfronts, and serene sunsets. With unlimited budgets and endless wish-lists, each episode takes you on a tour of three opulent properties, along with potential buyers, as they weigh their options and ultimately decide which home is the one for them.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205153000 -0500" channel="ABC.US">
-    <title>ACC Football Championship Game</title>
-    <desc>The ACC Football Championship Game, also known as the Dr. Pepper ACC Football Championship Game is an American college football game held on the first Saturday in December by the Atlantic Coast Conference (ACC) each year to determine its football champion. The game pits the champion of the Coastal Division against the champion of the Atlantic Division in a game that follows the conclusion of the regular season. The game's corporate sponsor is Dr. Pepper.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205150000 -0500" channel="ESPN.US">
-    <title>MAC Football Championship</title>
-    <desc>The MAC Football Championship is a football game between the winners of the East and West divisions of the Mid-American Conference (MAC) to determine the conference champion. The game has been played and aired on one of ESPN TV's family of networks since 5 December 1997, when the conference was first divided into divisions and since 2003 has been sponsored by Marathon Oil. The winner of the game is guaranteed a berth in a bowl game which the MAC has contractual obligations to field a team. Since 2004, the championship game has been played at Ford Field in Detroit, Michigan. Previously the game was held at campus sites. In 2000, 2001, and 2007, due to an unbalanced conference schedule, the team with best division record within each division was awarded that division's championship game berth. In other years, the teams with the best overall conference records received a berth.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="A&amp;E.US">
-    <title>Oceanfront Property Hunt</title>
-    <desc>Prospective buyers look to make their dream of living by the ocean a reality as they hunt for oceanfront properties along the Atlantic coastline.Who doesn't dream of living by the ocean? Oceanfront Property Hunt follows prospective buyers looking to purchase their first oceanfront home. Our buyers are families from all walks of life. In some episodes, we'll meet people looking for a unique fixer-upper. Or we'll follow their search for a modest family home. Other folks want a spacious, turn-key dream home along the rugged coastline.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="CNN.US">
-    <title>The Arena: Saturday</title>
-    <desc>Kasie Hunt brings key players into the arena for sharp analysis and panel discussion on the week's news in politics and culture.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205123000 -0500" stop="20261205133000 -0500" channel="A&amp;E.US">
-    <title>Oceanfront Property Hunt</title>
-    <desc>Prospective buyers look to make their dream of living by the ocean a reality as they hunt for oceanfront properties along the Atlantic coastline.Who doesn't dream of living by the ocean? Oceanfront Property Hunt follows prospective buyers looking to purchase their first oceanfront home. Our buyers are families from all walks of life. In some episodes, we'll meet people looking for a unique fixer-upper. Or we'll follow their search for a modest family home. Other folks want a spacious, turn-key dream home along the rugged coastline.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205130000 -0500" stop="20261205133000 -0500" channel="PBS.US">
-    <title>Woodsmith Shop</title>
-    <desc>The pages of Woodsmith magazine come to life in this unique concept for public television. Each of the thirteen, half-hour episodes is built around a theme and teaches the skills and safe tool techniques necessary to build a variety of woodworking projects in a home shop. On each program, host Don Peschke, founding editor of Woodsmith, leads a cast of editors and project designers as they explore a wide range of tips, tools, jigs and fixtures, and techniques. Segments on most programs include "The Basics," "Techniques," "Three Things to Consider," "Tool Tune-Up," "Shop Tips," "Oops! When Things Go Wrong," and "Woodworkers' Round-table." Produced by Iowa Public Television in high-definition and shot on a special set built just for this program, most episodes include detailed animations that show exactly how machines work and wood joints are assembled. Whether viewers are just starting out or have been woodworking for years, they'll find something new in every episode to apply to their next project. In addition, a companion website (www.WoodsmithShop.com) offers a handy place to find additional resources and download free technique articles and plans for projects shown in the series.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205130000 -0500" stop="20261205160000 -0500" channel="MS NOW.US">
-    <title>The Assignment with Antonia Hylton</title>
-    <desc>The Assignment with Antonia Hylton will bring Hylton's thoughtful, deeply reported journalism to MS NOW's audience every weekend. Based in New York, The Assignment with Antonia Hylton will serve as destination viewing for the latest political and cultural headlines, informative discussions and fresh insights from top lawmakers and changemakers. Centered around Hylton's award-winning field reporting and rooted in her signature curiosity and accountability, the program will aim to help audiences better understand not only the latest headlines, but also the broader context behind them, while inviting them into a community that engages more deeply.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205143000 -0500" stop="20261205150000 -0500" channel="PBS.US">
-    <title>America's Test Kitchen</title>
-    <desc>America's Test Kitchen is filmed in a real, working test kitchen located just outside of Boston. It is the home of Cook's Illustrated magazine and the Monday-to-Friday destination for more than three dozen test cooks, editors, food scientists, tasters, and cookware specialists.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205153000 -0500" stop="20261205160000 -0500" channel="PBS.US">
-    <title>Cook's Country from America's Test Kitchen</title>
-    <desc>"Cook's Country from America's Test Kitchen" is a half-hour cooking show distributed to public television stations (reruns airing on Create) in the United States, which are also available in most Canadian markets. The show's hosts are Julia Collin Davison &amp;amp; Bridget Lancaster; the show and the magazine are affiliated, and the magazine's test kitchen facility in Brookline, Massachusetts, is used as a set for the show. Cook's Illustrated's parent company, Boston Common Press, while retaining its corporate name, has marketed its publishing and media activities under the America's Test Kitchen brand beginning in 2004.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205160000 -0500" stop="20261205193000 -0500" channel="ABC.US">
-    <title>SEC Championship Game</title>
-    <desc>The SEC Championship Game (officially The SEC Championship on CBS presented by Dr Pepper for broadcast and sponsorship purposes) is an annual game that has determined the Southeastern Conference's football season champion since 1992. The championship game pits the SEC Western Division regular season champion against the Eastern Division regular season champion and is held a week after the SEC regular season has been completed (typically on the first Saturday of December). Ten of the fourteen current SEC members have played in the SEC Championship Game. Kentucky and Vanderbilt have yet to reach the game from the East, while Ole Miss and Texas A&amp;amp;M have yet to reach the game from the West.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="MS NOW.US">
-    <title>PoliticsNation</title>
-    <desc>Rev. Al Sharpton highlights important political stories and issues that require a national platform.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205183000 -0500" stop="20261205190000 -0500" channel="NBC.US">
-    <title>NBC Nightly News</title>
-    <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205230000 -0500" channel="ABC.US">
-    <title>American Athletic Conference Football Championship Game</title>
-    <desc>The American Athletic Conference Football Championship Game is a college football game currently held by the American Athletic Conference (The American) each year to determine the conference's season champion. The inaugural game will be held on December 5, 2015, at 12:00 pm ET. The game will pit the champion of Eastern division (Cincinnati, Connecticut, East Carolina, South Florida, Temple, and UCF) against the champion of the Western division (Houston, Memphis, Navy, SMU, Tulane, and Tulsa). The game will be played at the home stadium of the division winner with the better conference record.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205233000 -0500" channel="FOX.US">
-    <title>Big Ten Football Championship Game</title>
-    <desc>The Big Ten Football Championship Game is a college football game that is held by the Big Ten Conference each year to determine the conference's season champion. The inaugural game was played on December 3, 2011. The games during the next two seasons were held on December 1, 2012, and December 7, 2013. The championship game will pit the division champions from the conference's West and East divisions in a game held after the regular season has been completed.The winner of this game will earn the Big Ten's automatic berth in the Rose Bowl Game, unless the team is selected to play in the four-team College Football Playoff. If this is the case, they will go to one of the bowls hosting the national semifinals. The winner of this game will also receive the Stagg Championship Trophy (formerly the Stagg-Paterno Championship Trophy, however Paterno's name was removed following the child sex abuse scandal at Penn State), and the most valuable player of this game will receive the Grange-Griffin Championship Game Most Valuable Player Trophy.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="A&amp;E.US">
-    <title>Storage Wars: Back to the Locker</title>
-    <desc>Storage Wars: Back to the Locker refers to a series of episodes within the larger "Storage Wars" series, where the focus is on the competitive bidding and treasure hunting within abandoned storage units. These episodes continue the main show's premise of professional buyers vying to acquire the contents of storage lockers, often with the hope of finding valuable items among the discarded belongings. The "Back to the Locker" part emphasizes the return to the core concept of exploring what lies behind the doors of these storage units.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205220000 -0500" channel="CNN.US">
-    <title>CNN Heroes</title>
-    <desc>CNN Heroes is an annual special where CNN salutes people in our world who have made an enormous positive impact in the past year.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205210000 -0500" stop="20261205220000 -0500" channel="CBS.US">
-    <title>48 Hours</title>
-    <desc>48 Hours is a CBS news magazine that investigates intriguing crime and justice cases that touch on all aspects of the human experience. Over its long run, the show has helped exonerate wrongly convicted people, driven the reopening -- and resolution -- of cold cases, and changed numerous lives. CBS News correspondents offer an in-depth look into each story, with the emphasis on solving the mystery at its heart. The program and its team have earned critical acclaim, including 20 Emmys and three Peabody Awards.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205210000 -0500" stop="20261205220100 -0500" channel="A&amp;E.US">
-    <title>Storage Wars</title>
-    <desc>Storage Wars follows professional buyers and their teams as they scour repossessed storage units in search of hidden treasure. Part gamblers, part detectives, these auction pros have found everything from coffins to the world's most valuable comic book collection, paying as little as ten dollars for items valued in the millions.Each episode of Storage Wars follows a group of bidders as they get a quick peek inside the units, aided only by the beam of a flashlight. They then must assess on the spot if the unit is worth a bid and how high they will actually go to grasp the gold. The high-stakes fun begins as we see if the resulting buy is full of mostly trash... or true treasure.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205220000 -0500" stop="20261205230000 -0500" channel="CBS.US">
-    <title>48 Hours</title>
-    <desc>48 Hours is a CBS news magazine that investigates intriguing crime and justice cases that touch on all aspects of the human experience. Over its long run, the show has helped exonerate wrongly convicted people, driven the reopening -- and resolution -- of cold cases, and changed numerous lives. CBS News correspondents offer an in-depth look into each story, with the emphasis on solving the mystery at its heart. The program and its team have earned critical acclaim, including 20 Emmys and three Peabody Awards.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261205232900 -0500" stop="20261206010200 -0500" channel="NBC.US">
-    <title>Saturday Night Live</title>
-    <desc>Saturday Night Live is an Emmy Award-winning late-night comedy showcase.Since its inception in 1975, "SNL" has launched the careers of many of the brightest comedy performers of their generation. As The New York Times noted on the occasion of the show's Emmy-winning 25th Anniversary special in 1999, "in defiance of both time and show business convention, 'SNL' is still the most pervasive influence on the art of comedy in contemporary culture." At the close of the century, "Saturday Night Live" placed seventh on Entertainment Weekly's list of the Top 100 Entertainers of the past fifty years.</desc>
-    <category>TV Show</category>
-  </programme>
   <programme start="20261206070000 -0500" stop="20261206100000 -0500" channel="MS NOW.US">
     <title>The Weekend</title>
     <desc>Fresh analysis of the week's biggest events and a rotating crew of major D.C. newsmakers.</desc>
@@ -1848,54 +1668,154 @@
     <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205180000 -0500" stop="20261205193000 -0500" channel="Channel 4.GB">
-    <title>Formula 1</title>
-    <desc>Steve Jones presents Channel 4's Formula1® comprehensive highlights coverage with expert analysis provided by 13-time Grands Prix winner David Coulthard.</desc>
+  <programme start="20261211000000 -0500" stop="20261211020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205182000 -0500" stop="20261205190500 -0500" channel="BBC One.GB">
-    <title>The Famous Finish Line</title>
-    <desc>Five celebrities race in moving podiums across a star-spangled-themed studio to try to win £10,000 for their chosen charity.</desc>
+  <programme start="20261212053000 -0500" stop="20261212060000 -0500" channel="Discovery.US">
+    <title>Live to Farm</title>
+    <desc>It takes a family to raise a farm! This new reality series provides a glimpse into the life and living of America's farm families. They work hard and play even harder.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205190500 -0500" stop="20261205202000 -0500" channel="BBC One.GB">
-    <title>Strictly Come Dancing</title>
-    <desc>Celebrities take to the dance floor to perform a dazzling display of ballroom routines.</desc>
+  <programme start="20261212070000 -0500" stop="20261212080000 -0500" channel="ABC.US">
+    <title>Good Morning America: Weekend Edition</title>
+    <desc>GMA Weekend expanded to seven days a week in September 2004, providing up-to-the-minute news, weather and topical features from the familiar set of the weekday program located at the crossroads of the world, Times Square. The show's increased focus on lifestyle, leisure and family-oriented topics are suited for the relaxed pace of the weekend, attracting engaged and loyal GMA viewers as they start their days.Co-anchors Dan Harris and Paula Faris bring great energy and vitality to the morning show. In his 11 years at ABC News, Dan has traveled the globe, reporting from Haiti, Pakistan, Afghanistan, Iraq, Ground Zero, South Korea, Israel and the West Bank. His interests range from international affairs and politics to technology and indie music. Former anchor of ABC's World News Now and America This Morning, Paula delivered unforgettable and colorful accounts from the World Cup. Her popular Real Money reports have shown American families how to save thousands of dollars. As the audience on the weekend continues to grow, GMA is now the #1 morning newscast on Saturdays and regularly beats NBC's Today on Sunday mornings.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205192500 -0500" stop="20261205193000 -0500" channel="5.GB">
-    <title>5 News Weekend</title>
-    <desc>The latest national and international news, sport and weather.</desc>
+  <programme start="20261212070000 -0500" stop="20261212090000 -0500" channel="CBS.US">
+    <title>CBS Saturday Morning</title>
+    <desc>Hosts Jeff Glor, Dana Jacobson and Michelle Miller provide original reporting, breaking news, and profiles of leading figures in culture and the arts from the Times Square studio on the Saturday edition of the CBS morning news family.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="Channel 4.GB">
-    <title>Griff Across the Alps</title>
-    <desc>Griff Rhys Jones takes on one of the world's most celebrated mountain ranges by train as he explores from Slovenia to France, uncovering how the Alps have shaped Europe's history, wars, trade, and communities.From Hannibal's famous elephant crossing in 218 BC, to Napoleon's Alpine campaigns, pilgrim trails, medieval traders, and WWII Escape Routes, The Alps have played a pivotal role in some of humanities greatest historical moments and influenced the spread and survival of culture for centuries.Starting with the Alp's eastern end at the stunning Lake Bled and ending on the Mediterranean beaches of Nice in France, Griff will burrow deep into hidden war tunnels, gorge at world-famous cheese caves, scale death-defying ferrata climbs, and mingle with the people and stories of forgotten villages tucked away off the beaten path.</desc>
+  <programme start="20261212070000 -0500" stop="20261212090000 -0500" channel="NBC.US">
+    <title>Saturday Today</title>
+    <desc>Interviews, stories and reviews intended to inform, entertain, inspire and set the day's agenda.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205200000 -0500" stop="20261205203000 -0500" channel="BBC Alba.GB">
-    <title>An Là</title>
-    <desc>National, international and local news from the BBC Alba team.</desc>
+  <programme start="20261212090000 -0500" stop="20261212100000 -0500" channel="CNN.US">
+    <title>Smerconish</title>
+    <desc>After serving as an MSNBC contributor and guest-host on the network for four years, TV and radio personality Michael Smerconish believed he was ready to head a show of his own. CNN agreed, and thus was born Smerconish, an hour long Saturday morning program that takes after its host's independent views. Using a topical, conversational format, he aims for the TV show to be an extension of his weekday radio broadcast, with free-flowing topics and the ability to discuss issues that strike a chord with the audience. Along the same lines, he thinks it's important to present the content in an engaging manner, free of my-way-or-the-highway ideology. Smerconish, who has a law degree from the University of Pennsylvania, is also a New York Times' best-selling author.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205202000 -0500" stop="20261205212000 -0500" channel="BBC One.GB">
-    <title>The Wheel</title>
-    <desc>Hosted by the Bafta award-winning Michael McIntyre, each episode sees a mixture of great contestants, celebrity guests and laugh out loud moments as The Wheel brings a brand new spin to Saturday nights on BBC One.</desc>
+  <programme start="20261212100000 -0500" stop="20261212110000 -0500" channel="A&amp;E.US">
+    <title>Zombie House Flipping</title>
+    <desc>When a house has been left for dead, the Zombie House Flippers bring it back to life and into beautifully remade shape for top dollar. These flippers show the inner workings of this high-stakes world full of unexpected disasters, hidden costs, and quirky personalities. With tight budgets and short timelines, it's a mad scramble to finish these flips and make bank for the team.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205210000 -0500" stop="20261205222000 -0500" channel="ITV1.GB">
-    <title>I'm a Celebrity, Get Me Out of Here!</title>
-    <desc>I'm a Celebrity, Get Me Out of Here! is the country's top survival reality TV show, where celebrities must live without any comforts and compete against each other in order to be crowned winner.</desc>
+  <programme start="20261212100000 -0500" stop="20261212120000 -0500" channel="ESPN.US">
+    <title>College GameDay</title>
+    <desc>College GameDay is an ESPN entertainment show previewing college football games. It first aired in 1987 with Tim Brando as host and Lee Corso and Beano Cook as commentators, giving an overview of college football games, but the show underwent a radical transformation beginning in 1993, and began incorporating live broadcasts. The official name of the show is College GameDay built by The Home Depot. There is a separate radio broadcast, ESPN Radio College GameDay, on ESPN Radio. Today, the only original cast member remaining is Lee Corso. Rece Davis serves as host and Kirk Herbstreit is Corso's counterpart. Starting in 2008, Desmond Howardhas been added to the cast in the show's introduction. Craig James served as an analyst from 1990 to 1995. Erin Andrews joined the GameDay crew as a co-host and contributor in 2010, replaced in 2012 by Samantha Ponder. On September 5, 2015, Rece Davis (also host of the college basketball version of GameDay), replaced Chris Fowler as host of the college football version, which itself started its 29th season on that day.The show is known for its prediction segment that appears on each broadcast. Typically there are three predictors: Corso, Herbstreit, and an invited guest, usually a celebrity, prominent athlete, or radio personality associated with the host university or school for that week. The end of the show always concludes with a catch phrase and prediction from Corso, who subsequently dons the mascot's headgear of the school he predicts to win the game, usually to the ire or excitement of local fans. Beginning with the 2013 season, GameDay airs for three hours on ESPN. Previously, beginning in 2010, the first hour of the show was broadcast on ESPNU at 9am ET, with the 2 remaining hours of the show on ESPN from 10am-noon ET.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205222000 -0500" stop="20261205223400 -0500" channel="ITV1.GB">
-    <title>Sorry, I Didn't Know</title>
-    <desc>Sorry, I Didn't Know sees two teams of 3 battle it out over four rounds, unveiling interesting Black history facts along the way.The show is a riotous showcase of some of the hottest comedians from diverse backgrounds as they have their knowledge tested of untold stories and unsung heroes.</desc>
+  <programme start="20261212100000 -0500" stop="20261212130000 -0500" channel="MS NOW.US">
+    <title>Connect with Jacob Soboroff</title>
+    <desc>Connect with Jacob Soboroff will be the network's first Los Angeles-based program. Built around the connection Soboroff has forged with the MS NOW audience for more than a decade, Connect will bring viewers closer to the stories shaping the country. Connect will also bring Soboroff's storied reporting from the ground in Los Angeles and beyond to help connect the dots between what's happening in local communities throughout the country and larger national conversations driving politics, culture, and daily life.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261205222500 -0500" stop="20261205235000 -0500" channel="BBC One.GB">
-    <title>Match of the Day</title>
-    <desc>Highlights and key analysis from all the day's games in the Barclays Premier League.</desc>
+  <programme start="20261212110000 -0500" stop="20261212113000 -0500" channel="PBS.US">
+    <title>Milk Street Television</title>
+    <desc>The world of home cooking is undergoing a revolution with new tastes, flavors, techniques and influences. Christopher Kimball's Milk Street Television wants to change how Americans cook by bringing home a fresher, bolder, simpler way of preparing food. Chris and his test cooks search the world over looking for the best recipes, and finding home cooks who can teach better ways to prepare a meal at home. Chris also shares tips and techniques designed to make home cooking easier, like how to make foolproof egg whites and how to season a carbon steel pan. Back in the kitchen, Chris transforms what the Milk Street Television crew has learned into practical, simple recipes for home cooks everywhere.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212110000 -0500" stop="20261212120000 -0500" channel="CNN.US">
+    <title>The Amanpour Hour</title>
+    <desc>Christiane Amanpour, CNN's chief international anchor, brings valuable insight to the biggest global and domestic news stories of the week.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212110000 -0500" stop="20261212113000 -0500" channel="A&amp;E.US">
+    <title>Lakefront Luxury</title>
+    <desc>Lakefront Luxury is the ultimate escape from the hustle and bustle of the daily grind with stunning views, gorgeous waterfronts, and serene sunsets. With unlimited budgets and endless wish-lists, each episode takes you on a tour of three opulent properties, along with potential buyers, as they weigh their options and ultimately decide which home is the one for them.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212113000 -0500" stop="20261212120000 -0500" channel="A&amp;E.US">
+    <title>Lakefront Luxury</title>
+    <desc>Lakefront Luxury is the ultimate escape from the hustle and bustle of the daily grind with stunning views, gorgeous waterfronts, and serene sunsets. With unlimited budgets and endless wish-lists, each episode takes you on a tour of three opulent properties, along with potential buyers, as they weigh their options and ultimately decide which home is the one for them.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212120000 -0500" stop="20261212153000 -0500" channel="ABC.US">
+    <title>Celebration Bowl</title>
+    <desc>The Mid-Eastern Athletic Conference (MEAC) and the Southwestern Athletic Conference (SWAC) will meet in the newly created Celebration Bowl postseason game on Dec. 19, 2015, pitting the conference champion from these two Historically Black Colleges and Universities (HBCU). The game will be played at the Georgia Dome in Atlanta, on an ESPN network. The Celebration Bowl is committed to providing the champions of the Mid-Eastern Athletic Conference and the Southwestern Athletic Conference, and their alumni, fans and sponsors a first-class bowl experience while continuing to celebrate the legacy, values and traditions of Historically Black Colleges and Universities. Events surrounding the game will include a kickoff luncheon, VIP event, community outreach and family events.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212120000 -0500" stop="20261212130000 -0500" channel="A&amp;E.US">
+    <title>Oceanfront Property Hunt</title>
+    <desc>Prospective buyers look to make their dream of living by the ocean a reality as they hunt for oceanfront properties along the Atlantic coastline.Who doesn't dream of living by the ocean? Oceanfront Property Hunt follows prospective buyers looking to purchase their first oceanfront home. Our buyers are families from all walks of life. In some episodes, we'll meet people looking for a unique fixer-upper. Or we'll follow their search for a modest family home. Other folks want a spacious, turn-key dream home along the rugged coastline.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212120000 -0500" stop="20261212130000 -0500" channel="CNN.US">
+    <title>The Arena: Saturday</title>
+    <desc>Kasie Hunt brings key players into the arena for sharp analysis and panel discussion on the week's news in politics and culture.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212123000 -0500" stop="20261212133000 -0500" channel="A&amp;E.US">
+    <title>Oceanfront Property Hunt</title>
+    <desc>Prospective buyers look to make their dream of living by the ocean a reality as they hunt for oceanfront properties along the Atlantic coastline.Who doesn't dream of living by the ocean? Oceanfront Property Hunt follows prospective buyers looking to purchase their first oceanfront home. Our buyers are families from all walks of life. In some episodes, we'll meet people looking for a unique fixer-upper. Or we'll follow their search for a modest family home. Other folks want a spacious, turn-key dream home along the rugged coastline.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212130000 -0500" stop="20261212133000 -0500" channel="PBS.US">
+    <title>Woodsmith Shop</title>
+    <desc>The pages of Woodsmith magazine come to life in this unique concept for public television. Each of the thirteen, half-hour episodes is built around a theme and teaches the skills and safe tool techniques necessary to build a variety of woodworking projects in a home shop. On each program, host Don Peschke, founding editor of Woodsmith, leads a cast of editors and project designers as they explore a wide range of tips, tools, jigs and fixtures, and techniques. Segments on most programs include "The Basics," "Techniques," "Three Things to Consider," "Tool Tune-Up," "Shop Tips," "Oops! When Things Go Wrong," and "Woodworkers' Round-table." Produced by Iowa Public Television in high-definition and shot on a special set built just for this program, most episodes include detailed animations that show exactly how machines work and wood joints are assembled. Whether viewers are just starting out or have been woodworking for years, they'll find something new in every episode to apply to their next project. In addition, a companion website (www.WoodsmithShop.com) offers a handy place to find additional resources and download free technique articles and plans for projects shown in the series.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212130000 -0500" stop="20261212160000 -0500" channel="MS NOW.US">
+    <title>The Assignment with Antonia Hylton</title>
+    <desc>The Assignment with Antonia Hylton will bring Hylton's thoughtful, deeply reported journalism to MS NOW's audience every weekend. Based in New York, The Assignment with Antonia Hylton will serve as destination viewing for the latest political and cultural headlines, informative discussions and fresh insights from top lawmakers and changemakers. Centered around Hylton's award-winning field reporting and rooted in her signature curiosity and accountability, the program will aim to help audiences better understand not only the latest headlines, but also the broader context behind them, while inviting them into a community that engages more deeply.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212143000 -0500" stop="20261212150000 -0500" channel="PBS.US">
+    <title>America's Test Kitchen</title>
+    <desc>America's Test Kitchen is filmed in a real, working test kitchen located just outside of Boston. It is the home of Cook's Illustrated magazine and the Monday-to-Friday destination for more than three dozen test cooks, editors, food scientists, tasters, and cookware specialists.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212150000 -0500" stop="20261212183000 -0500" channel="CBS.US">
+    <title>Army-Navy Game</title>
+    <desc>The Army-Navy Game is an American college football rivalry game between the teams of the United States Military Academy (USMA) at West Point, New York and the United States Naval Academy (USNA) at Annapolis, Maryland. The USMA team, the "Army Black Knights", and the USNA team, the "Navy Midshipmen", each represent their services' oldest officer commissioning sources. As such, the game has come to embody the spirit of the interservice rivalry of the United States Armed Forces. The game marks the end of the college football regular season and the third and final game of the season's Commander-in-Chief's Trophy, which includes the Falcons of the U.S. Air Force Academy.The Army-Navy Game is one of the most traditional and enduring rivalries in college football. The game is nationally televised by CBS, which has aired the game every year since 1984 except for a five-year stint on ABC from 1991–1995. Instant replay made its American debut in the 1963 Army-Navy game. The winner of the game is awarded the Thompson Cup, named after its donor, Robert M. Thompson. The most recent game (the 115th) in the series was held at M&amp;amp;T Bank Stadium in Maryland, on December 13, 2014. Navy won the game by a score of 17–10. Navy leads the all-time series with a record of 59 wins, 49 losses, and seven ties.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212153000 -0500" stop="20261212160000 -0500" channel="PBS.US">
+    <title>Cook's Country from America's Test Kitchen</title>
+    <desc>"Cook's Country from America's Test Kitchen" is a half-hour cooking show distributed to public television stations (reruns airing on Create) in the United States, which are also available in most Canadian markets. The show's hosts are Julia Collin Davison &amp;amp; Bridget Lancaster; the show and the magazine are affiliated, and the magazine's test kitchen facility in Brookline, Massachusetts, is used as a set for the show. Cook's Illustrated's parent company, Boston Common Press, while retaining its corporate name, has marketed its publishing and media activities under the America's Test Kitchen brand beginning in 2004.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212183000 -0500" stop="20261212193000 -0500" channel="FOX.US">
+    <title>The Team: Michigan Football</title>
+    <desc>Featuring never-before-seen footage and firsthand accounts from Michigan greats including Fox NFL lead analyst and seven-time Super Bowl champion Tom Brady, legendary coach Jim Harbaugh, Pro Football Hall of Famer and 'Fox NFL Kickoff' analyst Charles Woodson, famed quarterback J.J. McCarthy, three-time national championship-winning head coach and ‘Fox Big Noon Kickoff' analyst Urban Meyer, NFL stars Blake Corum and Brian Griese and other renowned sports figures, The Team: Michigan Football takes viewers inside Michigan's historic 1997 and 2023 national championship seasons to examine the tradition, expectations and intense scrutiny that shaped both teams, revealing what it takes to compete at the highest level while navigating the tension between individual ambition and the demands of putting the team first.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212183000 -0500" stop="20261212190000 -0500" channel="NBC.US">
+    <title>NBC Nightly News</title>
+    <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212190000 -0500" stop="20261212220000 -0500" channel="The CW.US">
+    <title>WWE NXT Premium Live Events</title>
+    <desc>This is a list of WWE NXT pay-per-view and livestreaming supercards, detailing all professional wrestling cards promoted by the American promotion WWE on pay-per-view (PPV) and available via livestreaming on services such as the WWE Network. Due to the American version of the WWE Network merging under Peacock, and with the WWE Network still available in most international markets, as well as less focus being given to traditional PPV channels, in 2022, the company began using the term "Premium Live Event" to refer to their events airing on PPV and the livestreaming services. The terminology "TakeOver" was dropped in December of 2021 as the NXT brand transformed.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212190000 -0500" stop="20261212200000 -0500" channel="ABC.US">
+    <title>Heisman Trophy Presentation</title>
+    <desc>The Heisman Trophy Presentation is an annual event that awards the greatest trophy in NCAA College Football history to the athlete designated as the most outstanding college football player in all of North America for the current season. Known initially as the DAC Trophy, it was first presented on 9 December 1935. Following the death of John Heisman in 1936, the DAC Trophy was renamed the Heisman Memorial Trophy as a fitting tribute to the memory of one of the greatest distinguished American athletes and coach ever associated with College Football. Since 1993, ESPN has aired the Heisman Trophy live from the Downtown Club, formerly known as the Downtown Athletic Club in New York City. It is typically an 90 minute-long program featuring interviews with past winners and nominees (with their families and/or coaches).</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212200000 -0500" stop="20261212210000 -0500" channel="A&amp;E.US">
+    <title>Storage Wars: Back to the Locker</title>
+    <desc>Storage Wars: Back to the Locker refers to a series of episodes within the larger "Storage Wars" series, where the focus is on the competitive bidding and treasure hunting within abandoned storage units. These episodes continue the main show's premise of professional buyers vying to acquire the contents of storage lockers, often with the hope of finding valuable items among the discarded belongings. The "Back to the Locker" part emphasizes the return to the core concept of exploring what lies behind the doors of these storage units.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212210000 -0500" stop="20261212220100 -0500" channel="A&amp;E.US">
+    <title>Storage Wars</title>
+    <desc>Storage Wars follows professional buyers and their teams as they scour repossessed storage units in search of hidden treasure. Part gamblers, part detectives, these auction pros have found everything from coffins to the world's most valuable comic book collection, paying as little as ten dollars for items valued in the millions.Each episode of Storage Wars follows a group of bidders as they get a quick peek inside the units, aided only by the beam of a flashlight. They then must assess on the spot if the unit is worth a bid and how high they will actually go to grasp the gold. The high-stakes fun begins as we see if the resulting buy is full of mostly trash... or true treasure.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212220000 -0500" stop="20261212230000 -0500" channel="CBS.US">
+    <title>48 Hours</title>
+    <desc>48 Hours is a CBS news magazine that investigates intriguing crime and justice cases that touch on all aspects of the human experience. Over its long run, the show has helped exonerate wrongly convicted people, driven the reopening -- and resolution -- of cold cases, and changed numerous lives. CBS News correspondents offer an in-depth look into each story, with the emphasis on solving the mystery at its heart. The program and its team have earned critical acclaim, including 20 Emmys and three Peabody Awards.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212232900 -0500" stop="20261213010200 -0500" channel="NBC.US">
+    <title>Saturday Night Live</title>
+    <desc>Saturday Night Live is an Emmy Award-winning late-night comedy showcase.Since its inception in 1975, "SNL" has launched the careers of many of the brightest comedy performers of their generation. As The New York Times noted on the occasion of the show's Emmy-winning 25th Anniversary special in 1999, "in defiance of both time and show business convention, 'SNL' is still the most pervasive influence on the art of comedy in contemporary culture." At the close of the century, "Saturday Night Live" placed seventh on Entertainment Weekly's list of the Top 100 Entertainers of the past fifty years.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261206093000 -0500" stop="20261206113000 -0500" channel="ITV1.GB">
@@ -2311,6 +2231,46 @@
   <programme start="20261211224000 -0500" stop="20261211233000 -0500" channel="BBC One.GB">
     <title>The Graham Norton Show</title>
     <desc>Chat show featuring celebrities, music and fabulous weirdness from the British public.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212163000 -0500" stop="20261212180500 -0500" channel="ITV1.GB">
+    <title>Capital Jingle Bell Ball</title>
+    <desc>Highlights of the pop concert held at London's O2.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212174500 -0500" stop="20261212183000 -0500" channel="BBC One.GB">
+    <title>The Famous Finish Line</title>
+    <desc>Five celebrities race in moving podiums across a star-spangled-themed studio to try to win £10,000 for their chosen charity.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212183000 -0500" stop="20261212202500 -0500" channel="BBC One.GB">
+    <title>Strictly Come Dancing</title>
+    <desc>Celebrities take to the dance floor to perform a dazzling display of ballroom routines.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212192500 -0500" stop="20261212193000 -0500" channel="5.GB">
+    <title>5 News Weekend</title>
+    <desc>The latest national and international news, sport and weather.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212202500 -0500" stop="20261212212500 -0500" channel="BBC One.GB">
+    <title>The Wheel</title>
+    <desc>Hosted by the Bafta award-winning Michael McIntyre, each episode sees a mixture of great contestants, celebrity guests and laugh out loud moments as The Wheel brings a brand new spin to Saturday nights on BBC One.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212202500 -0500" stop="20261212212500 -0500" channel="BBC Two.GB">
+    <title>At the BBC</title>
+    <desc>Series of one-off documentaries that uses 70 years of the BBC archive to bring together clips under one theme, sometimes the shows have a presenter but often they don't.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212202500 -0500" stop="20261212212500 -0500" channel="Channel 4.GB">
+    <title>Bettany Hughes' Lost Worlds: Gods &amp; Myths</title>
+    <desc>On a sun-soaked, globe-trotting adventure, Bettany explores the meaning of the ancient deities Artemis and Apollo with all the latest archaeological discoveries.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261212223000 -0500" stop="20261212233000 -0500" channel="BBC One.GB">
+    <title>Match of the Day</title>
+    <desc>Highlights and key analysis from all the day's games in the Barclays Premier League.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261211220000 -0500" stop="20261211230000 -0500" channel="Global.CA">
