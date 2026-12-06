@@ -158,7 +158,7 @@
     <desc>Jake Tapper and Dana Bash bring together major newsmakers, analysts and experts to tackle pressing domestic issues and diplomacy on the global stage.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261206100000 -0500" stop="20261206130000 -0500" channel="ESPN.US">
+  <programme start="20261206100000 -0500" stop="20261206120000 -0500" channel="ESPN.US">
     <title>Sunday NFL Countdown</title>
     <desc>Sunday NFL Countdown is a sports talk show that airs Sunday mornings during Football season where a panel of NFL experts discuss and breakdown the upcoming weekend games. This show's former names include NFL GameDay from 1985 to 1995, NFL Countdown from 1996 to 1997, and since 1998, Sunday NFL Countdown. This Sunday pregame talk show debuted in 1985 and soon became a signature ESPN series behind host Chris Berman, who was at the helm for three decades. Taking over that role is Samantha Ponder, a one-time college football reporter and contributor. She introduces the features and directs the storylines associated with the day's games, joined by a roster of analysts highlighted by ex-NFL players. Chris Mortensen and Adam Schefter deliver breaking news and injury updates, while reporters at game sites set the scenes.</desc>
     <category>TV Show</category>
@@ -1503,6 +1503,11 @@
     <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261211123000 -0500" stop="20261211133000 -0500" channel="CBS.US">
+    <title>The Young and the Restless</title>
+    <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261211130000 -0500" stop="20261211140000 -0500" channel="ABC.US">
     <title>GMA3</title>
     <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
@@ -1551,6 +1556,11 @@
   <programme start="20261211183000 -0500" stop="20261211190000 -0500" channel="CBS.US">
     <title>CBS Evening News</title>
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261211183000 -0500" stop="20261211190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261211190000 -0500" stop="20261211210000 -0500" channel="ESPN.US">
@@ -2136,6 +2146,11 @@
   <programme start="20261210185500 -0500" stop="20261210190000 -0500" channel="5.GB">
     <title>5 News at 18.55</title>
     <desc>National and international news.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261210193000 -0500" stop="20261210200000 -0500" channel="ITV1.GB">
+    <title>Tonight</title>
+    <desc>A news-magazine programme presented by Julie Etchingham.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261210195500 -0500" stop="20261210200000 -0500" channel="5.GB">
