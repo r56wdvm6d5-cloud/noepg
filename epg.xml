@@ -1381,6 +1381,11 @@
     <desc>The latest national and international news, sport and weather.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261224174500 -0500" stop="20261224190000 -0500" channel="BBC Two.GB">
+    <title>Carols from King's</title>
+    <desc>A celebration of Christmas with the annual televised service from the Chapel of King's College, Cambridge.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261224185500 -0500" stop="20261224190000 -0500" channel="5.GB">
     <title>5 News at 18.55</title>
     <desc>National and international news.</desc>
