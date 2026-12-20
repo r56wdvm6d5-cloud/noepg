@@ -52,16 +52,16 @@
     <display-name>Syndication</display-name>
     <country>US</country>
   </channel>
+  <channel id="PBS.US">
+    <display-name>PBS</display-name>
+    <country>US</country>
+  </channel>
   <channel id="The CW.US">
     <display-name>The CW</display-name>
     <country>US</country>
   </channel>
   <channel id="Discovery.US">
     <display-name>Discovery</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="PBS.US">
-    <display-name>PBS</display-name>
     <country>US</country>
   </channel>
   <channel id="National Geographic.US">
@@ -506,6 +506,11 @@
     <desc>In Laura Coates Live, Laura goes inside the story with a relentless pursuit of the facts. She is CNN's chief legal analyst, playing a central role in the network's extensive legal programming.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261221230000 -0500" stop="20261222000000 -0500" channel="PBS.US">
+    <title>Amanpour &amp; Co.</title>
+    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261221000000 -0500" stop="20261221020000 -0500" channel="CNN.US">
     <title>The Story Is with Elex Michaelson</title>
     <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
@@ -676,6 +681,11 @@
     <desc>Coast 2 Coast Tuesday is an NBA on NBC prime-time doubleheader format featuring an eastern/central regional game at 8:00 p.m. ET followed by a late-night western matchup starting at 11:00 p.m. ET (or 8:00 p.m. PT), bridging coast-to-coast basketball action across NBC and Peacock.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261222230000 -0500" stop="20261223000000 -0500" channel="PBS.US">
+    <title>Amanpour &amp; Co.</title>
+    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261222020000 -0500" stop="20261222030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
@@ -831,6 +841,11 @@
     <desc>In the heart of Texas Hill Country is the picture‑perfect town of Boerne where wealth, beauty, faith and family reign supreme. Centered on a tight-knit circle of glamorous women, this series follows their lives as they raise families, run ranches and farms and manage sparkling social calendars in a town rooted in rodeos and tradition. Behind the polished smiles and Sunday sermons, however, there are intimate relationships and forbidden romances that test loyalties and marriages, jeopardizing the town's pristine image and proving that perfection is far more complicated than anyone could imagine.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261223230000 -0500" stop="20261224000000 -0500" channel="PBS.US">
+    <title>Amanpour &amp; Co.</title>
+    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261223020000 -0500" stop="20261223030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
@@ -939,6 +954,11 @@
   <programme start="20261224210000 -0500" stop="20261224220000 -0500" channel="HBO.US">
     <title>My Favorite Murder</title>
     <desc>My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261224230000 -0500" stop="20261225000000 -0500" channel="PBS.US">
+    <title>Amanpour &amp; Co.</title>
+    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224020000 -0500" stop="20261224030000 -0500" channel="ABC.US">
@@ -1429,6 +1449,11 @@
   <programme start="20261225124500 -0500" stop="20261225125000 -0500" channel="5.GB">
     <title>5 News at Lunchtime</title>
     <desc>The latest national and international news, sport and weather.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261225145500 -0500" stop="20261225150500 -0500" channel="Channel 4.GB">
+    <title>Alternative Christmas Message</title>
+    <desc>A alternative message for the festive period, hosted by a figure who has had particular prominence in the past year.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261225150000 -0500" stop="20261225151000 -0500" channel="BBC One.GB">
