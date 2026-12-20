@@ -52,6 +52,10 @@
     <display-name>Syndication</display-name>
     <country>US</country>
   </channel>
+  <channel id="Fox News Channel.US">
+    <display-name>Fox News Channel</display-name>
+    <country>US</country>
+  </channel>
   <channel id="PBS.US">
     <display-name>PBS</display-name>
     <country>US</country>
@@ -376,6 +380,11 @@
     <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261221130000 -0500" stop="20261221150000 -0500" channel="Fox News Channel.US">
+    <title>America Reports</title>
+    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261221133000 -0500" stop="20261221140000 -0500" channel="CBS.US">
     <title>The Bold and the Beautiful</title>
     <desc>They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...</desc>
@@ -581,6 +590,11 @@
     <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261222130000 -0500" stop="20261222150000 -0500" channel="Fox News Channel.US">
+    <title>America Reports</title>
+    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261222133000 -0500" stop="20261222170000 -0500" channel="ESPN.US">
     <title>Puerto Rico Bowl</title>
     <desc />
@@ -751,6 +765,11 @@
     <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261223130000 -0500" stop="20261223150000 -0500" channel="Fox News Channel.US">
+    <title>America Reports</title>
+    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261223133000 -0500" stop="20261223140000 -0500" channel="CBS.US">
     <title>The Bold and the Beautiful</title>
     <desc>They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...</desc>
@@ -904,6 +923,11 @@
   <programme start="20261224130000 -0500" stop="20261224140000 -0500" channel="ABC.US">
     <title>GMA3</title>
     <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261224130000 -0500" stop="20261224150000 -0500" channel="Fox News Channel.US">
+    <title>America Reports</title>
+    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224133000 -0500" stop="20261224140000 -0500" channel="CBS.US">
