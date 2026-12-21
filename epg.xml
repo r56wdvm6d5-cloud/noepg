@@ -265,6 +265,11 @@
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261221183000 -0500" stop="20261221190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261221190000 -0500" stop="20261221200000 -0500" channel="MS NOW.US">
     <title>The Weeknight</title>
     <desc>One-on-one conversations with politicians and newsmakers, and the breaking issues of the day.</desc>
@@ -465,6 +470,11 @@
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261222183000 -0500" stop="20261222190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261222200000 -0500" stop="20261222220000 -0500" channel="The CW.US">
     <title>WWE NXT</title>
     <desc>Each Wednesday at 8:00 p.m. ET, WWE Superstars and Divas of tomorrow face off on WWE NXT, a one-hour weekly show that features the brightest and best of WWE's rising stars. WWE NXT showcases the Superstars and Divas from WWE's Performance Center as well as appearances from WWE Superstars and Legends in an intimate setting. WWE NXT broadcasts from the state-of-the-art Full Sail LIVE venue on the Full Sail University in campus in Orlando, Florida.</desc>
@@ -515,7 +525,7 @@
     <desc>History has spent decades investigating the mysteries that challenge what we know about the past, and what we think is possible. History's Mystery Files revisits the most unforgettable cases, from sacred discoveries and bizarre weapons to unsolved disappearances and high strangeness. Hosted by Jorge Garcia, each episode follows the clues, the evidence and the questions that refuse to go away.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261222230000 -0500" stop="20261223013000 -0500" channel="NBC.US">
+  <programme start="20261222223000 -0500" stop="20261223010000 -0500" channel="NBC.US">
     <title>Coast 2 Coast Tuesday</title>
     <desc>Coast 2 Coast Tuesday is an NBA on NBC prime-time doubleheader format featuring an eastern/central regional game at 8:00 p.m. ET followed by a late-night western matchup starting at 11:00 p.m. ET (or 8:00 p.m. PT), bridging coast-to-coast basketball action across NBC and Peacock.</desc>
     <category>TV Show</category>
@@ -638,6 +648,11 @@
   <programme start="20261223183000 -0500" stop="20261223190000 -0500" channel="CBS.US">
     <title>CBS Evening News</title>
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261223183000 -0500" stop="20261223190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261223193000 -0500" stop="20261223230000 -0500" channel="The CW.US">
@@ -783,6 +798,11 @@
   <programme start="20261224183000 -0500" stop="20261224190000 -0500" channel="CBS.US">
     <title>CBS Evening News</title>
     <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261224183000 -0500" stop="20261224190000 -0500" channel="ABC.US">
+    <title>ABC World News Tonight with David Muir</title>
+    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224190000 -0500" stop="20261224220000 -0500" channel="ESPN.US">
