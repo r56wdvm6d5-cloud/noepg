@@ -24,12 +24,12 @@
     <display-name>MS NOW</display-name>
     <country>US</country>
   </channel>
-  <channel id="ESPN.US">
-    <display-name>ESPN</display-name>
-    <country>US</country>
-  </channel>
   <channel id="Fox News Channel.US">
     <display-name>Fox News Channel</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="ESPN.US">
+    <display-name>ESPN</display-name>
     <country>US</country>
   </channel>
   <channel id="CNN.US">
@@ -46,10 +46,6 @@
   </channel>
   <channel id="A&amp;E.US">
     <display-name>A&amp;E</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="National Geographic.US">
-    <display-name>National Geographic</display-name>
     <country>US</country>
   </channel>
   <channel id="Discovery.US">
@@ -155,6 +151,11 @@
   <programme start="20261223090000 -0500" stop="20261223110000 -0500" channel="MS NOW.US">
     <title>Money, Power, Politics with Stephanie Ruhle</title>
     <desc>Money, Power, Politics with Stephanie Ruhle, utilizing her extensive Wall Street background to analyze the high-stakes intersection of money, power, and politics, Stephanie Ruhle delivers original reporting and hard-hitting interviews on the stories that directly affect Americans' lives. The program focuses on business and political news, featuring the "Nightcap" roundtable segment from her previous show, The 11th Hour</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261223090000 -0500" stop="20261223110000 -0500" channel="Fox News Channel.US">
+    <title>America's Newsroom</title>
+    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261223100000 -0500" stop="20261223120000 -0500" channel="ESPN.US">
@@ -282,11 +283,6 @@
     <desc>In America's largest and wildest state, just 400 Alaska State Troopers are responsible for patrolling hundreds of miles in Fairbanks and the Mat-Su Valley and serve more than 230 remote villages only reachable by boat or plane. From the endless light of summer to the deep freeze of winter, each one-hour episode captures these men and women as they patrol the vast frontier by land, sea, and air. Alaska is the final stop for fugitives on the run, where danger is vast, distances are brutal, and backup can be hours away. From multi-agency criminal takedowns to life-saving search and rescue missions, the series showcases a range of calls Alaska State Troopers face that are as immense and unpredictable as the state itself.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223210000 -0500" stop="20261223220000 -0500" channel="National Geographic.US">
-    <title>To Catch A Smuggler: Contraband Capture</title>
-    <desc>CBP and HSI respond to a surge in cocaine trafficking across U.S. land borders and at sea, which leads to boat chases, arrests and record-setting seizures...</desc>
-    <category>TV Show</category>
-  </programme>
   <programme start="20261223210000 -0500" stop="20261223230000 -0500" channel="CNN.US">
     <title>CNN NewsNight with Abby Phillip</title>
     <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
@@ -355,6 +351,11 @@
   <programme start="20261224090000 -0500" stop="20261224100000 -0500" channel="NBC.US">
     <title>Today 3rd Hour</title>
     <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261224090000 -0500" stop="20261224110000 -0500" channel="Fox News Channel.US">
+    <title>America's Newsroom</title>
+    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224100000 -0500" stop="20261224120000 -0500" channel="ESPN.US">
@@ -597,6 +598,11 @@
     <desc>The Fenway Bowl is an NCAA Division I Football Bowl Subdivision college football bowl game played at Fenway Park in Boston, Massachusetts. Organized by ESPN Events and Fenway Sports Management, it features teams from the American Athletic Conference and the Atlantic Coast Conference. Upon its inaugural playing in 2022, it became the fourth active bowl game staged in a baseball stadium, along with the Pinstripe Bowl (Yankee Stadium), the Holiday Bowl (Petco Park) and Guaranteed Rate Bowl (Chase Field). American football games at Fenway Park date to at least 1916. Various professional and college football teams have played at Fenway, including the Boston Patriots during the American Football League (AFL) era, and the Boston College Eagles. Prior to the Fenway Bowl, no bowl game had been scheduled for the ballpark.On December 17, 2022, as part of the 2022–23 bowl season, the Fenway Bowl was played for the first time, featuring Cincinnati and Louisville.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261226143000 -0500" stop="20261226150000 -0500" channel="PBS.US">
+    <title>America's Test Kitchen</title>
+    <desc>America's Test Kitchen is filmed in a real, working test kitchen located just outside of Boston. It is the home of Cook's Illustrated magazine and the Monday-to-Friday destination for more than three dozen test cooks, editors, food scientists, tasters, and cookware specialists.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261226153000 -0500" stop="20261226190000 -0500" channel="ABC.US">
     <title>Duke's Mayo Bowl</title>
     <desc>Duke's Mayo Bowl is an annual college football bowl game played at Bank of America Stadium in Charlotte, North Carolina. The game currently features a matchup between the Atlantic Coast Conference (ACC) and the Southeastern Conference (SEC). A new college football based bowl game in Charlotte, North Carolina was established in 2002 by Raycom Sports. The game was certified by the NCAA as the Queen City Bowl and was previously known as the Continental Tire Bowl (2002–2004) and the Meineke Car Care Bowl (2005–2010).The game previously featured a matchup between the #5 selected Atlantic Coast Conference (ACC) team and the #3 selected American Athletic Conference (AAC) (originally the bowl selected a team from the Big East Conference, until the conference's breakup in 2013). In 2011, Charlotte-based department store chain Belk acquired the title sponsorship, initially for a three-year period which was to last through 2013. After the initial period, Belk announced a six-year extension of its sponsorship, through 2019. Concurrent with Belk's sponsorship extension, the bowl will feature the 2nd pooled selection from the Atlantic Coast Conference (ACC) paired against the 2nd pooled selection in the Southeastern Conference (SEC) after the College Football Playoff (CFP). In June 2020, Duke's Mayonnaise was announced as the new title sponsor for the bowl.</desc>
@@ -782,6 +788,11 @@
     <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261228090000 -0500" stop="20261228110000 -0500" channel="Fox News Channel.US">
+    <title>America's Newsroom</title>
+    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261228100000 -0500" stop="20261228120000 -0500" channel="ESPN.US">
     <title>First Take</title>
     <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
@@ -930,6 +941,11 @@
   <programme start="20261229090000 -0500" stop="20261229100000 -0500" channel="NBC.US">
     <title>Today 3rd Hour</title>
     <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261229090000 -0500" stop="20261229110000 -0500" channel="Fox News Channel.US">
+    <title>America's Newsroom</title>
+    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261229100000 -0500" stop="20261229120000 -0500" channel="ESPN.US">
