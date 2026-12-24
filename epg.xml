@@ -64,10 +64,6 @@
     <display-name>FOX</display-name>
     <country>US</country>
   </channel>
-  <channel id="Bravo.US">
-    <display-name>Bravo</display-name>
-    <country>US</country>
-  </channel>
   <channel id="History.US">
     <display-name>History</display-name>
     <country>US</country>
@@ -76,12 +72,20 @@
     <display-name>The CW</display-name>
     <country>US</country>
   </channel>
+  <channel id="Bravo.US">
+    <display-name>Bravo</display-name>
+    <country>US</country>
+  </channel>
   <channel id="5.GB">
     <display-name>5</display-name>
     <country>GB</country>
   </channel>
   <channel id="BBC Two.GB">
     <display-name>BBC Two</display-name>
+    <country>GB</country>
+  </channel>
+  <channel id="BBC Alba.GB">
+    <display-name>BBC Alba</display-name>
     <country>GB</country>
   </channel>
   <channel id="ITV1.GB">
@@ -538,11 +542,6 @@
     <desc>The Simpsons is the longest running scripted show in US television history. It captures the adventures of Homer, Marge, Maggie, Bart and Lisa who are living in a fictional town called Springfield.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261227200000 -0500" stop="20261227210000 -0500" channel="Bravo.US">
-    <title>The Real Housewives of Potomac</title>
-    <desc>Just up the river from our nation's capital lies a hidden gem—Potomac, Maryland. Its rolling hills, gated mansions, sophisticated prep schools, and exclusive country clubs all serve to keep the area invitation-only. Sprinkled throughout this community are a handful of old-line, wealthy African-American families who have historically broken racial barriers to provide a life of privilege for their children. The Real Housewives of Potomac follows the upscale lives of six intriguing, well-to-do women: Gizelle Bryant, Katie Rost, Karen Huger, Charrisse Jackson-Jordan, Robyn Dixon, and Ashley Darby, all of whom have fought for their places in this society by way of legacy or marriage. In a town where entry is granted only through class, pedigree, and lineage, how far will these ladies go to secure their spot at the top of this prestigious circle?</desc>
-    <category>TV Show</category>
-  </programme>
   <programme start="20261227200000 -0500" stop="20261227210000 -0500" channel="History.US">
     <title>American Pickers: Best Of</title>
     <desc>In small towns, and along America's back roads, treasures are waiting to be uncovered–valuable relics from history that are hidden in junk piles, buried in barns and stacked in garages. It takes special experts to find these lost artifacts and hopefully turn rust to riches. Mike and Frank look back at their best picks.</desc>
@@ -626,6 +625,11 @@
   <programme start="20261228100000 -0500" stop="20261228110000 -0500" channel="NBC.US">
     <title>TODAY with Jenna &amp; Sheinelle</title>
     <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261228110000 -0500" stop="20261228120000 -0500" channel="CBS.US">
+    <title>The Price is Right</title>
+    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261228123000 -0500" stop="20261228133000 -0500" channel="CBS.US">
@@ -791,6 +795,11 @@
   <programme start="20261229100000 -0500" stop="20261229110000 -0500" channel="NBC.US">
     <title>TODAY with Jenna &amp; Sheinelle</title>
     <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261229110000 -0500" stop="20261229120000 -0500" channel="CBS.US">
+    <title>The Price is Right</title>
+    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261229123000 -0500" stop="20261229133000 -0500" channel="CBS.US">
@@ -973,6 +982,11 @@
     <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261230110000 -0500" stop="20261230120000 -0500" channel="CBS.US">
+    <title>The Price is Right</title>
+    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261230113000 -0500" stop="20261230150000 -0500" channel="ESPN.US">
     <title>TaxSlayer Bowl</title>
     <desc>The TaxSlayer Bowl is an annual college football bowl game played at EverBank Field in Jacksonville, Florida. (The stadium was originally named the Gator Bowl and this game was originally known as The Gator Bowl game), it has been held continuously since 1946, making it the sixth oldest college bowl, as well as the first one ever televised nationally. TaxSlayer.com became the title sponsor in 2011 and the bowl took its current name in 2014 after a new contract. The bowl is operated by Gator Bowl Sports and will be played on January 2 starting in 2015. According to writer Anthony C. DiMarco, Charles Hilty, Sr. first conceived of the event. Hilty, together with Ray McCarthy, Maurice Cherry, and W. C. Ivey, put up $10,000 to underwrite the first game, which was held at Jacksonville's football stadium, Fairfield Stadium, on January 1, 1946. The first two years of the event did not sell out the small capacity stadium, drawing only 7,362 to the 1946 match when the Wake Forest Demon Deacons defeated the South Carolina Gamecocks, 26–14. The stadium was expanded in 1948 and renamed the Gator Bowl Stadium in honor of the event. However, it was not until the 1949 match-up between the Clemson Tigersand the Missouri Tigers that the future of the Gator Bowl was assured. The 1948 attendance of 16,666 for a 20–20 tie between Maryland and Georgia, was nearly doubled with 32,939 watching Clemson squeak by Missouri, 24–23, on a late field goal by Jack Miller. By the 1970s, the attendance regularly reached 60,000–70,000.</desc>
@@ -1081,6 +1095,11 @@
   <programme start="20261224185500 -0500" stop="20261224190000 -0500" channel="5.GB">
     <title>5 News at 18.55</title>
     <desc>National and international news.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261224185500 -0500" stop="20261224190000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224190000 -0500" stop="20261224193000 -0500" channel="BBC Two.GB">
@@ -1203,6 +1222,11 @@
     <desc>National and international news.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261225185500 -0500" stop="20261225190000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261225195500 -0500" stop="20261225200000 -0500" channel="5.GB">
     <title>5 News at 19:55</title>
     <desc>National and international news</desc>
@@ -1226,6 +1250,11 @@
   <programme start="20261225212500 -0500" stop="20261225232500 -0500" channel="Channel 4.GB">
     <title>Gogglebox</title>
     <desc>Gogglebox is a British observational documentary television show which has aired on Channel 4 since 2013. The show focuses on families, friends and couples from around the country in their living rooms watching the last week's of British television.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261226175500 -0500" stop="20261226180000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261226183000 -0500" stop="20261226193000 -0500" channel="BBC One.GB">
@@ -1276,6 +1305,11 @@
   <programme start="20261227122500 -0500" stop="20261227130000 -0500" channel="BBC One.GB">
     <title>Songs of Praise</title>
     <desc>Songs of Praise is a BBC Television religious programme that presents Christian hymns which first aired in October 1961. The first edition was broadcast from the Tabernacle Baptist Church in Cardiff, and the series is one of the longest-running of its kind on television anywhere in the world.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261227175500 -0500" stop="20261227180000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261227180000 -0500" stop="20261227190000 -0500" channel="BBC One.GB">
@@ -1333,6 +1367,11 @@
     <desc>National and international news.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261228185500 -0500" stop="20261228190000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261228190000 -0500" stop="20261228193000 -0500" channel="BBC Two.GB">
     <title>Festive House of Games</title>
     <desc>A group of famous faces test their general knowledge in festive, trivia-based games.</desc>
@@ -1383,6 +1422,11 @@
     <desc>National and international news.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261229185500 -0500" stop="20261229190000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261229190000 -0500" stop="20261229193000 -0500" channel="BBC Two.GB">
     <title>Festive House of Games</title>
     <desc>A group of famous faces test their general knowledge in festive, trivia-based games.</desc>
@@ -1426,6 +1470,11 @@
   <programme start="20261230185500 -0500" stop="20261230190000 -0500" channel="5.GB">
     <title>5 News at 18.55</title>
     <desc>National and international news.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230185500 -0500" stop="20261230190000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261230190000 -0500" stop="20261230193000 -0500" channel="BBC Two.GB">
