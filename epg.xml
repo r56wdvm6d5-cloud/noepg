@@ -40,68 +40,64 @@
     <display-name>CNN</display-name>
     <country>US</country>
   </channel>
-  <channel id="The CW.US">
-    <display-name>The CW</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="Bravo.US">
-    <display-name>Bravo</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="A&amp;E.US">
-    <display-name>A&amp;E</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="Discovery.US">
-    <display-name>Discovery</display-name>
+  <channel id="HBO.US">
+    <display-name>HBO</display-name>
     <country>US</country>
   </channel>
   <channel id="PBS.US">
     <display-name>PBS</display-name>
     <country>US</country>
   </channel>
-  <channel id="HBO.US">
-    <display-name>HBO</display-name>
-    <country>US</country>
-  </channel>
   <channel id="STARZ.US">
     <display-name>STARZ</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="Discovery.US">
+    <display-name>Discovery</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="A&amp;E.US">
+    <display-name>A&amp;E</display-name>
     <country>US</country>
   </channel>
   <channel id="FOX.US">
     <display-name>FOX</display-name>
     <country>US</country>
   </channel>
+  <channel id="Bravo.US">
+    <display-name>Bravo</display-name>
+    <country>US</country>
+  </channel>
   <channel id="History.US">
     <display-name>History</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="The CW.US">
+    <display-name>The CW</display-name>
     <country>US</country>
   </channel>
   <channel id="5.GB">
     <display-name>5</display-name>
     <country>GB</country>
   </channel>
-  <channel id="Channel 4.GB">
-    <display-name>Channel 4</display-name>
-    <country>GB</country>
-  </channel>
-  <channel id="BBC One.GB">
-    <display-name>BBC One</display-name>
-    <country>GB</country>
-  </channel>
   <channel id="BBC Two.GB">
     <display-name>BBC Two</display-name>
-    <country>GB</country>
-  </channel>
-  <channel id="Quest.GB">
-    <display-name>Quest</display-name>
     <country>GB</country>
   </channel>
   <channel id="ITV1.GB">
     <display-name>ITV1</display-name>
     <country>GB</country>
   </channel>
+  <channel id="Channel 4.GB">
+    <display-name>Channel 4</display-name>
+    <country>GB</country>
+  </channel>
   <channel id="Sky Arts.GB">
     <display-name>Sky Arts</display-name>
+    <country>GB</country>
+  </channel>
+  <channel id="BBC One.GB">
+    <display-name>BBC One</display-name>
     <country>GB</country>
   </channel>
   <channel id="National Geographic.GB">
@@ -112,226 +108,6 @@
     <display-name>ABC</display-name>
     <country>AU</country>
   </channel>
-  <programme start="20261222020000 -0500" stop="20261222030000 -0500" channel="ABC.US">
-    <title>ABC World News Now</title>
-    <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223060000 -0500" stop="20261223090000 -0500" channel="MS NOW.US">
-    <title>Morning Joe</title>
-    <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223070000 -0500" stop="20261223090000 -0500" channel="ABC.US">
-    <title>Good Morning America</title>
-    <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223070000 -0500" stop="20261223090000 -0500" channel="NBC.US">
-    <title>Today</title>
-    <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223070000 -0500" stop="20261223090000 -0500" channel="CBS.US">
-    <title>CBS Mornings</title>
-    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223080000 -0500" stop="20261223100000 -0500" channel="NFL Network.US">
-    <title>Good Morning Football</title>
-    <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223083000 -0500" stop="20261223090000 -0500" channel="NFL Network.US">
-    <title>NFL Films Presents</title>
-    <desc>NFL Films Presents is devoted to producing commercials, television programs, feature films, and documentaries on the National Football League, as well as other unrelated major events and awards shows. It is currently owned by the NFL and produces most of its videotaped content except its live game coverage, which is handled separately by the individual networks."</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223090000 -0500" stop="20261223100000 -0500" channel="Syndication.US">
-    <title>The 700 Club</title>
-    <desc>The 700 Club is a talk show featuring guests, news and spiritual stories from a Christian perspective. News stories are often related to Bible passages. Fundamentalist preacher and one-time presidential candidate Pat Robertson hosts this long-running religious show.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223090000 -0500" stop="20261223100000 -0500" channel="NBC.US">
-    <title>Today 3rd Hour</title>
-    <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223090000 -0500" stop="20261223110000 -0500" channel="MS NOW.US">
-    <title>Money, Power, Politics with Stephanie Ruhle</title>
-    <desc>Money, Power, Politics with Stephanie Ruhle, utilizing her extensive Wall Street background to analyze the high-stakes intersection of money, power, and politics, Stephanie Ruhle delivers original reporting and hard-hitting interviews on the stories that directly affect Americans' lives. The program focuses on business and political news, featuring the "Nightcap" roundtable segment from her previous show, The 11th Hour</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223090000 -0500" stop="20261223110000 -0500" channel="Fox News Channel.US">
-    <title>America's Newsroom</title>
-    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223100000 -0500" stop="20261223120000 -0500" channel="ESPN.US">
-    <title>First Take</title>
-    <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223100000 -0500" stop="20261223110000 -0500" channel="NBC.US">
-    <title>TODAY with Jenna &amp; Sheinelle</title>
-    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223110000 -0500" stop="20261223120000 -0500" channel="CBS.US">
-    <title>The Price is Right</title>
-    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223110000 -0500" stop="20261223120000 -0500" channel="MS NOW.US">
-    <title>State of Play with Peter Alexander</title>
-    <desc>State of Play focuses on authoritative and original reporting, thoughtful conversations, and in-depth analysis of the biggest political and national stories shaping the day,</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223120000 -0500" stop="20261223140000 -0500" channel="MS NOW.US">
-    <title>On the Line with Alicia Menendez</title>
-    <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223123000 -0500" stop="20261223133000 -0500" channel="CBS.US">
-    <title>The Young and the Restless</title>
-    <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223130000 -0500" stop="20261223140000 -0500" channel="ABC.US">
-    <title>GMA3</title>
-    <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223130000 -0500" stop="20261223150000 -0500" channel="Fox News Channel.US">
-    <title>America Reports</title>
-    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223133000 -0500" stop="20261223140000 -0500" channel="CBS.US">
-    <title>The Bold and the Beautiful</title>
-    <desc>They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223140000 -0500" stop="20261223173000 -0500" channel="ESPN.US">
-    <title>New Orleans Bowl</title>
-    <desc>The New Orleans Bowl is an NCAA-sanctioned post-season college football bowl game that has been played annually at the Mercedes-Benz Superdome in New Orleans, Louisiana since 2001. The game was sponsored by Wyndham Hotels &amp;amp; Resorts from 2002 to 2004 and was officially called the Wyndham New Orleans Bowl. R+L Carriers replaced Wyndham as the sponsor in 2006, and thus it became officially known as the R+L Carriers New Orleans Bowl.In 2001, the Sun Belt Conference signed a temporary contract to play against the 5th-ranked team from the Mountain West Conference. Beginning in 2002, the New Orleans Bowl established conference tie-ins with the Sun Belt and Conference USA. The Sun Belt usually sends its conference champion to the New Orleans Bowl, but can (and has) sent the champion to the GoDaddy Bowl. In 2010, Ohio represented the Mid-American Conference in the R+L Carriers New Orleans Bowl, after the Bowl released UTEP to compete in the regional Gildan New Mexico Bowl. In 2011 and 2014 the Mountain West replaced Conference USA as the opponent to the Sun Belt representative The Sun Belt and Conference USA are currently under contract to contribute teams to the bowl through the 2017 game.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223140000 -0500" stop="20261223150000 -0500" channel="CBS.US">
-    <title>Beyond the Gates</title>
-    <desc>Beyond the Gates is set in a leafy Maryland suburb just outside of Washington D.C., and in one the most affluent African American counties in the United States. Here you'll find a posh gated community with winding tree-lined streets and luxurious mansions to call home. At the center of this community are the Duprees, a powerful and prestigious multi-generational family that is the very definition of Black royalty. But behind these pristine walls and lush, manicured gardens are juicy secrets and scandals waiting to be uncovered. And those that live outside these gates are watching closely. These are the places where our characters live, love, work and play. Those who have "made it" and those who haven't are all trying to navigate life … and some with more grace than others.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223140000 -0500" stop="20261223150000 -0500" channel="ABC.US">
-    <title>General Hospital</title>
-    <desc>General Hospital, which celebrated its golden anniversary on April 1, 2013, continues its tradition of passion, intrigue and adventure that takes place in the fictional town of Port Charles in upstate New York. The glamour and excitement of those who have come to find their destinies in this familiar seaport town intertwine with the lives, loves and fortunes of beloved, well-known faces. As always, love, danger and mind blowing plot twists continue to abound on General Hospital with contemporary storylines and unforgettable characters.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223140000 -0500" stop="20261223160000 -0500" channel="MS NOW.US">
-    <title>The Moment with Katy Tur</title>
-    <desc>The Moment with Katy Tur is designed to move beyond the immediate headlines to provide deeper context and understanding of the political and national stories shaping the day.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223140000 -0500" stop="20261223160000 -0500" channel="Newsmax.US">
-    <title>American Agenda</title>
-    <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223160000 -0500" stop="20261223170000 -0500" channel="CNN.US">
-    <title>The Arena with Kasie Hunt</title>
-    <desc>Kasie Hunt brings key players into the arena for sharp analysis and panel discussion on the latest news in politics and culture.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223160000 -0500" stop="20261223180000 -0500" channel="MS NOW.US">
-    <title>Deadline: White House</title>
-    <desc>Hosted by Nicolle Wallace, this program provides in-depth reporting and dynamic discussions on the political stories driving the news cycle. Nicolle Wallace brings viewers the latest political developments of the day, in addition to interviews with leading newsmakers and influential politicians. Drawing on her years of experience as communications chief for President George W. Bush and senior advisor for the McCain-Palin campaign, Wallace provides political insight and clarity on where key decision-makers stand on complex issues.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223173000 -0500" stop="20261223210000 -0500" channel="ESPN.US">
-    <title>Armed Forces Bowl</title>
-    <desc>The Armed Forces Bowl (officially the Lockheed Martin Armed Forces Bowl for sponsorship purposes) is an annual postseason college football bowl game. The contest is one of 11 bowls produced by ESPN Regional Television (a/k/a ESPN Plus) and has been televised annually on ESPN since its inception. Armed Forces Insurance is the official Insurance Partner of the Armed Forces Bowl and has sponsored the Great American Patriot Award, presented at halftime at the Bowl, since 2008. The game is played in the 44,008-seat Amon G. Carter Stadium on the campus of Texas Christian University in Fort Worth, Texas, featuring teams from a variety of collegiate football conferences; in addition, the D-I independent United States Military Academy (Army) is also eligible to participate.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223180000 -0500" stop="20261223190000 -0500" channel="MS NOW.US">
-    <title>The Beat with Ari Melber</title>
-    <desc>The Beat with Ari Melber delivers the biggest political and news stories of the day, with interviews and original reporting from around the nation. An Emmy-winning journalist, attorney and former Senate staffer, Melber cuts through the spin and the noise to tell you what's really happening. Real news, every night.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223183000 -0500" stop="20261223190000 -0500" channel="NBC.US">
-    <title>NBC Nightly News</title>
-    <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223183000 -0500" stop="20261223190000 -0500" channel="CBS.US">
-    <title>CBS Evening News</title>
-    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223183000 -0500" stop="20261223190000 -0500" channel="ABC.US">
-    <title>ABC World News Tonight with David Muir</title>
-    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223193000 -0500" stop="20261223230000 -0500" channel="The CW.US">
-    <title>Poinsettia Bowl</title>
-    <desc>The Poinsettia Bowl is a post-season NCAA-sanctioned Football Bowl Subdivision college football bowl game, re-created and played for the first time since 1955 in 2005 by the organizers of the Holiday Bowl. The Poinsettia Bowl is played in late-December each year at Qualcomm Stadium in San Diego, California. The game is currently sponsored by the San Diego County Credit Union, and is therefore named the San Diego County Credit Union Poinsettia Bowl. The Mountain West Conference team placing second in the conference received a reserved invitation to this bowl through the 2014 season.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223200000 -0500" stop="20261223210000 -0500" channel="Bravo.US">
-    <title>The Real Housewives of Salt Lake City</title>
-    <desc>The Real Housewives of Salt Lake City takes viewers into an undiscovered world that is about so much more than religion, although the Mormon church is undeniably engrained in the culture. In the majestic mountains of Utah is a hidden social circle made up of successful women who have created their own paradise filled with luxury homes, shopping sprees and multi-million-dollar businesses and brands. With Hollywood's exclusive Sundance Film Festival in their backyards, these Type-A power-brokers are accustomed to rubbing elbows with A-listers and what party list you are on means everything. They have mastered running wildly successful enterprises by day and enjoy après ski at the finest resorts by night, all the while raising extraordinary and unconventional families. Here perfection is not an aspiration, it's a mandate. They hold themselves and each other to an extremely high standard and never hold back when things go sideways, but lord knows they are always there for each other when they need it most.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223200000 -0500" stop="20261223210000 -0500" channel="CNN.US">
-    <title>Anderson Cooper 360°</title>
-    <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223210000 -0500" stop="20261224003000 -0500" channel="ESPN.US">
-    <title>Frisco Bowl</title>
-    <desc>The Frisco Bowl is an annual National Collegiate Athletic Association (NCAA) sanctioned post-season Division I Football Bowl Subdivision (FBS) college football bowl game played in Frisco, Texas, since December 2017. The bowl has a tie-in with the American Athletic Conference and chooses another team at-large.On April 21, 2017, it was announced that the Miami Beach Bowl—which had been owned and operated by the American Athletic Conference (The American)—had been sold to ESPN Events and that it would relocate to Frisco, Texas, to be played in Toyota Stadium starting in the 2017 season. On November 8, 2017, it was announced that Destination XL Group, a retailer specializing in big and tall menswear, had signed on as the inaugural title sponsor of the bowl. On December 3, 2017, SMU and Louisiana Tech were announced as the teams for the inaugural playing of the bowl. In 2019, Tropical Smoothie Cafe became the new title sponsor.Not to be confused with Frisco Football Classic.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223210000 -0500" stop="20261223220000 -0500" channel="A&amp;E.US">
-    <title>Alaska State Troopers</title>
-    <desc>In America's largest and wildest state, just 400 Alaska State Troopers are responsible for patrolling hundreds of miles in Fairbanks and the Mat-Su Valley and serve more than 230 remote villages only reachable by boat or plane. From the endless light of summer to the deep freeze of winter, each one-hour episode captures these men and women as they patrol the vast frontier by land, sea, and air. Alaska is the final stop for fugitives on the run, where danger is vast, distances are brutal, and backup can be hours away. From multi-agency criminal takedowns to life-saving search and rescue missions, the series showcases a range of calls Alaska State Troopers face that are as immense and unpredictable as the state itself.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223210000 -0500" stop="20261223230000 -0500" channel="CNN.US">
-    <title>CNN NewsNight with Abby Phillip</title>
-    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223211500 -0500" stop="20261223221500 -0500" channel="Bravo.US">
-    <title>Small Town Trouble: Texas</title>
-    <desc>In the heart of Texas Hill Country is the picture‑perfect town of Boerne where wealth, beauty, faith and family reign supreme. Centered on a tight-knit circle of glamorous women, this series follows their lives as they raise families, run ranches and farms and manage sparkling social calendars in a town rooted in rodeos and tradition. Behind the polished smiles and Sunday sermons, however, there are intimate relationships and forbidden romances that test loyalties and marriages, jeopardizing the town's pristine image and proving that perfection is far more complicated than anyone could imagine.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223220000 -0500" stop="20261223230000 -0500" channel="A&amp;E.US">
-    <title>Ozark Law</title>
-    <desc>For nine months of the year, the peaceful towns around central Missouri's Lake of the Ozarks are home to just a few thousand residents. However, when summer arrives, millions of tourists flock to the area, seeking fun on the water and vibrant nightlife in the bars. This surge transforms the serene environment into a bustling hub, putting extra pressure on local law enforcement. In this new 10-episode series, viewers join the Lake Ozark Police Department and Osage Beach Police Department on their daily patrols, witnessing firsthand the challenges they face in maintaining order and ensuring safety in this lively midwestern destination.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223220000 -0500" stop="20261223230000 -0500" channel="Discovery.US">
-    <title>Monsters Inside Me</title>
-    <desc>These days, we're faced with the atrocious fear of viruses like Ebola because we've seen it cross our borders. But there's more than Ebola out there. Prepare to be shocked, disgusted and afraid... very, very afraid. An organism could be inside you, feeding on you or infecting you at this very moment! A parasitic, bacterial, viral or fungal attack is like a tumultuous roller coaster within the body that can take terrifying - sometimes deadly - twists and turns. Host/biologist Dan Riskin provides scientific perspective throughout this 10-part series that vividly recounts the stories of people tormented by sinister creatures that have invaded their bodies.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223221500 -0500" stop="20261223231500 -0500" channel="Bravo.US">
-    <title>Small Town Trouble: Texas</title>
-    <desc>In the heart of Texas Hill Country is the picture‑perfect town of Boerne where wealth, beauty, faith and family reign supreme. Centered on a tight-knit circle of glamorous women, this series follows their lives as they raise families, run ranches and farms and manage sparkling social calendars in a town rooted in rodeos and tradition. Behind the polished smiles and Sunday sermons, however, there are intimate relationships and forbidden romances that test loyalties and marriages, jeopardizing the town's pristine image and proving that perfection is far more complicated than anyone could imagine.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223230000 -0500" stop="20261224000000 -0500" channel="PBS.US">
-    <title>Amanpour &amp; Co.</title>
-    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261223230000 -0500" stop="20261224020000 -0500" channel="CNN.US">
-    <title>The Story Is with Elex Michaelson</title>
-    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
-    <category>TV Show</category>
-  </programme>
   <programme start="20261223020000 -0500" stop="20261223030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
@@ -467,9 +243,9 @@
     <desc>Hard-hitting pro-wrestling action from the stars of ROH.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224200000 -0500" stop="20261224210000 -0500" channel="Bravo.US">
-    <title>Southern Charm</title>
-    <desc>Southern Charm goes behind the walls of Charleston, South Carolina's most aristocratic families to reveal a world of exclusivity, money and scandal that goes back generations. The fast-paced, drama-filled docu-series follows six Charleston singles — Craig Conover, Cameran Eubanks, Jenna King, Thomas Ravenel, Shepard "Shep" Rose, and Whitney Sudler Smith — struggling with the constraints of this tight-knit, posh society. The cast, some descendants of Vice Presidents and four-term Senators, and others from "new money," is comprised of Southern bachelors who suffer from "Peter Pan Syndrome" by refusing to settle down; and the women in their lives who challenge them to grow up. Viewers will see them launch political careers, build businesses, break hearts, and chase true love -- all while struggling to preserve their family names. Because in Charleston, you're only as good as your last garden party and one social screw-up can taint generations to come.</desc>
+  <programme start="20261224200000 -0500" stop="20261224210000 -0500" channel="MS NOW.US">
+    <title>All In with Chris Hayes</title>
+    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224210000 -0500" stop="20261224220000 -0500" channel="HBO.US">
@@ -477,9 +253,24 @@
     <desc>My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261224210000 -0500" stop="20261224220000 -0500" channel="MS NOW.US">
+    <title>The Briefing with Jen Psaki</title>
+    <desc>Based in Washington, D.C., The Briefing with Jen Psaki will pull from Psaki's decades-long experiences on campaign buses, in the Oval Office, at the State Department, and in the briefing room to dissect the most important stories of the day. Every day the show will aim to help viewers better understand the happenings in Washington and around the country, how it impacts their communities, and what leaders are doing to stand up for the people they represent.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261224220000 -0500" stop="20261224230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261224230000 -0500" stop="20261225000000 -0500" channel="PBS.US">
     <title>Amanpour &amp; Co.</title>
     <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261224230000 -0500" stop="20261225000000 -0500" channel="MS NOW.US">
+    <title>The 11th Hour with Ali Velshi</title>
+    <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224020000 -0500" stop="20261224030000 -0500" channel="ABC.US">
@@ -912,6 +703,11 @@
     <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261228200000 -0500" stop="20261228210000 -0500" channel="MS NOW.US">
+    <title>All In with Chris Hayes</title>
+    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261228201500 -0500" stop="20261228234500 -0500" channel="ESPN.US">
     <title>Monday Night Football</title>
     <desc>Monday Night Football is a live television broadcast of weekly National Football League (NFL) games on ESPN in the United States. From 1970 to 2005, it aired on sister broadcast network ABC. Monday Night Football was, along with Hallmark Hall of Fame and the Walt Disney anthology television series, one of the longest-running prime time programs ever on commercial network television, and one of the highest-rated, particularly among male viewers.</desc>
@@ -1127,79 +923,149 @@
     <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223124500 -0500" stop="20261223125000 -0500" channel="5.GB">
-    <title>5 News at Lunchtime</title>
-    <desc>The latest national and international news, sport and weather.</desc>
+  <programme start="20261229020000 -0500" stop="20261229030000 -0500" channel="ABC.US">
+    <title>ABC World News Now</title>
+    <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223141000 -0500" stop="20261223150000 -0500" channel="Channel 4.GB">
-    <title>Countdown: Championship of Champions</title>
-    <desc>Countdown: Championship of Champions is a knock-out tournament which pits former Countdown contestants against one another.</desc>
+  <programme start="20261230070000 -0500" stop="20261230090000 -0500" channel="ABC.US">
+    <title>Good Morning America</title>
+    <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223183000 -0500" stop="20261223193000 -0500" channel="BBC One.GB">
-    <title>Celebrity Escape to the Country</title>
-    <desc>Celebrity Escape to the Country welcomes an exciting host of well-known faces hoping to make a countryside relocation including the nation's favourite panto dame and King of the Jungle, Christopher Biggins; Bucks Fizz popstar, Cheryl Baker; TV health professional, Doctor Ranj Singh; Strictly Come Dancing's Janette Manrara and Aljaž Škorjanec; and TV quiz sensation, Jenny Ryan AKA ‘The Vixen' from The Chase.First launching in 2002, the BBC's longest running property show Escape to the Country has showcased an idyllic look into rural Britain's property market, giving urban homeowners an insight into a prospective country life. Guided by the property experts, the buyers decide whether or not to swap the hustle and bustle of city living in favour of the slower quietude of the countryside. Celebrity Escape to the Country will see our celebrity house hunters explore the serene landscapes and lifestyles of the Home Counties, Cheshire, the Peak District, Lancashire, Kent and Sussex.</desc>
+  <programme start="20261230070000 -0500" stop="20261230090000 -0500" channel="NBC.US">
+    <title>Today</title>
+    <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223185500 -0500" stop="20261223190000 -0500" channel="5.GB">
-    <title>5 News at 18.55</title>
-    <desc>National and international news.</desc>
+  <programme start="20261230070000 -0500" stop="20261230090000 -0500" channel="CBS.US">
+    <title>CBS Mornings</title>
+    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223190000 -0500" stop="20261223193000 -0500" channel="BBC Two.GB">
-    <title>Festive House of Games</title>
-    <desc>A group of famous faces test their general knowledge in festive, trivia-based games.</desc>
+  <programme start="20261230080000 -0500" stop="20261230100000 -0500" channel="NFL Network.US">
+    <title>Good Morning Football</title>
+    <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223193000 -0500" stop="20261223200000 -0500" channel="BBC Two.GB">
-    <title>Celebrity Mastermind</title>
-    <desc>Famous faces take their place in the black chair in Britain's toughest quiz. Can they cope with Clive Myrie's fiendish questions and become Celebrity Mastermind champion?</desc>
+  <programme start="20261230090000 -0500" stop="20261230100000 -0500" channel="Syndication.US">
+    <title>The 700 Club</title>
+    <desc>The 700 Club is a talk show featuring guests, news and spiritual stories from a Christian perspective. News stories are often related to Bible passages. Fundamentalist preacher and one-time presidential candidate Pat Robertson hosts this long-running religious show.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223195500 -0500" stop="20261223200000 -0500" channel="5.GB">
-    <title>5 News at 19:55</title>
-    <desc>National and international news</desc>
+  <programme start="20261230090000 -0500" stop="20261230100000 -0500" channel="NBC.US">
+    <title>Today 3rd Hour</title>
+    <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223200000 -0500" stop="20261223210000 -0500" channel="Channel 4.GB">
-    <title>Grand Designs: House of the Year</title>
-    <desc>Every year the Royal Institute of British Architects looks for the best new home in Britain, and this time Grand Designs is along for the ride.</desc>
+  <programme start="20261230090000 -0500" stop="20261230110000 -0500" channel="Fox News Channel.US">
+    <title>America's Newsroom</title>
+    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223200000 -0500" stop="20261223203000 -0500" channel="BBC Two.GB">
-    <title>Only Connect Specials</title>
-    <desc>Victoria Coren Mitchell returns to host some special episodes of Only Connect.</desc>
+  <programme start="20261230100000 -0500" stop="20261230120000 -0500" channel="ESPN.US">
+    <title>First Take</title>
+    <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223203000 -0500" stop="20261223210000 -0500" channel="BBC Two.GB">
-    <title>Christmas University Challenge</title>
-    <desc>Christmas University Challenge is a Christmas-themed quiz for university alumni.</desc>
+  <programme start="20261230100000 -0500" stop="20261230110000 -0500" channel="NBC.US">
+    <title>TODAY with Jenna &amp; Sheinelle</title>
+    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223210000 -0500" stop="20261223214500 -0500" channel="BBC Two.GB">
-    <title>QI XL</title>
-    <desc>Sandi Toksvig, Alan Davies and comedy stars swap even more funny facts on every subject under the sun. It doesn't matter if they're right, as long as they're quite interesting.</desc>
+  <programme start="20261230113000 -0500" stop="20261230150000 -0500" channel="ESPN.US">
+    <title>TaxSlayer Bowl</title>
+    <desc>The TaxSlayer Bowl is an annual college football bowl game played at EverBank Field in Jacksonville, Florida. (The stadium was originally named the Gator Bowl and this game was originally known as The Gator Bowl game), it has been held continuously since 1946, making it the sixth oldest college bowl, as well as the first one ever televised nationally. TaxSlayer.com became the title sponsor in 2011 and the bowl took its current name in 2014 after a new contract. The bowl is operated by Gator Bowl Sports and will be played on January 2 starting in 2015. According to writer Anthony C. DiMarco, Charles Hilty, Sr. first conceived of the event. Hilty, together with Ray McCarthy, Maurice Cherry, and W. C. Ivey, put up $10,000 to underwrite the first game, which was held at Jacksonville's football stadium, Fairfield Stadium, on January 1, 1946. The first two years of the event did not sell out the small capacity stadium, drawing only 7,362 to the 1946 match when the Wake Forest Demon Deacons defeated the South Carolina Gamecocks, 26–14. The stadium was expanded in 1948 and renamed the Gator Bowl Stadium in honor of the event. However, it was not until the 1949 match-up between the Clemson Tigersand the Missouri Tigers that the future of the Gator Bowl was assured. The 1948 attendance of 16,666 for a 20–20 tie between Maryland and Georgia, was nearly doubled with 32,939 watching Clemson squeak by Missouri, 24–23, on a late field goal by Jack Miller. By the 1970s, the attendance regularly reached 60,000–70,000.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223210000 -0500" stop="20261223220000 -0500" channel="Quest.GB">
-    <title>Celebrity Yorkshire Auction House</title>
-    <desc>Auctioneer Angus Ashworth and his team help famous faces clear their homes of clutter, hoping to discover hidden gems to be auctioned off for serious profits.</desc>
+  <programme start="20261230123000 -0500" stop="20261230133000 -0500" channel="CBS.US">
+    <title>The Young and the Restless</title>
+    <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223214500 -0500" stop="20261223223000 -0500" channel="BBC Two.GB">
-    <title>Live at the Apollo</title>
-    <desc>Comedic royalty and fresh new faces on the stand-up scene take to the stage of the legendary London venue.</desc>
+  <programme start="20261230130000 -0500" stop="20261230140000 -0500" channel="ABC.US">
+    <title>GMA3</title>
+    <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223220000 -0500" stop="20261223230500 -0500" channel="Channel 4.GB">
-    <title>First Dates</title>
-    <desc>The First Dates restaurant throws open its doors to single people looking for love.</desc>
+  <programme start="20261230130000 -0500" stop="20261230150000 -0500" channel="Fox News Channel.US">
+    <title>America Reports</title>
+    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223223000 -0500" stop="20261223233000 -0500" channel="BBC Two.GB">
-    <title>Uncanny</title>
-    <desc>Are you team believer or team sceptic? Danny Robins brings his hit podcast to the screen, investigating real-life stories of the strange. It's about to get weird.</desc>
+  <programme start="20261230133000 -0500" stop="20261230140000 -0500" channel="CBS.US">
+    <title>The Bold and the Beautiful</title>
+    <desc>They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230140000 -0500" stop="20261230150000 -0500" channel="CBS.US">
+    <title>Beyond the Gates</title>
+    <desc>Beyond the Gates is set in a leafy Maryland suburb just outside of Washington D.C., and in one the most affluent African American counties in the United States. Here you'll find a posh gated community with winding tree-lined streets and luxurious mansions to call home. At the center of this community are the Duprees, a powerful and prestigious multi-generational family that is the very definition of Black royalty. But behind these pristine walls and lush, manicured gardens are juicy secrets and scandals waiting to be uncovered. And those that live outside these gates are watching closely. These are the places where our characters live, love, work and play. Those who have "made it" and those who haven't are all trying to navigate life … and some with more grace than others.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230140000 -0500" stop="20261230150000 -0500" channel="ABC.US">
+    <title>General Hospital</title>
+    <desc>General Hospital, which celebrated its golden anniversary on April 1, 2013, continues its tradition of passion, intrigue and adventure that takes place in the fictional town of Port Charles in upstate New York. The glamour and excitement of those who have come to find their destinies in this familiar seaport town intertwine with the lives, loves and fortunes of beloved, well-known faces. As always, love, danger and mind blowing plot twists continue to abound on General Hospital with contemporary storylines and unforgettable characters.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230140000 -0500" stop="20261230160000 -0500" channel="Newsmax.US">
+    <title>American Agenda</title>
+    <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230150000 -0500" stop="20261230183000 -0500" channel="ESPN.US">
+    <title>Music City Bowl</title>
+    <desc>The Music City Bowl is a post-season American college football bowl game certified by the NCAA that has been played in Nashville, Tennessee, since 1998. The game initially featured a matchup between representatives of the Southeastern Conference and the Big East Conference. The Big East was replaced by the Big Ten Conference in 2002. Beginning with the 2006 game the Big Ten Conference was replaced by the Atlantic Coast Conference. The ACC also took part in the 2005 game, when Virginia appeared because the SEC did not have enough bowl-eligible teams. Beginning in 2014, the Music City Bowl shares its tie in with the TaxSlayer Bowl; the Music City Bowl receives second choice of either an ACC or Big Ten team.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230160000 -0500" stop="20261230170000 -0500" channel="CNN.US">
+    <title>The Arena with Kasie Hunt</title>
+    <desc>Kasie Hunt brings key players into the arena for sharp analysis and panel discussion on the latest news in politics and culture.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230160000 -0500" stop="20261230180000 -0500" channel="MS NOW.US">
+    <title>Deadline: White House</title>
+    <desc>Hosted by Nicolle Wallace, this program provides in-depth reporting and dynamic discussions on the political stories driving the news cycle. Nicolle Wallace brings viewers the latest political developments of the day, in addition to interviews with leading newsmakers and influential politicians. Drawing on her years of experience as communications chief for President George W. Bush and senior advisor for the McCain-Palin campaign, Wallace provides political insight and clarity on where key decision-makers stand on complex issues.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230180000 -0500" stop="20261230190000 -0500" channel="MS NOW.US">
+    <title>The Beat with Ari Melber</title>
+    <desc>The Beat with Ari Melber delivers the biggest political and news stories of the day, with interviews and original reporting from around the nation. An Emmy-winning journalist, attorney and former Senate staffer, Melber cuts through the spin and the noise to tell you what's really happening. Real news, every night.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230210000 -0500" stop="20261230230000 -0500" channel="ABC.US">
+    <title>ABC News Special Report</title>
+    <desc>On the ABC News Specials, the stories that need to be covered in great detailed are featured.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="Bravo.US">
+    <title>Wife Swap: The Real Housewives Edition</title>
+    <desc>Based on the hit global format, each standalone episode follows a different Real Housewife and real wife as they navigate swapping their everyday comforts and luxuries to fully immerse themselves in a vastly different familial experience. Through unexpected conflicts, eye-opening moments and emotional breakthroughs, the journey challenges everything they thought they knew about themselves and the world around them. Through this process, the Real Housewives will question if they can appreciate the lives they left behind and conversely, the real wives will question whether the aspirational lives showcased on reality TV are truly as glamorous as they appear.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230210000 -0500" stop="20261230214200 -0500" channel="Discovery.US">
+    <title>Expedition Unknown</title>
+    <desc>In the hit series Expedition Unknown, Travel Channel's witty explorer Josh Gates seeks answers to some of the world's most captivating unsolved stories and legends. Gates is on a mission to find the truth behind each iconic legend, digging through years of historical evidence, facts and myths. Leaving no stone unturned, his adventures take him around the globe as he immerses himself in the core locales linked to each tale. From excavating ruins in search of the real Robin Hood to sailing the high seas investigating Christopher Columbus and exploring Nepal's "sky caves" for Shangri La, Gates' archaeological background and ubiquitous sense of humor generate a new take on age-old stories.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="Bravo.US">
+    <title>Wife Swap: The Real Housewives Edition</title>
+    <desc>Based on the hit global format, each standalone episode follows a different Real Housewife and real wife as they navigate swapping their everyday comforts and luxuries to fully immerse themselves in a vastly different familial experience. Through unexpected conflicts, eye-opening moments and emotional breakthroughs, the journey challenges everything they thought they knew about themselves and the world around them. Through this process, the Real Housewives will question if they can appreciate the lives they left behind and conversely, the real wives will question whether the aspirational lives showcased on reality TV are truly as glamorous as they appear.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="Discovery.US">
+    <title>Monsters Inside Me</title>
+    <desc>These days, we're faced with the atrocious fear of viruses like Ebola because we've seen it cross our borders. But there's more than Ebola out there. Prepare to be shocked, disgusted and afraid... very, very afraid. An organism could be inside you, feeding on you or infecting you at this very moment! A parasitic, bacterial, viral or fungal attack is like a tumultuous roller coaster within the body that can take terrifying - sometimes deadly - twists and turns. Host/biologist Dan Riskin provides scientific perspective throughout this 10-part series that vividly recounts the stories of people tormented by sinister creatures that have invaded their bodies.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230230000 -0500" stop="20261231000000 -0500" channel="PBS.US">
+    <title>Amanpour &amp; Co.</title>
+    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230230000 -0500" stop="20261231020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224124500 -0500" stop="20261224125000 -0500" channel="5.GB">
@@ -1547,29 +1413,54 @@
     <desc>Experts reveal what members of the royal family are saying when they think nobody is listening, including whispered exchanges caught at weddings, funerals and state occasions.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223060000 -0500" stop="20261223090000 -0500" channel="ABC.AU">
-    <title>ABC News Breakfast</title>
-    <desc>Be the first to know what's happened overnight. Michael Rowland and Lisa Millar, Paul Kennedy, Georgie Tunny and Nate Byrne bring you breaking news, interviews and all the information you need to get you through the day.</desc>
+  <programme start="20261230123000 -0500" stop="20261230132000 -0500" channel="Channel 4.GB">
+    <title>Countdown: Championship of Champions</title>
+    <desc>Countdown: Championship of Champions is a knock-out tournament which pits former Countdown contestants against one another.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223120000 -0500" stop="20261223130000 -0500" channel="ABC.AU">
-    <title>ABC News at Noon</title>
-    <desc>Ros Childs presents the latest from ABC News, following today's top stories and coverage of events as they unfold. Plus comprehensive analysis and original reporting from ABC reporters around Australia and the world.</desc>
+  <programme start="20261230124500 -0500" stop="20261230125000 -0500" channel="5.GB">
+    <title>5 News at Lunchtime</title>
+    <desc>The latest national and international news, sport and weather.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223193000 -0500" stop="20261223200000 -0500" channel="ABC.AU">
-    <title>Hard Quiz</title>
-    <desc>Host Tom Gleeson sets out to find Australia's hardest quiz champion, pitting four contestants against each other in a battle of attrition.</desc>
+  <programme start="20261230185500 -0500" stop="20261230190000 -0500" channel="5.GB">
+    <title>5 News at 18.55</title>
+    <desc>National and international news.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223200500 -0500" stop="20261223212000 -0500" channel="ABC.AU">
-    <title>The Weekly with Charlie Pickering</title>
-    <desc>The Weekly with Charlie Pickering is the one show on TV that knows the world is far too serious to be taken too seriously. You give us 30 minutes, we'll give you the week.</desc>
+  <programme start="20261230190000 -0500" stop="20261230193000 -0500" channel="BBC Two.GB">
+    <title>Festive House of Games</title>
+    <desc>A group of famous faces test their general knowledge in festive, trivia-based games.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261223230000 -0500" stop="20261223233000 -0500" channel="ABC.AU">
-    <title>ABC Late News</title>
-    <desc>More news, more often. Wherever you are stay in touch with ABC News. We've got more reporters in more places, connecting communities and covering the stories and issues that matter to you. Presented by Jade Barker.</desc>
+  <programme start="20261230193000 -0500" stop="20261230200000 -0500" channel="BBC Two.GB">
+    <title>Celebrity Mastermind</title>
+    <desc>Famous faces take their place in the black chair in Britain's toughest quiz. Can they cope with Clive Myrie's fiendish questions and become Celebrity Mastermind champion?</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230195500 -0500" stop="20261230200000 -0500" channel="5.GB">
+    <title>5 News at 19:55</title>
+    <desc>National and international news</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="BBC Two.GB">
+    <title>The Secret Genius of Modern Life</title>
+    <desc>Hannah Fry uncovers the secrets behind the miraculous technologies of the modern world, revealing the mind-blowing stories behind their invention.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230203000 -0500" stop="20261230210000 -0500" channel="BBC Two.GB">
+    <title>Christmas University Challenge</title>
+    <desc>Christmas University Challenge is a Christmas-themed quiz for university alumni.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="BBC One.GB">
+    <title>Have I Got News for You</title>
+    <desc>Based on the week's news, Have I Got News for You is fronted by guest hosts and features two regular team captains, Paul Merton and Ian Hislop. Each week the show invites two guests to cast a jaundiced eye over the week's news, resulting in a fast flow of anarchic, spontaneous and hugely entertaining wit and humour. Guests typically represent the world of politics, comedy, show-business and journalism, and are often themselves particularly newsworthy participants. The final touches of Have I Got News for You are put together only hours before recording, allowing guests to comment on the late-breaking news stories of the day.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230223000 -0500" stop="20261231000500 -0500" channel="BBC One.GB">
+    <title>Match of the Day</title>
+    <desc>Highlights and key analysis from all the day's games in the Barclays Premier League.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261224060000 -0500" stop="20261224090000 -0500" channel="ABC.AU">
@@ -1628,6 +1519,21 @@
     <category>TV Show</category>
   </programme>
   <programme start="20261229230000 -0500" stop="20261229233000 -0500" channel="ABC.AU">
+    <title>ABC Late News</title>
+    <desc>More news, more often. Wherever you are stay in touch with ABC News. We've got more reporters in more places, connecting communities and covering the stories and issues that matter to you. Presented by Jade Barker.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230060000 -0500" stop="20261230090000 -0500" channel="ABC.AU">
+    <title>ABC News Breakfast</title>
+    <desc>Be the first to know what's happened overnight. Michael Rowland and Lisa Millar, Paul Kennedy, Georgie Tunny and Nate Byrne bring you breaking news, interviews and all the information you need to get you through the day.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230120000 -0500" stop="20261230130000 -0500" channel="ABC.AU">
+    <title>ABC News at Noon</title>
+    <desc>Ros Childs presents the latest from ABC News, following today's top stories and coverage of events as they unfold. Plus comprehensive analysis and original reporting from ABC reporters around Australia and the world.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230230000 -0500" stop="20261230233000 -0500" channel="ABC.AU">
     <title>ABC Late News</title>
     <desc>More news, more often. Wherever you are stay in touch with ABC News. We've got more reporters in more places, connecting communities and covering the stories and issues that matter to you. Presented by Jade Barker.</desc>
     <category>TV Show</category>
