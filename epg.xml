@@ -4,16 +4,12 @@
     <display-name>ABC</display-name>
     <country>US</country>
   </channel>
-  <channel id="NBC.US">
-    <display-name>NBC</display-name>
-    <country>US</country>
-  </channel>
   <channel id="CBS.US">
     <display-name>CBS</display-name>
     <country>US</country>
   </channel>
-  <channel id="MS NOW.US">
-    <display-name>MS NOW</display-name>
+  <channel id="NBC.US">
+    <display-name>NBC</display-name>
     <country>US</country>
   </channel>
   <channel id="NFL Network.US">
@@ -24,24 +20,12 @@
     <display-name>Syndication</display-name>
     <country>US</country>
   </channel>
-  <channel id="Fox News Channel.US">
-    <display-name>Fox News Channel</display-name>
-    <country>US</country>
-  </channel>
   <channel id="ESPN.US">
     <display-name>ESPN</display-name>
     <country>US</country>
   </channel>
   <channel id="Newsmax.US">
     <display-name>Newsmax</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="CNN.US">
-    <display-name>CNN</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="HBO.US">
-    <display-name>HBO</display-name>
     <country>US</country>
   </channel>
   <channel id="PBS.US">
@@ -52,8 +36,16 @@
     <display-name>STARZ</display-name>
     <country>US</country>
   </channel>
+  <channel id="HBO.US">
+    <display-name>HBO</display-name>
+    <country>US</country>
+  </channel>
   <channel id="Discovery.US">
     <display-name>Discovery</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="CNN.US">
+    <display-name>CNN</display-name>
     <country>US</country>
   </channel>
   <channel id="A&amp;E.US">
@@ -68,6 +60,14 @@
     <display-name>History</display-name>
     <country>US</country>
   </channel>
+  <channel id="Fox News Channel.US">
+    <display-name>Fox News Channel</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="MS NOW.US">
+    <display-name>MS NOW</display-name>
+    <country>US</country>
+  </channel>
   <channel id="The CW.US">
     <display-name>The CW</display-name>
     <country>US</country>
@@ -76,207 +76,46 @@
     <display-name>Bravo</display-name>
     <country>US</country>
   </channel>
+  <channel id="BBC One.GB">
+    <display-name>BBC One</display-name>
+    <country>GB</country>
+  </channel>
   <channel id="5.GB">
     <display-name>5</display-name>
-    <country>GB</country>
-  </channel>
-  <channel id="BBC Two.GB">
-    <display-name>BBC Two</display-name>
-    <country>GB</country>
-  </channel>
-  <channel id="BBC Alba.GB">
-    <display-name>BBC Alba</display-name>
-    <country>GB</country>
-  </channel>
-  <channel id="ITV1.GB">
-    <display-name>ITV1</display-name>
     <country>GB</country>
   </channel>
   <channel id="Channel 4.GB">
     <display-name>Channel 4</display-name>
     <country>GB</country>
   </channel>
-  <channel id="Sky Arts.GB">
-    <display-name>Sky Arts</display-name>
+  <channel id="ITV1.GB">
+    <display-name>ITV1</display-name>
     <country>GB</country>
   </channel>
-  <channel id="BBC One.GB">
-    <display-name>BBC One</display-name>
+  <channel id="BBC Alba.GB">
+    <display-name>BBC Alba</display-name>
+    <country>GB</country>
+  </channel>
+  <channel id="BBC Two.GB">
+    <display-name>BBC Two</display-name>
     <country>GB</country>
   </channel>
   <channel id="National Geographic.GB">
     <display-name>National Geographic</display-name>
     <country>GB</country>
   </channel>
+  <channel id="Sky Arts.GB">
+    <display-name>Sky Arts</display-name>
+    <country>GB</country>
+  </channel>
+  <channel id="CBC.CA">
+    <display-name>CBC</display-name>
+    <country>CA</country>
+  </channel>
   <channel id="ABC.AU">
     <display-name>ABC</display-name>
     <country>AU</country>
   </channel>
-  <programme start="20261223020000 -0500" stop="20261223030000 -0500" channel="ABC.US">
-    <title>ABC World News Now</title>
-    <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224070000 -0500" stop="20261224090000 -0500" channel="ABC.US">
-    <title>Good Morning America</title>
-    <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224070000 -0500" stop="20261224090000 -0500" channel="NBC.US">
-    <title>Today</title>
-    <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224070000 -0500" stop="20261224090000 -0500" channel="CBS.US">
-    <title>CBS Mornings</title>
-    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224070000 -0500" stop="20261224160000 -0500" channel="MS NOW.US">
-    <title>MS NOW Reports</title>
-    <desc>MS NOW Reports (formerly MSNBC) offers a live, breaking news format focusing on top political stories, daily events, and human interest segments, providing in-depth coverage of US/world news, politics, and business with familiar anchors, emphasizing justice, truth, and impact on viewers, all under the new "MS NOW: My Source for News, Opinion, and the World" brand.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224080000 -0500" stop="20261224100000 -0500" channel="NFL Network.US">
-    <title>Good Morning Football</title>
-    <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224090000 -0500" stop="20261224100000 -0500" channel="Syndication.US">
-    <title>The 700 Club</title>
-    <desc>The 700 Club is a talk show featuring guests, news and spiritual stories from a Christian perspective. News stories are often related to Bible passages. Fundamentalist preacher and one-time presidential candidate Pat Robertson hosts this long-running religious show.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224090000 -0500" stop="20261224100000 -0500" channel="NBC.US">
-    <title>Today 3rd Hour</title>
-    <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224090000 -0500" stop="20261224110000 -0500" channel="Fox News Channel.US">
-    <title>America's Newsroom</title>
-    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224100000 -0500" stop="20261224120000 -0500" channel="ESPN.US">
-    <title>First Take</title>
-    <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224100000 -0500" stop="20261224110000 -0500" channel="NBC.US">
-    <title>TODAY with Jenna &amp; Sheinelle</title>
-    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224110000 -0500" stop="20261224120000 -0500" channel="CBS.US">
-    <title>The Price is Right</title>
-    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224123000 -0500" stop="20261224133000 -0500" channel="CBS.US">
-    <title>The Young and the Restless</title>
-    <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224130000 -0500" stop="20261224140000 -0500" channel="ABC.US">
-    <title>GMA3</title>
-    <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224130000 -0500" stop="20261224150000 -0500" channel="Fox News Channel.US">
-    <title>America Reports</title>
-    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224133000 -0500" stop="20261224140000 -0500" channel="CBS.US">
-    <title>The Bold and the Beautiful</title>
-    <desc>They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224140000 -0500" stop="20261224143000 -0500" channel="ESPN.US">
-    <title>Big Day with Peter Schrager</title>
-    <desc>Big Day with Peter Schrager will originate from New York City and cover the biggest stories from across the sports world each day, blending reporting, interviews, unique perspectives and authentic conversations with the athletes, coaches, executives and personalities driving the day's biggest headlines. While fans can expect Schrager's trademark NFL insight and relationships, Big Day is built to celebrate the full sports landscape and the moments everyone will be talking about.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224140000 -0500" stop="20261224160000 -0500" channel="Newsmax.US">
-    <title>American Agenda</title>
-    <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224143000 -0500" stop="20261224173000 -0500" channel="ESPN.US">
-    <title>New Mexico Bowl</title>
-    <desc>The New Mexico Bowl (officially known since 2011 as the Gildan New Mexico Bowl for sponsorship reasons) is an NCAA-sanctioned post-season college footballbowl game that has been played annually since 2006 at University Stadium on the campus of the University of New Mexico in Albuquerque, New Mexico. Since its founding, the bowl has been typically scheduled before Christmas as one of the first of the season. In 2011, clothing manufacturer Gildan became the first title sponsor for the game. Beginning with the 2014 game, the New Mexico Bowl features a team from the Mountain West Conference and a team from Conference USA, provided both conferences have enough bowl eligible teams. If one or both conferences does not, the bowl selection committee chooses an at-large team from another conference. In August of 2013, it was announced that Conference USA had signed an agreement to send a regional team to participate in the game for six seasons beginning in 2014 replacing the Pacific-12 Conference. From 2006 to 2010, a team from the Mountain West played a team from the Western Athletic Conference.ESPN, whose ESPN Regional Television division (also known as ESPN Plus) supervises the bowl activities as one of the 11 bowl games they run, is the television home for the game. The game is the only annually nationally televised sporting event in the state of New Mexico. The 2006 contest was the first bowl game played in New Mexico, seeing the San Jose State Spartans defeat the New Mexico Lobos 20–12. The 2012 game was the highest-scoring and closest New Mexico Bowl of all-time and ended with two Arizona touchdowns in the final 42 seconds of play. The New Mexico Bowl trophy is a 20-inch piece of Zia Pueblo pottery, painted with Pueblo symbols, the New Mexico Bowl logo, football players, and the logos of the competing teams. The Zia symbol, a Zia Pueblo symbol that is used in the state flag, is incorporated into the bowl game logo. The most valuable player trophies are crafted from traditional leather shields.The New Mexico Bowl stays active in the offseason among the nation and the local community. The bowl co-sponsors the Presbyterian Ear Institutes' Run To Break The Silence, a 5K, 10K and 20K fun run at Sandia Resort and Casino. They also team with NCAA Football to put on a free clinic for area youth coached by both New Mexico and New Mexico State coaches.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224160000 -0500" stop="20261224170000 -0500" channel="CNN.US">
-    <title>The Arena with Kasie Hunt</title>
-    <desc>Kasie Hunt brings key players into the arena for sharp analysis and panel discussion on the latest news in politics and culture.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224160000 -0500" stop="20261224180000 -0500" channel="MS NOW.US">
-    <title>Deadline: White House</title>
-    <desc>Hosted by Nicolle Wallace, this program provides in-depth reporting and dynamic discussions on the political stories driving the news cycle. Nicolle Wallace brings viewers the latest political developments of the day, in addition to interviews with leading newsmakers and influential politicians. Drawing on her years of experience as communications chief for President George W. Bush and senior advisor for the McCain-Palin campaign, Wallace provides political insight and clarity on where key decision-makers stand on complex issues.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224180000 -0500" stop="20261224190000 -0500" channel="MS NOW.US">
-    <title>The Beat with Ari Melber</title>
-    <desc>The Beat with Ari Melber delivers the biggest political and news stories of the day, with interviews and original reporting from around the nation. An Emmy-winning journalist, attorney and former Senate staffer, Melber cuts through the spin and the noise to tell you what's really happening. Real news, every night.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224183000 -0500" stop="20261224190000 -0500" channel="NBC.US">
-    <title>NBC Nightly News</title>
-    <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224183000 -0500" stop="20261224190000 -0500" channel="CBS.US">
-    <title>CBS Evening News</title>
-    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224183000 -0500" stop="20261224190000 -0500" channel="ABC.US">
-    <title>ABC World News Tonight with David Muir</title>
-    <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224190000 -0500" stop="20261224220000 -0500" channel="ESPN.US">
-    <title>Hawaiʻi Bowl</title>
-    <desc>The Hawaiʻi Bowl is a post-season National Collegiate Athletic Association Football Bowl Subdivision college football bowl game that has been played annually at Aloha Stadium in Honolulu, Hawaii since 2002. Typically played on either Christmas Day or Christmas Eve, the game matches teams from either Conference USA or the Pac-12 and a team from the Mountain West Conference. As part of the bowl charter, a "Hawaiʻi guarantee" allows the University of Hawaiʻi an automatic bid to the bowl provided it is bowl eligible and does not receive a bid to a bowl in the College Football Playoff, which goes to the highest ranking school among the members of the Mountain West, Sun Belt, Mid-American, and American Athletic Conferences and Conference USA. If Hawaiʻi is not eligible then another Mountain West team receives the bid. This continues a tradition started when Hawaiʻi was a member of the Western Athletic Conference. The bowl is one of 11 post-season contests run by ESPN Regional Television ("ESPN Plus"), a subsidiary of ESPN, which has carried the game since its outset.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261224220000 -0500" channel="Syndication.US">
-    <title>Ring of Honor Wrestling</title>
-    <desc>Hard-hitting pro-wrestling action from the stars of ROH.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261224210000 -0500" channel="MS NOW.US">
-    <title>All In with Chris Hayes</title>
-    <desc>On All In with Chris Hayes, Chris Hayes delivers impactful stories that don't always make the front page. Drawing from his background as a reporter, Hayes goes on the road to uncover the truth by knocking on doors, digging deeper and speaking with people representing all points of view.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224210000 -0500" stop="20261224220000 -0500" channel="HBO.US">
-    <title>My Favorite Murder</title>
-    <desc>My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224210000 -0500" stop="20261224220000 -0500" channel="MS NOW.US">
-    <title>The Briefing with Jen Psaki</title>
-    <desc>Based in Washington, D.C., The Briefing with Jen Psaki will pull from Psaki's decades-long experiences on campaign buses, in the Oval Office, at the State Department, and in the briefing room to dissect the most important stories of the day. Every day the show will aim to help viewers better understand the happenings in Washington and around the country, how it impacts their communities, and what leaders are doing to stand up for the people they represent.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224220000 -0500" stop="20261224230000 -0500" channel="MS NOW.US">
-    <title>The Last Word with Lawrence O'Donnell</title>
-    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224230000 -0500" stop="20261225000000 -0500" channel="PBS.US">
-    <title>Amanpour &amp; Co.</title>
-    <desc>Featuring conversations with global leaders and decision makers on the issues affecting the world today, Amanpour and Company adds to the long tradition of public affairs programming that has been a hallmark of public media for decades.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20261224230000 -0500" stop="20261225000000 -0500" channel="MS NOW.US">
-    <title>The 11th Hour with Ali Velshi</title>
-    <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
-    <category>TV Show</category>
-  </programme>
   <programme start="20261224020000 -0500" stop="20261224030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
@@ -1082,99 +921,134 @@
     <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224124500 -0500" stop="20261224125000 -0500" channel="5.GB">
-    <title>5 News at Lunchtime</title>
-    <desc>The latest national and international news, sport and weather.</desc>
+  <programme start="20261230020000 -0500" stop="20261230030000 -0500" channel="ABC.US">
+    <title>ABC World News Now</title>
+    <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224174500 -0500" stop="20261224190000 -0500" channel="BBC Two.GB">
-    <title>Carols from King's</title>
-    <desc>A celebration of Christmas with the annual televised service from the Chapel of King's College, Cambridge.</desc>
+  <programme start="20261231070000 -0500" stop="20261231090000 -0500" channel="ABC.US">
+    <title>Good Morning America</title>
+    <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224185500 -0500" stop="20261224190000 -0500" channel="5.GB">
-    <title>5 News at 18.55</title>
-    <desc>National and international news.</desc>
+  <programme start="20261231070000 -0500" stop="20261231090000 -0500" channel="NBC.US">
+    <title>Today</title>
+    <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224185500 -0500" stop="20261224190000 -0500" channel="BBC Alba.GB">
-    <title>An Là</title>
-    <desc>National, international and local news from the BBC Alba team.</desc>
+  <programme start="20261231070000 -0500" stop="20261231090000 -0500" channel="CBS.US">
+    <title>CBS Mornings</title>
+    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224190000 -0500" stop="20261224193000 -0500" channel="BBC Two.GB">
-    <title>Festive House of Games</title>
-    <desc>A group of famous faces test their general knowledge in festive, trivia-based games.</desc>
+  <programme start="20261231080000 -0500" stop="20261231100000 -0500" channel="NFL Network.US">
+    <title>Good Morning Football</title>
+    <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224192500 -0500" stop="20261224203000 -0500" channel="ITV1.GB">
-    <title>Royal Carols: Together at Christmas</title>
-    <desc>HRH The Princess of Wales hosts a special Christmas carol service at Westminster Abbey.</desc>
+  <programme start="20261231090000 -0500" stop="20261231100000 -0500" channel="Syndication.US">
+    <title>The 700 Club</title>
+    <desc>The 700 Club is a talk show featuring guests, news and spiritual stories from a Christian perspective. News stories are often related to Bible passages. Fundamentalist preacher and one-time presidential candidate Pat Robertson hosts this long-running religious show.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224193000 -0500" stop="20261224200000 -0500" channel="BBC Two.GB">
-    <title>Celebrity Mastermind</title>
-    <desc>Famous faces take their place in the black chair in Britain's toughest quiz. Can they cope with Clive Myrie's fiendish questions and become Celebrity Mastermind champion?</desc>
+  <programme start="20261231090000 -0500" stop="20261231100000 -0500" channel="NBC.US">
+    <title>Today 3rd Hour</title>
+    <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224194500 -0500" stop="20261224210000 -0500" channel="Channel 4.GB">
-    <title>The Great Pottery Throw Down</title>
-    <desc>Britain's best home potters compete to become champion of the wheel in Stoke-on-Trent, the home of pottery. Let the battle of clay commence!</desc>
+  <programme start="20261231090000 -0500" stop="20261231110000 -0500" channel="Fox News Channel.US">
+    <title>America's Newsroom</title>
+    <desc>Watch 'America's Newsroom' on Fox News Channel - follow Bill Hemmer and Dana Perino Weekdays 9 a.m. - 11 a.m. ET as they bring you the news that matters to you.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224195500 -0500" stop="20261224200000 -0500" channel="5.GB">
-    <title>5 News at 19:55</title>
-    <desc>National and international news</desc>
+  <programme start="20261231100000 -0500" stop="20261231120000 -0500" channel="ESPN.US">
+    <title>First Take</title>
+    <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224200000 -0500" stop="20261224210000 -0500" channel="Sky Arts.GB">
-    <title>Classic Movies: Iconic Scenes</title>
-    <desc>Ian Nathan examines some of the most memorable scenes in the history of cinema.</desc>
+  <programme start="20261231100000 -0500" stop="20261231110000 -0500" channel="NBC.US">
+    <title>TODAY with Jenna &amp; Sheinelle</title>
+    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224200000 -0500" stop="20261224203000 -0500" channel="BBC Two.GB">
-    <title>Only Connect Specials</title>
-    <desc>Victoria Coren Mitchell returns to host some special episodes of Only Connect.</desc>
+  <programme start="20261231110000 -0500" stop="20261231120000 -0500" channel="CBS.US">
+    <title>The Price is Right</title>
+    <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224200000 -0500" stop="20261224210000 -0500" channel="BBC One.GB">
-    <title>Celebrity MasterChef Christmas Cook-Off</title>
-    <desc>Some famous faces return to the kitchen for this year's festive specials.</desc>
+  <programme start="20261231120000 -0500" stop="20261231153000 -0500" channel="ESPN.US">
+    <title>ReliaQuest Bowl</title>
+    <desc>The Outback Bowl is an annual New Year's Day college football bowl game played at Raymond James Stadium in Tampa, Florida. The event was originally called the Hall of Fame Bowl from 1986 to 1994 until being renamed in 1995 for its new title sponsor, Outback Steakhouse. It is organized by the Tampa Bay Bowl Association under Jim McVay, who has been the president/CEO since 1988. The Outback Bowl is not Tampa's first bowl game, as the Cigar Bowl was played at old Phillips Field near downtown from 1947–1954. However, the earlier event matched small college teams, so the Outback Bowl was the first major bowl game to be played in the area. (A notable participant in the 1950 Cigar Bowl was Florida State, but the FSU football program had just begun at the time and they were not yet considered a major college team.)The Hall of Fame Classic was held at Legion Field in Birmingham, Alabama from 1977–1985. In the spring of 1986, the National Football Foundation and College Football Hall of Fame decided to discontinue their association with the bowl and realign with a new bowl game to be played in Tampa Stadium which would inherit the Hall of Fame Bowl name. The bowl did not have agreements to bring in teams from particular conferences in its early years but often matched a school from either the Southeastern Conference or the Atlantic Coast Conference against a team from another region. In 1999, the Outback Bowl was moved from Tampa Stadium into newly built Raymond James Stadium next door.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224200000 -0500" stop="20261224210000 -0500" channel="5.GB">
-    <title>All Creatures Great and Small</title>
-    <desc>All Creatures Great and Small chronicles the adventures of a young country veterinarian.</desc>
+  <programme start="20261231130000 -0500" stop="20261231140000 -0500" channel="ABC.US">
+    <title>GMA3</title>
+    <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224203000 -0500" stop="20261224210000 -0500" channel="BBC Two.GB">
-    <title>Christmas University Challenge</title>
-    <desc>Christmas University Challenge is a Christmas-themed quiz for university alumni.</desc>
+  <programme start="20261231130000 -0500" stop="20261231150000 -0500" channel="Fox News Channel.US">
+    <title>America Reports</title>
+    <desc>A look at the latest news and headlines with Sandra Smith and John Roberts</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224210000 -0500" stop="20261224221500 -0500" channel="5.GB">
-    <title>All Creatures Great and Small</title>
-    <desc>All Creatures Great and Small chronicles the adventures of a young country veterinarian.</desc>
+  <programme start="20261231140000 -0500" stop="20261231180000 -0500" channel="CBS.US">
+    <title>Sun Bowl</title>
+    <desc>The Sun Bowl is an annual U.S. college football bowl game that is usually played at the end of December in El Paso, Texas. The Sun Bowl, along with the Sugar Bowl and the Orange Bowl, are the second-oldest bowl games in the country, behind the Rose Bowl (first played 1902, played annually since 1916). In most of its early history, the game pitted the champion of the Border Conference against an at-large opponent. Games are now played at Sun Bowl Stadium on the campus of the University of Texas at El Paso. The first three were played at El Paso High School stadium (1935–1937), then switched to Kidd Field until the present stadium was ready in 1963. For its first 24 years of existence, the game was played on January 1 (New Year's Day) or January 2; since then, with the exception of a January 2 game in 1977, the game has been played in December, with the 25 of the last 27 games played on or near December 31.The game's current full title is the "Hyundai Sun Bowl", which became the name after Hyundai Motor Company's American subsidiary bought naming rights to the bowl from Helen of Troy Limited on June 24, 2010. Hyundai becomes the fourth title sponsor of the Sun Bowl, after Helen of Troy (through its Vitalis and Brut brands),Norwest Corporation/Wells Fargo, and John Hancock Insurance; the bowl was known as the John Hancock Bowl for the last five years of the firm's contract with the bowl. Hyundai signed a four-year contract with the Sun Bowl committee, which runs through the 2013 game. Since 2014, the Sun Bowl Football Selection Committee has shared the third through sixth selections from the ACC with the Belk Bowl, the Pinstripe Bowl and either theTaxslayer Bowl or the Music City Bowl. The Orange Bowl has the conference champion or the first selection, followed by the Russell Athletic Bowl.On the Pac-12 side, the Sun Bowl will have the fourth selection following the newly formed College Football Playoff. The 1992 game was the final head-coaching appearance of College Football Hall of Famer (and future AFCA Executive Director) Grant Teaff of Baylor. Teaff's Bears won over Arizona. The 1940 Sun Bowl set the record for fewest points scored, when the Arizona State Teachers College at Tempe Bulldogs played the Catholic University Cardinals to a 0–0 tie. It is the only scoreless tie in Sun Bowl History.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224210000 -0500" stop="20261224213000 -0500" channel="BBC One.GB">
-    <title>Would I Lie to You?</title>
-    <desc>A comedic panel show featuring team captains Lee Mack and David Mitchell plus two guests per side, hosted by Rob Brydon (formerly Angus Deayton). Each person must reveal embarrassing facts and outrageous lies during a series of different rounds including "Ring of Truth", "This is My..." and "Quickfire Lies". It is up to the opposing team to tell tall tales from fantastic facts.</desc>
+  <programme start="20261231140000 -0500" stop="20261231160000 -0500" channel="Newsmax.US">
+    <title>American Agenda</title>
+    <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224210000 -0500" stop="20261224220000 -0500" channel="Channel 4.GB">
-    <title>8 Out of 10 Cats Does Countdown</title>
-    <desc>Jimmy Carr hosts as Sean Lock and Jon Richardson play the words and numbers game.</desc>
+  <programme start="20261231154500 -0500" stop="20261231184500 -0500" channel="ESPN.US">
+    <title>Las Vegas Bowl</title>
+    <desc>The Las Vegas Bowl is an NCAA-sanctioned Division I-A post-season college football bowl game that has been played annually at 40,000-seat Sam Boyd Stadium in Las Vegas, Nevada, U.S. since 1992. Since its inception the game has been played in December. The bowl is owned by ESPN Events. As the Las Vegas Bowl was initially the replacement for the California Bowl, it inherited that bowl's tie-ins with the champions of the Big West Conference and the Mid-American Conference. These remained intact until 1996, after which the Big West's champion earned a berth in the Humanitarian Bowl while the MAC's champion was given a berth in the Motor City Bowl. 1997 and 1998 saw a team from the Western Athletic Conference face an at-large team, and the Mountain West Conference took over for the WAC for the 1999 and 2000 games. Since 2001, the Mountain West and Pacific-12 Conferences (originally known as the Pacific-10 Conference) have matched up in Las Vegas.From 2001 until 2005, the second place team in the Mountain West was chosen to face the Pac-12. Beginning in 2006, after its contract with the Liberty Bowl expired, the Mountain West agreed to send its champion to the Las Vegas Bowl to face the Pac-12's 5th or 6th place team. From 2006 until 2013, the Mountain West would send a secondary team if the champion qualified for the Bowl Championship Series or, as per the rules of the Hawai'i Bowl, was Hawai'i. The 2016 game will pit the Pac-12's #6 team against the winner of the Mountain West Conference Football Championship Game, provided that the winner of the game does not automatically qualify for one of the College Football Playoff's six bowls as the highest-ranking member of the "Group of Five" (champions of the Mountain West, Sun Belt, American, or Mid-American Conferences, as well as the Conference USA champion comprise this group).The game is officially known as Royal Purple Las Vegas Bowl, since Royal Purple was announced as title sponsor on September 25, 2013 as part of a new three-year agreement.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224220000 -0500" stop="20261224230500 -0500" channel="Channel 4.GB">
-    <title>The Last Leg</title>
-    <desc>Adam Hills and co-hosts Josh Widdicombe and Alex Brooker provide some offbeat commentary on the significant moments of the past seven days.</desc>
+  <programme start="20261231193000 -0500" stop="20261231230000 -0500" channel="ESPN.US">
+    <title>Texas Bowl</title>
+    <desc>The Texas Bowl (officially known as the AdvoCare V100 Texas Bowl for sponsorship reasons, and formerly known as the Meineke Car Care Bowl of Texas) is a post-season NCAA-sanctioned Division I FBS college football bowl game that was held for the first time in 2006 in Houston, Texas. The bowl replaced the now-defunct Houston Bowl, which was played annually from 2000 to 2005. The first bowl game in Houston was the Bluebonnet Bowl, played from 1959 through 1987.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224235000 -0500" stop="20261225010500 -0500" channel="BBC One.GB">
-    <title>Midnight Mass</title>
-    <desc>Live coverage of midnight mass attended by various dignitries from the church airs every Christmas Eve on the BBC.</desc>
+  <programme start="20261231200000 -0500" stop="20270101003000 -0500" channel="CNN.US">
+    <title>New Year's Eve Live with Anderson Cooper and Andy Cohen</title>
+    <desc>New Year's Eve Live with Anderson Cooper and Andy Cohen is an annual program broadcast on CNN. It originates live from Times Square in New York City. It covers the traditional ball drop live, but also reports on other New Year's Eve celebrations across the country and around the world. It is a competing program to similar shows such as New Year's Rockin' Eve, All American New Year and New Year's Eve with Carson Daly in the United States. Overseas, the program is simulcast on CNN International and available around the world. The program has drawn controversy and attention, largely with respect to Kathy Griffin's antics, comments, and double entendres.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231200000 -0500" stop="20261231220000 -0500" channel="ABC.US">
+    <title>Dick Clark's New Year's Rockin' Eve with Ryan Seacrest</title>
+    <desc>Dick Clark's New Year's Rockin' Eve with Ryan Seacrest  is an annual television special that airs every New Year's Eve on ABC. The special broadcasts from New York City's Times Square, and prominently features coverage of its annual ball drop event, along with live and pre-recorded musical performances by popular musicians from Times Square and Hollywood, respectively. Its creator and namesake was the entertainer Dick Clark, who conceived New Year's Rockin' Eve as a younger-skewing competitor to Guy Lombardo's popular and long-running New Year's Eve big band broadcasts on CBS. The first two editions, which were hosted by Three Dog Night and George Carlin, respectively, and featured Dick Clark assuming the role of Times Square reporter, were broadcast by NBC for 1973 and 1974, respectively. In 1974-75, the program moved to its current home of ABC, and Clark assumed the role of host.Following the death of Guy Lombardo and the decline of the Royal Canadians' special, New Year's Rockin' Eve grew in popularity, and became ingrained in pop culture—even prompting Clark himself to make appearances on other programs in parody of his role. To this day, New Year's Rockin' Eve has remained the highest-rated New Year's Eve special broadcast by the United States' major television networks; its 2012 edition peaked at 22.6 million home viewers—not including viewers watching from public locations which are not measured by Nielsen.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231200000 -0500" stop="20261231220000 -0500" channel="CBS.US">
+    <title>New Year's Eve Live: Nashville's Big Bash</title>
+    <desc>Originating from downtown Nashville across multiple locations, the star-studded special will be packed with high-energy performances celebrating the excitement and anticipation of a new year.Music City has built an outstanding reputation for throwing the most musical New Year's celebration and country's biggest party. The five-hour celebration features nearly 50 performances from locations across the city, including the mainstage in Nashville's Bicentennial Capitol Mall State Park. The broadcast will cross multiple time zones, with the traditional countdown at midnight ET, culminating with the renowned Nashville Music Note Drop and fireworks at midnight CT.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231200000 -0500" stop="20261231220000 -0500" channel="Syndication.US">
+    <title>Ring of Honor Wrestling</title>
+    <desc>Hard-hitting pro-wrestling action from the stars of ROH.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231223000 -0500" stop="20261231233000 -0500" channel="ABC.US">
+    <title>Dick Clark's New Year's Rockin' Eve with Ryan Seacrest</title>
+    <desc>Dick Clark's New Year's Rockin' Eve with Ryan Seacrest  is an annual television special that airs every New Year's Eve on ABC. The special broadcasts from New York City's Times Square, and prominently features coverage of its annual ball drop event, along with live and pre-recorded musical performances by popular musicians from Times Square and Hollywood, respectively. Its creator and namesake was the entertainer Dick Clark, who conceived New Year's Rockin' Eve as a younger-skewing competitor to Guy Lombardo's popular and long-running New Year's Eve big band broadcasts on CBS. The first two editions, which were hosted by Three Dog Night and George Carlin, respectively, and featured Dick Clark assuming the role of Times Square reporter, were broadcast by NBC for 1973 and 1974, respectively. In 1974-75, the program moved to its current home of ABC, and Clark assumed the role of host.Following the death of Guy Lombardo and the decline of the Royal Canadians' special, New Year's Rockin' Eve grew in popularity, and became ingrained in pop culture—even prompting Clark himself to make appearances on other programs in parody of his role. To this day, New Year's Rockin' Eve has remained the highest-rated New Year's Eve special broadcast by the United States' major television networks; its 2012 edition peaked at 22.6 million home viewers—not including viewers watching from public locations which are not measured by Nielsen.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231223000 -0500" stop="20270101010500 -0500" channel="CBS.US">
+    <title>New Year's Eve Live: Nashville's Big Bash</title>
+    <desc>Originating from downtown Nashville across multiple locations, the star-studded special will be packed with high-energy performances celebrating the excitement and anticipation of a new year.Music City has built an outstanding reputation for throwing the most musical New Year's celebration and country's biggest party. The five-hour celebration features nearly 50 performances from locations across the city, including the mainstage in Nashville's Bicentennial Capitol Mall State Park. The broadcast will cross multiple time zones, with the traditional countdown at midnight ET, culminating with the renowned Nashville Music Note Drop and fireworks at midnight CT.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231223000 -0500" stop="20270101003000 -0500" channel="NBC.US">
+    <title>A Toast to...</title>
+    <desc>A Toast to... is a new NBC annual celebration of the past year that began airing in 2014. Kathie Lee Gifford and Hoda Kotb are kicking off the New Year's Eve celebration with "A Toast to 2016!" - the ultimate year-end look at the buzziest stories and events over the last twelve months. An all-star cast of celebrities recount the most talked about moments and mishaps that made for an unforgettable year.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231233000 -0500" stop="20270101003000 -0500" channel="ABC.US">
+    <title>Dick Clark's New Year's Rockin' Eve with Ryan Seacrest</title>
+    <desc>Dick Clark's New Year's Rockin' Eve with Ryan Seacrest  is an annual television special that airs every New Year's Eve on ABC. The special broadcasts from New York City's Times Square, and prominently features coverage of its annual ball drop event, along with live and pre-recorded musical performances by popular musicians from Times Square and Hollywood, respectively. Its creator and namesake was the entertainer Dick Clark, who conceived New Year's Rockin' Eve as a younger-skewing competitor to Guy Lombardo's popular and long-running New Year's Eve big band broadcasts on CBS. The first two editions, which were hosted by Three Dog Night and George Carlin, respectively, and featured Dick Clark assuming the role of Times Square reporter, were broadcast by NBC for 1973 and 1974, respectively. In 1974-75, the program moved to its current home of ABC, and Clark assumed the role of host.Following the death of Guy Lombardo and the decline of the Royal Canadians' special, New Year's Rockin' Eve grew in popularity, and became ingrained in pop culture—even prompting Clark himself to make appearances on other programs in parody of his role. To this day, New Year's Rockin' Eve has remained the highest-rated New Year's Eve special broadcast by the United States' major television networks; its 2012 edition peaked at 22.6 million home viewers—not including viewers watching from public locations which are not measured by Nielsen.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261225101500 -0500" stop="20261225111500 -0500" channel="BBC One.GB">
@@ -1512,19 +1386,74 @@
     <desc>Highlights and key analysis from all the day's games in the Barclays Premier League.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224060000 -0500" stop="20261224090000 -0500" channel="ABC.AU">
-    <title>ABC News Breakfast</title>
-    <desc>Be the first to know what's happened overnight. Michael Rowland and Lisa Millar, Paul Kennedy, Georgie Tunny and Nate Byrne bring you breaking news, interviews and all the information you need to get you through the day.</desc>
+  <programme start="20261231124500 -0500" stop="20261231125000 -0500" channel="5.GB">
+    <title>5 News at Lunchtime</title>
+    <desc>The latest national and international news, sport and weather.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224120000 -0500" stop="20261224130000 -0500" channel="ABC.AU">
-    <title>ABC News at Noon</title>
-    <desc>Ros Childs presents the latest from ABC News, following today's top stories and coverage of events as they unfold. Plus comprehensive analysis and original reporting from ABC reporters around Australia and the world.</desc>
+  <programme start="20261231180000 -0500" stop="20261231190000 -0500" channel="BBC Two.GB">
+    <title>Top of the Pops</title>
+    <desc>Top of the Pops is a British music chart television programme, made by the BBC and originally broadcast weekly between 1 January 1964 and 30 July 2006. It was traditionally shown every Thursday evening on BBC1, except for a short period on Fridays in late 1974, before being again moved to Fridays in 1996, and then to Sundays on BBC Two in 2005. Each weekly programme consisted of performances from some of that week's best-selling popular music artists, with a rundown of that week's singles chart. Additionally, there was a special edition of the programme on Christmas Day (and usually, until 1984, a second such edition a few days after Christmas), featuring some of the best-selling singles of the year.</desc>
     <category>TV Show</category>
   </programme>
-  <programme start="20261224230000 -0500" stop="20261224233000 -0500" channel="ABC.AU">
-    <title>ABC Late News</title>
-    <desc>More news, more often. Wherever you are stay in touch with ABC News. We've got more reporters in more places, connecting communities and covering the stories and issues that matter to you. Presented by Jade Barker.</desc>
+  <programme start="20261231185500 -0500" stop="20261231190000 -0500" channel="5.GB">
+    <title>5 News at 18.55</title>
+    <desc>National and international news.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231185500 -0500" stop="20261231190000 -0500" channel="BBC Alba.GB">
+    <title>An Là</title>
+    <desc>National, international and local news from the BBC Alba team.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231190000 -0500" stop="20261231193000 -0500" channel="BBC Two.GB">
+    <title>Festive House of Games</title>
+    <desc>A group of famous faces test their general knowledge in festive, trivia-based games.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231193000 -0500" stop="20261231200000 -0500" channel="BBC Two.GB">
+    <title>Celebrity Mastermind</title>
+    <desc>Famous faces take their place in the black chair in Britain's toughest quiz. Can they cope with Clive Myrie's fiendish questions and become Celebrity Mastermind champion?</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231195500 -0500" stop="20261231200000 -0500" channel="5.GB">
+    <title>5 News at 19:55</title>
+    <desc>National and international news</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231200000 -0500" stop="20261231210000 -0500" channel="Sky Arts.GB">
+    <title>Classic Movies: Iconic Scenes</title>
+    <desc>Ian Nathan examines some of the most memorable scenes in the history of cinema.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231203000 -0500" stop="20261231210000 -0500" channel="BBC Two.GB">
+    <title>Christmas University Challenge</title>
+    <desc>Christmas University Challenge is a Christmas-themed quiz for university alumni.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231210000 -0500" stop="20261231230000 -0500" channel="Channel 4.GB">
+    <title>The Last Leg</title>
+    <desc>Adam Hills and co-hosts Josh Widdicombe and Alex Brooker provide some offbeat commentary on the significant moments of the past seven days.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231223000 -0500" stop="20261231233000 -0500" channel="BBC One.GB">
+    <title>The Graham Norton Show</title>
+    <desc>Chat show featuring celebrities, music and fabulous weirdness from the British public.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231233000 -0500" stop="20270101000000 -0500" channel="BBC One.GB">
+    <title>The Big NYE Party with Steps &amp; Blue</title>
+    <desc>It's a Step-tacular Blue Year's Eve! Get ready to sing and dance into 2027 with the ultimate pop party.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231000000 -0500" stop="20261231001500 -0500" channel="BBC One.GB">
+    <title>Happy New Year Live!</title>
+    <desc>Live coverage of London's New Year's Eve fireworks from the Thames Embankment as Big Ben strikes midnight.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231200000 -0500" stop="20261231203000 -0500" channel="CBC.CA">
+    <title>22 Minutes</title>
+    <desc>This skit-filled Canadian comedy show pokes fun at the Canadian government and other national happenings.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261225060000 -0500" stop="20261225090000 -0500" channel="ABC.AU">
@@ -1585,6 +1514,41 @@
   <programme start="20261230230000 -0500" stop="20261230233000 -0500" channel="ABC.AU">
     <title>ABC Late News</title>
     <desc>More news, more often. Wherever you are stay in touch with ABC News. We've got more reporters in more places, connecting communities and covering the stories and issues that matter to you. Presented by Jade Barker.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231060000 -0500" stop="20261231090000 -0500" channel="ABC.AU">
+    <title>ABC News Breakfast</title>
+    <desc>Be the first to know what's happened overnight. Michael Rowland and Lisa Millar, Paul Kennedy, Georgie Tunny and Nate Byrne bring you breaking news, interviews and all the information you need to get you through the day.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231120000 -0500" stop="20261231130000 -0500" channel="ABC.AU">
+    <title>ABC News at Noon</title>
+    <desc>Ros Childs presents the latest from ABC News, following today's top stories and coverage of events as they unfold. Plus comprehensive analysis and original reporting from ABC reporters around Australia and the world.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231204500 -0500" stop="20261231210000 -0500" channel="ABC.AU">
+    <title>Sydney's New Year's Eve</title>
+    <desc />
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231210000 -0500" stop="20261231211000 -0500" channel="ABC.AU">
+    <title>Sydney's New Year's Eve</title>
+    <desc />
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231211000 -0500" stop="20270101001000 -0500" channel="ABC.AU">
+    <title>Sydney's New Year's Eve</title>
+    <desc />
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231230000 -0500" stop="20261231233000 -0500" channel="ABC.AU">
+    <title>ABC Late News</title>
+    <desc>More news, more often. Wherever you are stay in touch with ABC News. We've got more reporters in more places, connecting communities and covering the stories and issues that matter to you. Presented by Jade Barker.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261231235500 -0500" stop="20270101000000 -0500" channel="ABC.AU">
+    <title>Sydney's New Year's Eve</title>
+    <desc />
     <category>TV Show</category>
   </programme>
 </tv>
