@@ -16,6 +16,10 @@
     <display-name>NBC</display-name>
     <country>US</country>
   </channel>
+  <channel id="MS NOW.US">
+    <display-name>MS NOW</display-name>
+    <country>US</country>
+  </channel>
   <channel id="PBS.US">
     <display-name>PBS</display-name>
     <country>US</country>
@@ -54,10 +58,6 @@
   </channel>
   <channel id="Newsmax.US">
     <display-name>Newsmax</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="MS NOW.US">
-    <display-name>MS NOW</display-name>
     <country>US</country>
   </channel>
   <channel id="The CW.US">
@@ -141,6 +141,16 @@
     <desc>Interviews, stories and reviews intended to inform, entertain, inspire and set the day's agenda.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261226080000 -0500" stop="20261226100000 -0500" channel="MS NOW.US">
+    <title>The Weekend</title>
+    <desc>Fresh analysis of the week's biggest events and a rotating crew of major D.C. newsmakers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261226100000 -0500" stop="20261226130000 -0500" channel="MS NOW.US">
+    <title>Connect with Jacob Soboroff</title>
+    <desc>Connect with Jacob Soboroff will be the network's first Los Angeles-based program. Built around the connection Soboroff has forged with the MS NOW audience for more than a decade, Connect will bring viewers closer to the stories shaping the country. Connect will also bring Soboroff's storied reporting from the ground in Los Angeles and beyond to help connect the dots between what's happening in local communities throughout the country and larger national conversations driving politics, culture, and daily life.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261226110000 -0500" stop="20261226113000 -0500" channel="PBS.US">
     <title>Milk Street Television</title>
     <desc>The world of home cooking is undergoing a revolution with new tastes, flavors, techniques and influences. Christopher Kimball's Milk Street Television wants to change how Americans cook by bringing home a fresher, bolder, simpler way of preparing food. Chris and his test cooks search the world over looking for the best recipes, and finding home cooks who can teach better ways to prepare a meal at home. Chris also shares tips and techniques designed to make home cooking easier, like how to make foolproof egg whites and how to season a carbon steel pan. Back in the kitchen, Chris transforms what the Milk Street Television crew has learned into practical, simple recipes for home cooks everywhere.</desc>
@@ -196,6 +206,11 @@
     <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261226183000 -0500" stop="20261226190000 -0500" channel="CBS.US">
+    <title>CBS Weekend News</title>
+    <desc>CBS Weekend News offers the latest headlines, original reporting and in-depth pieces that add context and perspective to the world's events.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261226193000 -0500" stop="20261226230000 -0500" channel="ABC.US">
     <title>Cactus Bowl</title>
     <desc>The Cactus Bowl, officially the Motel 6 Cactus Bowl for sponsorship purposes, is an NCAA Football Bowl Subdivision college football bowl game that has been played in the state of Arizona since 1989. Originally played in Tucson at Arizona Stadium as the Copper Bowl, the game moved to Chase Field in Phoenix in 2000 and then to Sun Devil Stadium in Tempe in 2006. For the 2015, 2016, and 2017 seasons, the Cactus Bowl is being played in Phoenix while Sun Devil Stadium undergoes renovations. During this time, the game will be one of four bowl games that are played in baseball-specific stadiums; the Miami Beach Bowl, played at Marlins Park, the St. Petersburg Bowl, played at Tropicana Field, and the Pinstripe Bowl, played at Yankee Stadium, are the others.</desc>
@@ -209,6 +224,11 @@
   <programme start="20261227070000 -0500" stop="20261227080000 -0500" channel="ABC.US">
     <title>Good Morning America: Weekend Edition</title>
     <desc>GMA Weekend expanded to seven days a week in September 2004, providing up-to-the-minute news, weather and topical features from the familiar set of the weekday program located at the crossroads of the world, Times Square. The show's increased focus on lifestyle, leisure and family-oriented topics are suited for the relaxed pace of the weekend, attracting engaged and loyal GMA viewers as they start their days.Co-anchors Dan Harris and Paula Faris bring great energy and vitality to the morning show. In his 11 years at ABC News, Dan has traveled the globe, reporting from Haiti, Pakistan, Afghanistan, Iraq, Ground Zero, South Korea, Israel and the West Bank. His interests range from international affairs and politics to technology and indie music. Former anchor of ABC's World News Now and America This Morning, Paula delivered unforgettable and colorful accounts from the World Cup. Her popular Real Money reports have shown American families how to save thousands of dollars. As the audience on the weekend continues to grow, GMA is now the #1 morning newscast on Saturdays and regularly beats NBC's Today on Sunday mornings.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261227070000 -0500" stop="20261227100000 -0500" channel="MS NOW.US">
+    <title>The Weekend</title>
+    <desc>Fresh analysis of the week's biggest events and a rotating crew of major D.C. newsmakers.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261227080000 -0500" stop="20261227090000 -0500" channel="NBC.US">
@@ -461,6 +481,11 @@
     <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261228183000 -0500" stop="20261228190000 -0500" channel="CBS.US">
+    <title>CBS Evening News</title>
+    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261228200000 -0500" stop="20261228210000 -0500" channel="Bravo.US">
     <title>Below Deck</title>
     <desc>The upstairs and downstairs worlds collide when this young and single crew of "yachties" live, love and work together on board a luxurious mega yacht while tending to the ever-changing needs of their wealthy, demanding charter guests on Below Deck.</desc>
@@ -634,6 +659,11 @@
   <programme start="20261229183000 -0500" stop="20261229190000 -0500" channel="NBC.US">
     <title>NBC Nightly News</title>
     <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261229183000 -0500" stop="20261229190000 -0500" channel="CBS.US">
+    <title>CBS Evening News</title>
+    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261229200000 -0500" stop="20261229220000 -0500" channel="The CW.US">
@@ -831,6 +861,11 @@
     <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261230183000 -0500" stop="20261230190000 -0500" channel="CBS.US">
+    <title>CBS Evening News</title>
+    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261230200000 -0500" stop="20261230210000 -0500" channel="CNN.US">
     <title>Anderson Cooper 360°</title>
     <desc>Anderson Cooper 360° (commonly shortened to either AC-360 or 360) is a television news show on CNN, hosted by the American journalist Anderson Cooper. The program covers a number of news stories of the day, usually through live or taped reports from the network's correspondents. The coverage can also include analysis from experts on the issues, commonly featured in or after the taped reports.</desc>
@@ -961,6 +996,11 @@
     <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261231183000 -0500" stop="20261231190000 -0500" channel="CBS.US">
+    <title>CBS Evening News</title>
+    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261231193000 -0500" stop="20261231230000 -0500" channel="ESPN.US">
     <title>Texas Bowl</title>
     <desc>The Texas Bowl (officially known as the AdvoCare V100 Texas Bowl for sponsorship reasons, and formerly known as the Meineke Car Care Bowl of Texas) is a post-season NCAA-sanctioned Division I FBS college football bowl game that was held for the first time in 2006 in Houston, Texas. The bowl replaced the now-defunct Houston Bowl, which was played annually from 2000 to 2005. The first bowl game in Houston was the Bluebonnet Bowl, played from 1959 through 1987.</desc>
@@ -1064,6 +1104,11 @@
   <programme start="20270101183000 -0500" stop="20270101190000 -0500" channel="NBC.US">
     <title>NBC Nightly News</title>
     <desc>NBC Nightly News is the most-watched evening newscast in America, providing the very latest on the day's top stories and going beyond the headlines to add context and analysis to the most pressing issues of our time, both at home and abroad. We go to the heart of breaking news stories, introduce you to everyday people caught up in extraordinary events, offer in-depth reporting on health and medicine, cover international news as it unfolds and we profile those who inspire us to do better in our popular Making A Difference reports. The award-winning broadcast carries a legacy that spans more than six decades, beginning in 1948 - when NBC started broadcasting television's first-ever regularly scheduled network evening newscast.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270101183000 -0500" stop="20270101190000 -0500" channel="CBS.US">
+    <title>CBS Evening News</title>
+    <desc>The CBS Evening News, a daily evening broadcast featuring news reports, feature stories and interviews by CBS News correspondents and reporters covering events across world.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270101200000 -0500" stop="20270101203000 -0500" channel="PBS.US">
