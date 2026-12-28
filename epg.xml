@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="TVMaze EPG Generator" generator-info-url="https://www.tvmaze.com/api">
+  <channel id="MS NOW.US">
+    <display-name>MS NOW</display-name>
+    <country>US</country>
+  </channel>
   <channel id="ABC.US">
     <display-name>ABC</display-name>
     <country>US</country>
@@ -34,10 +38,6 @@
   </channel>
   <channel id="CNN.US">
     <display-name>CNN</display-name>
-    <country>US</country>
-  </channel>
-  <channel id="MS NOW.US">
-    <display-name>MS NOW</display-name>
     <country>US</country>
   </channel>
   <channel id="The CW.US">
@@ -112,6 +112,16 @@
     <display-name>ABC</display-name>
     <country>AU</country>
   </channel>
+  <programme start="20261228050000 -0500" stop="20261228060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261228060000 -0500" stop="20261228090000 -0500" channel="MS NOW.US">
+    <title>Morning Joe</title>
+    <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261228070000 -0500" stop="20261228090000 -0500" channel="ABC.US">
     <title>Good Morning America</title>
     <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
@@ -300,6 +310,11 @@
   <programme start="20261228020000 -0500" stop="20261228030000 -0500" channel="ABC.US">
     <title>ABC World News Now</title>
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261229060000 -0500" stop="20261229090000 -0500" channel="MS NOW.US">
+    <title>Morning Joe</title>
+    <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261229070000 -0500" stop="20261229090000 -0500" channel="ABC.US">
