@@ -1076,6 +1076,11 @@
     <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270104100000 -0500" stop="20270104110000 -0500" channel="NBC.US">
+    <title>TODAY with Jenna &amp; Sheinelle</title>
+    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270104110000 -0500" stop="20270104120000 -0500" channel="CBS.US">
     <title>The Price is Right</title>
     <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
@@ -1084,6 +1089,11 @@
   <programme start="20270104123000 -0500" stop="20270104133000 -0500" channel="CBS.US">
     <title>The Young and the Restless</title>
     <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104130000 -0500" stop="20270104140000 -0500" channel="ABC.US">
+    <title>GMA3</title>
+    <desc>GMA3 is a news, health, lifestyle and shopping program.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270104133000 -0500" stop="20270104140000 -0500" channel="CBS.US">
@@ -1471,6 +1481,16 @@
     <desc>Holey Moley transforms crazy golf into an adrenaline-fuelled primetime event. This is crazy golf - supersized. Contestants will tackle an epic, zany, visually jaw-dropping course packed with inventive obstacles, physical challenges and laugh-out-loud jeopardy. Bringing together the UK's most passionate crazy golfers - from top class professionals to keen amateurs - who are fearless everyday thrill-seekers, the series delivers skill, scale and Ant &amp;amp; Dec's trademark comedy mischief in equal measure. Expect big swings, bigger laughs and unmissable family entertainment.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270102180000 -0500" stop="20270102190000 -0500" channel="Channel 4.GB">
+    <title>Junior Bake Off</title>
+    <desc>Harry Hill hosts, as judges Liam Charles and Ravneet Gill take on the tough task of finding Britain's best junior baker.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270102181500 -0500" stop="20270102191500 -0500" channel="BBC One.GB">
+    <title>Big Night of Musicals by the National Lottery</title>
+    <desc>A celebration of musical theatre, full of showstoppers from the nation's best-loved shows.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270102190000 -0500" stop="20270102203000 -0500" channel="ITV1.GB">
     <title>The Masked Singer</title>
     <desc>Part guessing game and part singing show, The Masked Singer sees 12 famous faces compete to pull off the best performance, with their identity elaborately and imaginatively concealed, thanks to an expert team of talented costume designers. The stars will be transformed and they will take on a masked identity and become a fantastic character which will disguise them for the whole series. Forget any thoughts of fancy dress – they'll be full-on, original, movie-standard creations taking inspiration from worlds as varied as manga, superheroes, and wild animals and mythical creatures. Their transformations will be total, even their speaking voices will be disguised in interviews. It will be up to a superstar panel to lead the viewers at home in their quest to discover who they are. Although the stars aren't judged on their voices, they'll still need to give their best performance – the audience's least favourite will be eliminated, before the panel try to guess their identity and unmask them.</desc>
@@ -1526,6 +1546,16 @@
     <desc>The people, places and stories making news in the British countryside.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270103183000 -0500" stop="20270103193000 -0500" channel="Channel 4.GB">
+    <title>Junior Bake Off</title>
+    <desc>Harry Hill hosts, as judges Liam Charles and Ravneet Gill take on the tough task of finding Britain's best junior baker.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270103183000 -0500" stop="20270103200000 -0500" channel="ITV1.GB">
+    <title>The Masked Singer</title>
+    <desc>Part guessing game and part singing show, The Masked Singer sees 12 famous faces compete to pull off the best performance, with their identity elaborately and imaginatively concealed, thanks to an expert team of talented costume designers. The stars will be transformed and they will take on a masked identity and become a fantastic character which will disguise them for the whole series. Forget any thoughts of fancy dress – they'll be full-on, original, movie-standard creations taking inspiration from worlds as varied as manga, superheroes, and wild animals and mythical creatures. Their transformations will be total, even their speaking voices will be disguised in interviews. It will be up to a superstar panel to lead the viewers at home in their quest to discover who they are. Although the stars aren't judged on their voices, they'll still need to give their best performance – the audience's least favourite will be eliminated, before the panel try to guess their identity and unmask them.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270103190000 -0500" stop="20270103200000 -0500" channel="BBC One.GB">
     <title>Celebrity Escape to the Country</title>
     <desc>Celebrity Escape to the Country welcomes an exciting host of well-known faces hoping to make a countryside relocation including the nation's favourite panto dame and King of the Jungle, Christopher Biggins; Bucks Fizz popstar, Cheryl Baker; TV health professional, Doctor Ranj Singh; Strictly Come Dancing's Janette Manrara and Aljaž Škorjanec; and TV quiz sensation, Jenny Ryan AKA ‘The Vixen' from The Chase.First launching in 2002, the BBC's longest running property show Escape to the Country has showcased an idyllic look into rural Britain's property market, giving urban homeowners an insight into a prospective country life. Guided by the property experts, the buyers decide whether or not to swap the hustle and bustle of city living in favour of the slower quietude of the countryside. Celebrity Escape to the Country will see our celebrity house hunters explore the serene landscapes and lifestyles of the Home Counties, Cheshire, the Peak District, Lancashire, Kent and Sussex.</desc>
@@ -1539,6 +1569,11 @@
   <programme start="20270103200000 -0500" stop="20270103210000 -0500" channel="BBC One.GB">
     <title>Antiques Roadshow</title>
     <desc>Antiques Roadshow experts examine and value antiques and collectables.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270103210000 -0500" stop="20270103220000 -0500" channel="Channel 4.GB">
+    <title>24 Hours in Police Custody</title>
+    <desc>Bedfordshire Police allowed more than 80 cameras to follow their work for this landmark documentary series from the makers of 24 Hours in A&amp;amp;E.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270103223000 -0500" stop="20270103232500 -0500" channel="BBC One.GB">
