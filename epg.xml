@@ -121,6 +121,11 @@
     <desc>ABC World News Now gives viewers up-to-date information on current events and news from around the world, airing in the overnight hours. Its tone is somewhat lighter than a regular news broadcast, though reports are filed from the usual ABC News correspondents. Weather and pop culture stories round out the reports.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261229050000 -0500" stop="20261229060000 -0500" channel="MS NOW.US">
+    <title>Way Too Early</title>
+    <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261229060000 -0500" stop="20261229090000 -0500" channel="MS NOW.US">
     <title>Morning Joe</title>
     <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
@@ -251,6 +256,11 @@
     <desc>With unparalleled resources, World News Tonight with David Muir provides the latest information and analysis of major events from around the country and the world.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20261229190000 -0500" stop="20261229200000 -0500" channel="MS NOW.US">
+    <title>The Weeknight</title>
+    <desc>One-on-one conversations with politicians and newsmakers, and the breaking issues of the day.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20261229200000 -0500" stop="20261229220000 -0500" channel="The CW.US">
     <title>WWE NXT</title>
     <desc>Each Wednesday at 8:00 p.m. ET, WWE Superstars and Divas of tomorrow face off on WWE NXT, a one-hour weekly show that features the brightest and best of WWE's rising stars. WWE NXT showcases the Superstars and Divas from WWE's Performance Center as well as appearances from WWE Superstars and Legends in an intimate setting. WWE NXT broadcasts from the state-of-the-art Full Sail LIVE venue on the Full Sail University in campus in Orlando, Florida.</desc>
@@ -299,6 +309,21 @@
   <programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="CNN.US">
     <title>The Source with Kaitlan Collins</title>
     <desc>The Source with Kaitlan Collins - Kaitlan Collins chases the facts, asks the tough questions, and connects with her sources in primetime.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261229210000 -0500" stop="20261229220000 -0500" channel="MS NOW.US">
+    <title>The Briefing with Jen Psaki</title>
+    <desc>Based in Washington, D.C., The Briefing with Jen Psaki will pull from Psaki's decades-long experiences on campaign buses, in the Oval Office, at the State Department, and in the briefing room to dissect the most important stories of the day. Every day the show will aim to help viewers better understand the happenings in Washington and around the country, how it impacts their communities, and what leaders are doing to stand up for the people they represent.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="MS NOW.US">
+    <title>The Last Word with Lawrence O'Donnell</title>
+    <desc>Drawing upon his experience as a former chief of staff on the Senate Finance Committee and as an Emmy-winning executive producer and writer of The West Wing, O'Donnell gives the last word and rewrites the most compelling stories of the day on The Last Word with Lawrence O'Donnell.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261229220000 -0500" stop="20261229230000 -0500" channel="CNN.US">
+    <title>CNN NewsNight with Abby Phillip</title>
+    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261229220300 -0500" stop="20261229230500 -0500" channel="History.US">
@@ -474,6 +499,16 @@
   <programme start="20261230210000 -0500" stop="20261230214200 -0500" channel="Discovery.US">
     <title>Expedition Unknown</title>
     <desc>In the hit series Expedition Unknown, Travel Channel's witty explorer Josh Gates seeks answers to some of the world's most captivating unsolved stories and legends. Gates is on a mission to find the truth behind each iconic legend, digging through years of historical evidence, facts and myths. Leaving no stone unturned, his adventures take him around the globe as he immerses himself in the core locales linked to each tale. From excavating ruins in search of the real Robin Hood to sailing the high seas investigating Christopher Columbus and exploring Nepal's "sky caves" for Shangri La, Gates' archaeological background and ubiquitous sense of humor generate a new take on age-old stories.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230210000 -0500" stop="20261230230000 -0500" channel="CNN.US">
+    <title>CNN NewsNight with Abby Phillip</title>
+    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20261230210000 -0500" stop="20261230220000 -0500" channel="MS NOW.US">
+    <title>The Briefing with Jen Psaki</title>
+    <desc>Based in Washington, D.C., The Briefing with Jen Psaki will pull from Psaki's decades-long experiences on campaign buses, in the Oval Office, at the State Department, and in the briefing room to dissect the most important stories of the day. Every day the show will aim to help viewers better understand the happenings in Washington and around the country, how it impacts their communities, and what leaders are doing to stand up for the people they represent.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261230220000 -0500" stop="20261230230000 -0500" channel="Bravo.US">
@@ -666,6 +701,11 @@
     <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270101070000 -0500" stop="20270101090000 -0500" channel="CBS.US">
+    <title>CBS Mornings</title>
+    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270101080000 -0500" stop="20270101100000 -0500" channel="NFL Network.US">
     <title>Good Morning Football</title>
     <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
@@ -674,6 +714,11 @@
   <programme start="20270101090000 -0500" stop="20270101120000 -0500" channel="ESPN.US">
     <title>College GameDay</title>
     <desc>College GameDay is an ESPN entertainment show previewing college football games. It first aired in 1987 with Tim Brando as host and Lee Corso and Beano Cook as commentators, giving an overview of college football games, but the show underwent a radical transformation beginning in 1993, and began incorporating live broadcasts. The official name of the show is College GameDay built by The Home Depot. There is a separate radio broadcast, ESPN Radio College GameDay, on ESPN Radio. Today, the only original cast member remaining is Lee Corso. Rece Davis serves as host and Kirk Herbstreit is Corso's counterpart. Starting in 2008, Desmond Howardhas been added to the cast in the show's introduction. Craig James served as an analyst from 1990 to 1995. Erin Andrews joined the GameDay crew as a co-host and contributor in 2010, replaced in 2012 by Samantha Ponder. On September 5, 2015, Rece Davis (also host of the college basketball version of GameDay), replaced Chris Fowler as host of the college football version, which itself started its 29th season on that day.The show is known for its prediction segment that appears on each broadcast. Typically there are three predictors: Corso, Herbstreit, and an invited guest, usually a celebrity, prominent athlete, or radio personality associated with the host university or school for that week. The end of the show always concludes with a catch phrase and prediction from Corso, who subsequently dons the mascot's headgear of the school he predicts to win the game, usually to the ire or excitement of local fans. Beginning with the 2013 season, GameDay airs for three hours on ESPN. Previously, beginning in 2010, the first hour of the show was broadcast on ESPNU at 9am ET, with the 2 remaining hours of the show on ESPN from 10am-noon ET.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270101100000 -0500" stop="20270101110000 -0500" channel="NBC.US">
+    <title>TODAY with Jenna &amp; Sheinelle</title>
+    <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270101110000 -0500" stop="20270101130000 -0500" channel="NBC.US">
@@ -744,6 +789,16 @@
   <programme start="20270101220000 -0500" stop="20270101223000 -0500" channel="HBO.US">
     <title>It's Florida, Man</title>
     <desc>This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilarious and outrageous series sheds light on the viral, wacky and weird. Covering diverse topics - from mermaids to witches, extreme fantasies and feral bunnies with equal parts humor and heart, IT'S FLORIDA, MAN is a love letter to the beaches, backwaters, and especially the people of a misunderstood yet magical state.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270101000000 -0500" stop="20270101020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270101000000 -0500" stop="20270101020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270102070000 -0500" stop="20270102080000 -0500" channel="ABC.US">
@@ -996,6 +1051,16 @@
     <desc>Good Morning America is a two-hour, live program anchored by Robin Roberts, George Stephanopoulos and Michael Strahan. Lara Spencer is the entertainmnt anchor, and Ginger Zee is the chief meteorologist.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270104070000 -0500" stop="20270104090000 -0500" channel="NBC.US">
+    <title>Today</title>
+    <desc>Today is an American news and talk morning television show that airs on NBC. The program debuted on January 14, 1952. It was the first of its genre on American television and in the world, and is the fifth-longest-running American television series.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104070000 -0500" stop="20270104090000 -0500" channel="CBS.US">
+    <title>CBS Mornings</title>
+    <desc>CBS Mornings offers a thoughtful, substantive and insightful source of news and information to a daily audience of 3 million viewers. The Emmy Award-winning broadcast presents a mix of daily news, coverage of developing stories of national and global significance, and interviews with leading figures in politics, business and entertainment.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270104080000 -0500" stop="20270104100000 -0500" channel="NFL Network.US">
     <title>Good Morning Football</title>
     <desc>Prior to the start of the 2016 NFL regular season, NFL Network has announced a new daily morning show, Good Morning Football, premiering Monday, August 1. Hosted by Kay Adams, Nate Burleson, Peter Schrager and Kyle Brandt, and Executive Produced by Michael Davies, Good Morning Football airs live Monday–Friday at 7:00 a.m. ET on NFL Network from CBS Broadcast Center in New York City. The three-hour live show is NFL Network's first show to originate from New York City in the network's nearly 13 year history. Good Morning Football will re-air Monday–Friday starting at 10:00 a.m. ET.</desc>
@@ -1004,6 +1069,11 @@
   <programme start="20270104090000 -0500" stop="20270104100000 -0500" channel="NBC.US">
     <title>Today 3rd Hour</title>
     <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104100000 -0500" stop="20270104120000 -0500" channel="ESPN.US">
+    <title>First Take</title>
+    <desc>First Take (aka: ESPN First Take) is a weekday sports talk show co-hosted by Stephen A. Smith, Max Kellerman and Molly Qerim who are joined by regular contributors and special guests. The show includes daily sports news, interviews with sports journalists, athletes and personalities, spirited debates, and an assortment of other topics. The show debuted 7 May 2007 as "Cold Pizza".</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270104110000 -0500" stop="20270104120000 -0500" channel="CBS.US">
@@ -1086,6 +1156,16 @@
     <desc>A bold reimagining of the hit 1990s television series with an all-new format, Rescue 911 plunges viewers into the second-by-second drama of real-life emergencies from the instant a 911 call is answered. Told entirely through firsthand accounts and raw footage from cell phones, surveillance cameras, bodycams, and more, each episode captures the life-or-death moments when every decision matters, every second counts, and survival hangs in the balance</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270104210000 -0500" stop="20270104220000 -0500" channel="CNN.US">
+    <title>The Source with Kaitlan Collins</title>
+    <desc>The Source with Kaitlan Collins - Kaitlan Collins chases the facts, asks the tough questions, and connects with her sources in primetime.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104220000 -0500" stop="20270104230000 -0500" channel="CNN.US">
+    <title>CNN NewsNight with Abby Phillip</title>
+    <desc>In CNN NewsNight with Abby Phillip, she delivers a thoughtful, sharp approach to the day's biggest stories.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270104230000 -0500" stop="20270105000000 -0500" channel="Comedy Central.US">
     <title>The Daily Show</title>
     <desc>Hosted by a rotating cast of comedy greats, The Daily Show remains the go-to source for provocative satire, insightful interviews and an award-winning team of correspondents and contributors.</desc>
@@ -1096,6 +1176,11 @@
     <desc>In Laura Coates Live, Laura goes inside the story with a relentless pursuit of the facts. She is CNN's chief legal analyst, playing a central role in the network's extensive legal programming.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270104230000 -0500" stop="20270105000000 -0500" channel="MS NOW.US">
+    <title>The 11th Hour with Ali Velshi</title>
+    <desc>Ali Velshi delivers sharp, data-driven analysis of the day's biggest stories.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270104233500 -0500" stop="20270105003500 -0500" channel="NBC.US">
     <title>The Tonight Show Starring Jimmy Fallon</title>
     <desc>Emmy Award and Grammy Award winner Jimmy Fallon brought NBC's "The Tonight Show" back to its New York origins when he launched The Tonight Show Starring Jimmy Fallon from Rockefeller Center. Fallon puts his own stamp on the storied NBC late-night franchise with his unique comedic wit, on-point pop culture awareness, welcoming style and impeccable taste in music with the award-winning house band, The Roots.</desc>
@@ -1104,6 +1189,11 @@
   <programme start="20270104233500 -0500" stop="20270105003500 -0500" channel="ABC.US">
     <title>Jimmy Kimmel Live</title>
     <desc>Jimmy Kimmel Live features a diverse lineup of guests that include celebrities, athletes, musical acts, comedians and human-interest subjects, along with comedy bits and a house band.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104000000 -0500" stop="20270104020000 -0500" channel="CNN.US">
+    <title>The Story Is with Elex Michaelson</title>
+    <desc>The Story Is will feature live nightly panels and debates on set featuring a range of voices including attorneys Gloria Allred and Areva Martin, conservative talk radio hosts Larry Elder and Jennifer Horn, progressive podcast host Brian Tyler Cohen, former California GOP chair Jessica Millan Patterson and journalists Peter Hamby from Puck and POLITICO's Melanie Mason.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20261229124500 -0500" stop="20261229125000 -0500" channel="5.GB">
@@ -1569,6 +1659,11 @@
   <programme start="20270101000000 -0500" stop="20270101001500 -0500" channel="ABC.AU">
     <title>Sydney's New Year's Eve</title>
     <desc />
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104193000 -0500" stop="20270104200000 -0500" channel="ABC.AU">
+    <title>7.30</title>
+    <desc>The best analysis of local, national and international events from an Australian perspective. Hosted by Sarah Ferguson, with political commentary from 7.30 Political Editor Sabra Lane in Canberra.</desc>
     <category>TV Show</category>
   </programme>
 </tv>
