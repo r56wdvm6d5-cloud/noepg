@@ -24,6 +24,10 @@
     <display-name>ESPN</display-name>
     <country>US</country>
   </channel>
+  <channel id="MS NOW.US">
+    <display-name>MS NOW</display-name>
+    <country>US</country>
+  </channel>
   <channel id="PBS.US">
     <display-name>PBS</display-name>
     <country>US</country>
@@ -44,10 +48,6 @@
     <display-name>HBO</display-name>
     <country>US</country>
   </channel>
-  <channel id="MS NOW.US">
-    <display-name>MS NOW</display-name>
-    <country>US</country>
-  </channel>
   <channel id="A&amp;E.US">
     <display-name>A&amp;E</display-name>
     <country>US</country>
@@ -64,12 +64,12 @@
     <display-name>Bravo</display-name>
     <country>US</country>
   </channel>
-  <channel id="Syndication.US">
-    <display-name>Syndication</display-name>
-    <country>US</country>
-  </channel>
   <channel id="Fox News Channel.US">
     <display-name>Fox News Channel</display-name>
+    <country>US</country>
+  </channel>
+  <channel id="Syndication.US">
+    <display-name>Syndication</display-name>
     <country>US</country>
   </channel>
   <channel id="Newsmax.US">
@@ -174,6 +174,11 @@
     <desc>A news program intended to inform, entertain, inspire and set the agenda each morning. Each daily live broadcast provides current domestic and international news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270101090000 -0500" stop="20270101160000 -0500" channel="MS NOW.US">
+    <title>MS NOW Reports</title>
+    <desc>MS NOW Reports (formerly MSNBC) offers a live, breaking news format focusing on top political stories, daily events, and human interest segments, providing in-depth coverage of US/world news, politics, and business with familiar anchors, emphasizing justice, truth, and impact on viewers, all under the new "MS NOW: My Source for News, Opinion, and the World" brand.</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270101100000 -0500" stop="20270101110000 -0500" channel="NBC.US">
     <title>TODAY with Jenna &amp; Sheinelle</title>
     <desc>America's feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.</desc>
@@ -202,11 +207,6 @@
   <programme start="20270101200000 -0500" stop="20270101203000 -0500" channel="PBS.US">
     <title>Washington Week with The Atlantic</title>
     <desc>On Washington Week (formerly Washington Week with Gwen Ifill) guest journalists weigh in on issues of the week in this venerable roundtable, the first program ever fed by PBS (previously it had aired on WETA-TV in Washington, D.C., and other East Coast public stations). Though its format is panel discussion, there have been occasional one-on-one interviews, a notable example being host Paul Duke's 1994 White House visit with President Bill Clinton. The series won a DuPont-Columbia University Award in 1974.</desc>
-    <category>TV Show</category>
-  </programme>
-  <programme start="20270101200000 -0500" stop="20270101233000 -0500" channel="ESPN.US">
-    <title>Rose Bowl Game</title>
-    <desc>The Rose Bowl Game is an annual American college football bowl game, usually played on January 1 (New Year's Day) at the Rose Bowl stadium in Pasadena, California. When New Year's Day falls on a Sunday, the game is played on Monday, January 2 (14 times now). The Rose Bowl is nicknamed "The Granddaddy of Them All" because it is the oldest bowl game. It was first played in 1902, and has been played annually since 1916. Since 1945, it has been the highest attended college football bowl game. It is a part of the Tournament of Roses "America's New Year Celebration", which also includes the historic Tournament of Roses Parade. Beginning with the 2015 game, the official name for sponsorship is the "Rose Bowl Game presented by Northwestern Mutual". Vizio was the previous sponsor, since 2012; prior sponsors included AT&amp;amp;T, Sony, and Citi. In 2015, the game will also be officially known as the "College Football Playoff semifinal at the Rose Bowl Game presented by Northwestern Mutual".The Rose Bowl Game has traditionally hosted the conference champions from the Big Ten and Pac-12 conferences (or their predecessors), but due to its past and present membership in several consortiums that seek to determine a national champion in Division I FBS, in 2002, the Rose Bowl began to infrequently deviate from its traditional match-up in order to facilitate championship games. In 2002 and 2006 (2001 and 2005 football seasons), under the Bowl Championship Series system, the Rose Bowl was designated as its championship game, and hosted the top two teams determined by the BCS system. Beginning in 2015, the Rose Bowl is part of theCollege Football Playoff system, and will host one of its semi-final games every three years. During non-Playoff years, the Rose Bowl will revert to a Pac-12/Big Ten matchup.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270101200000 -0500" stop="20270101210000 -0500" channel="STARZ.US">
@@ -337,6 +337,11 @@
   <programme start="20270102153000 -0500" stop="20270102160000 -0500" channel="PBS.US">
     <title>Cook's Country from America's Test Kitchen</title>
     <desc>"Cook's Country from America's Test Kitchen" is a half-hour cooking show distributed to public television stations (reruns airing on Create) in the United States, which are also available in most Canadian markets. The show's hosts are Julia Collin Davison &amp;amp; Bridget Lancaster; the show and the magazine are affiliated, and the magazine's test kitchen facility in Brookline, Massachusetts, is used as a set for the show. Cook's Illustrated's parent company, Boston Common Press, while retaining its corporate name, has marketed its publishing and media activities under the America's Test Kitchen brand beginning in 2004.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270102160000 -0500" stop="20270102193000 -0500" channel="ESPN.US">
+    <title>Rose Bowl Game</title>
+    <desc>The Rose Bowl Game is an annual American college football bowl game, usually played on January 1 (New Year's Day) at the Rose Bowl stadium in Pasadena, California. When New Year's Day falls on a Sunday, the game is played on Monday, January 2 (14 times now). The Rose Bowl is nicknamed "The Granddaddy of Them All" because it is the oldest bowl game. It was first played in 1902, and has been played annually since 1916. Since 1945, it has been the highest attended college football bowl game. It is a part of the Tournament of Roses "America's New Year Celebration", which also includes the historic Tournament of Roses Parade. Beginning with the 2015 game, the official name for sponsorship is the "Rose Bowl Game presented by Northwestern Mutual". Vizio was the previous sponsor, since 2012; prior sponsors included AT&amp;amp;T, Sony, and Citi. In 2015, the game will also be officially known as the "College Football Playoff semifinal at the Rose Bowl Game presented by Northwestern Mutual".The Rose Bowl Game has traditionally hosted the conference champions from the Big Ten and Pac-12 conferences (or their predecessors), but due to its past and present membership in several consortiums that seek to determine a national champion in Division I FBS, in 2002, the Rose Bowl began to infrequently deviate from its traditional match-up in order to facilitate championship games. In 2002 and 2006 (2001 and 2005 football seasons), under the Bowl Championship Series system, the Rose Bowl was designated as its championship game, and hosted the top two teams determined by the BCS system. Beginning in 2015, the Rose Bowl is part of theCollege Football Playoff system, and will host one of its semi-final games every three years. During non-Playoff years, the Rose Bowl will revert to a Pac-12/Big Ten matchup.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270102163000 -0500" stop="20270102200000 -0500" channel="NBC.US">
@@ -529,9 +534,19 @@
     <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270104050000 -0500" stop="20270104060000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends First</title>
+    <desc>Kicking off the day, FOX &amp;amp; Friends First delivers all the headlines viewers may have missed overnight, along with a preview of upcoming news events. Presented two hours before FOX &amp;amp; Friends, the first hour of the program is hosted by Todd Piro and Carley Shimkus</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270104060000 -0500" stop="20270104090000 -0500" channel="MS NOW.US">
     <title>Morning Joe</title>
     <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104060000 -0500" stop="20270104090000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends</title>
+    <desc>FOX &amp;amp; Friends is a conservative American early-morning news and opinion talk show on the Fox News Channel. It begins at 6:00 a.m. Eastern Time with the latest Fox News Live headlines and news of the morning and continues with a variety of segments including current events, interviews, updates of news stories with correspondents, right-leaning analysis from the hosts, and entertainment segments.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270104070000 -0500" stop="20270104090000 -0500" channel="ABC.US">
@@ -594,6 +609,16 @@
     <desc>The View is a live, one-hour daily talk show from ABC co-hosted by Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, and Meghan McCain. It is the original forum in which real women discuss everyday issues, share their opinions and engage in colorful conversations.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270104110000 -0500" stop="20270104120000 -0500" channel="Fox News Channel.US">
+    <title>The Faulkner Focus</title>
+    <desc>Emmy-winning journalist Harris Faulkner provides the latest news driving the day with insightful analysis and interviews with top newsmakers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104120000 -0500" stop="20270104140000 -0500" channel="MS NOW.US">
+    <title>On the Line with Alicia Menendez</title>
+    <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270104123000 -0500" stop="20270104133000 -0500" channel="CBS.US">
     <title>The Young and the Restless</title>
     <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
@@ -627,6 +652,11 @@
   <programme start="20270104140000 -0500" stop="20270104160000 -0500" channel="Newsmax.US">
     <title>American Agenda</title>
     <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270104140000 -0500" stop="20270104160000 -0500" channel="MS NOW.US">
+    <title>The Moment with Katy Tur</title>
+    <desc>The Moment with Katy Tur is designed to move beyond the immediate headlines to provide deeper context and understanding of the political and national stories shaping the day.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270104160000 -0500" stop="20270104170000 -0500" channel="ESPN.US">
@@ -789,9 +819,19 @@
     <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270105050000 -0500" stop="20270105060000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends First</title>
+    <desc>Kicking off the day, FOX &amp;amp; Friends First delivers all the headlines viewers may have missed overnight, along with a preview of upcoming news events. Presented two hours before FOX &amp;amp; Friends, the first hour of the program is hosted by Todd Piro and Carley Shimkus</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270105060000 -0500" stop="20270105090000 -0500" channel="MS NOW.US">
     <title>Morning Joe</title>
     <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270105060000 -0500" stop="20270105090000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends</title>
+    <desc>FOX &amp;amp; Friends is a conservative American early-morning news and opinion talk show on the Fox News Channel. It begins at 6:00 a.m. Eastern Time with the latest Fox News Live headlines and news of the morning and continues with a variety of segments including current events, interviews, updates of news stories with correspondents, right-leaning analysis from the hosts, and entertainment segments.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270105070000 -0500" stop="20270105090000 -0500" channel="ABC.US">
@@ -854,6 +894,16 @@
     <desc>The View is a live, one-hour daily talk show from ABC co-hosted by Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, and Meghan McCain. It is the original forum in which real women discuss everyday issues, share their opinions and engage in colorful conversations.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270105110000 -0500" stop="20270105120000 -0500" channel="Fox News Channel.US">
+    <title>The Faulkner Focus</title>
+    <desc>Emmy-winning journalist Harris Faulkner provides the latest news driving the day with insightful analysis and interviews with top newsmakers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270105120000 -0500" stop="20270105140000 -0500" channel="MS NOW.US">
+    <title>On the Line with Alicia Menendez</title>
+    <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270105123000 -0500" stop="20270105133000 -0500" channel="CBS.US">
     <title>The Young and the Restless</title>
     <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
@@ -887,6 +937,11 @@
   <programme start="20270105140000 -0500" stop="20270105160000 -0500" channel="Newsmax.US">
     <title>American Agenda</title>
     <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270105140000 -0500" stop="20270105160000 -0500" channel="MS NOW.US">
+    <title>The Moment with Katy Tur</title>
+    <desc>The Moment with Katy Tur is designed to move beyond the immediate headlines to provide deeper context and understanding of the political and national stories shaping the day.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270105160000 -0500" stop="20270105170000 -0500" channel="ESPN.US">
@@ -1094,9 +1149,19 @@
     <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270106050000 -0500" stop="20270106060000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends First</title>
+    <desc>Kicking off the day, FOX &amp;amp; Friends First delivers all the headlines viewers may have missed overnight, along with a preview of upcoming news events. Presented two hours before FOX &amp;amp; Friends, the first hour of the program is hosted by Todd Piro and Carley Shimkus</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270106060000 -0500" stop="20270106090000 -0500" channel="MS NOW.US">
     <title>Morning Joe</title>
     <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270106060000 -0500" stop="20270106090000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends</title>
+    <desc>FOX &amp;amp; Friends is a conservative American early-morning news and opinion talk show on the Fox News Channel. It begins at 6:00 a.m. Eastern Time with the latest Fox News Live headlines and news of the morning and continues with a variety of segments including current events, interviews, updates of news stories with correspondents, right-leaning analysis from the hosts, and entertainment segments.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270106070000 -0500" stop="20270106090000 -0500" channel="ABC.US">
@@ -1159,6 +1224,16 @@
     <desc>The View is a live, one-hour daily talk show from ABC co-hosted by Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, and Meghan McCain. It is the original forum in which real women discuss everyday issues, share their opinions and engage in colorful conversations.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270106110000 -0500" stop="20270106120000 -0500" channel="Fox News Channel.US">
+    <title>The Faulkner Focus</title>
+    <desc>Emmy-winning journalist Harris Faulkner provides the latest news driving the day with insightful analysis and interviews with top newsmakers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270106120000 -0500" stop="20270106140000 -0500" channel="MS NOW.US">
+    <title>On the Line with Alicia Menendez</title>
+    <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270106123000 -0500" stop="20270106133000 -0500" channel="CBS.US">
     <title>The Young and the Restless</title>
     <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
@@ -1192,6 +1267,11 @@
   <programme start="20270106140000 -0500" stop="20270106160000 -0500" channel="Newsmax.US">
     <title>American Agenda</title>
     <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270106140000 -0500" stop="20270106160000 -0500" channel="MS NOW.US">
+    <title>The Moment with Katy Tur</title>
+    <desc>The Moment with Katy Tur is designed to move beyond the immediate headlines to provide deeper context and understanding of the political and national stories shaping the day.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270106160000 -0500" stop="20270106170000 -0500" channel="ESPN.US">
@@ -1399,9 +1479,19 @@
     <desc>The fast-paced program brings viewers everything they need to know to start their days--from news and politics to sports and pop culture.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270107050000 -0500" stop="20270107060000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends First</title>
+    <desc>Kicking off the day, FOX &amp;amp; Friends First delivers all the headlines viewers may have missed overnight, along with a preview of upcoming news events. Presented two hours before FOX &amp;amp; Friends, the first hour of the program is hosted by Todd Piro and Carley Shimkus</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270107060000 -0500" stop="20270107090000 -0500" channel="MS NOW.US">
     <title>Morning Joe</title>
     <desc>On Morning Joe, the hosts Joe Scarborough, Mika Brzezinski, and Willie Geist engage in dynamic discussion about political news and issues important to all Americans. Morning Joe attracts a variety of guests, including top newsmakers, politicians and cultural influencers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270107060000 -0500" stop="20270107090000 -0500" channel="Fox News Channel.US">
+    <title>FOX &amp; Friends</title>
+    <desc>FOX &amp;amp; Friends is a conservative American early-morning news and opinion talk show on the Fox News Channel. It begins at 6:00 a.m. Eastern Time with the latest Fox News Live headlines and news of the morning and continues with a variety of segments including current events, interviews, updates of news stories with correspondents, right-leaning analysis from the hosts, and entertainment segments.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270107070000 -0500" stop="20270107090000 -0500" channel="ABC.US">
@@ -1464,6 +1554,16 @@
     <desc>The Price is Right, originally hosted by Bob Barker until 2007 and Drew Carey thereafter -- features a wide variety of games and contests with the same basic challenge: Guess the prices of everyday (or not-quite-everyday) retail items. Four contestants, all of whom are seated in one of the wildest audiences in daytime game-show history, are called to the stage to play a preliminary pricing round. That winner joins the host on stage for one of more than 70 different pricing games. After three such games, the contestants spin a big wheel -- hoping to get as close to $1 as possible -- in the "Showcase Showdown". The two highest winners of that round advance to the final, where prizes could be cars or roomsful of furniture. A trio of models presents the prizes.</desc>
     <category>TV Show</category>
   </programme>
+  <programme start="20270107110000 -0500" stop="20270107120000 -0500" channel="Fox News Channel.US">
+    <title>The Faulkner Focus</title>
+    <desc>Emmy-winning journalist Harris Faulkner provides the latest news driving the day with insightful analysis and interviews with top newsmakers.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270107120000 -0500" stop="20270107140000 -0500" channel="MS NOW.US">
+    <title>On the Line with Alicia Menendez</title>
+    <desc>On the Line with Alicia Menendez moves beyond the headlines to examine the stories shaping the nation, featuring one-on-one conversations with newsmakers and a focus on voices often left out of the political discourse</desc>
+    <category>TV Show</category>
+  </programme>
   <programme start="20270107123000 -0500" stop="20270107133000 -0500" channel="CBS.US">
     <title>The Young and the Restless</title>
     <desc>The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality.</desc>
@@ -1497,6 +1597,11 @@
   <programme start="20270107140000 -0500" stop="20270107160000 -0500" channel="Newsmax.US">
     <title>American Agenda</title>
     <desc>American Agenda with hosts Bob Brooks &amp;amp; Katrina Szish is a live, fast-paced look at national news and international events. The program brings viewers the latest from Washington, with insightful analysis from lawmakers and experts, and media reports from New York and around the globe.</desc>
+    <category>TV Show</category>
+  </programme>
+  <programme start="20270107140000 -0500" stop="20270107160000 -0500" channel="MS NOW.US">
+    <title>The Moment with Katy Tur</title>
+    <desc>The Moment with Katy Tur is designed to move beyond the immediate headlines to provide deeper context and understanding of the political and national stories shaping the day.</desc>
     <category>TV Show</category>
   </programme>
   <programme start="20270107160000 -0500" stop="20270107170000 -0500" channel="ESPN.US">
